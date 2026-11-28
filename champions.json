@@ -1,0 +1,717 @@
+[
+  {
+    "id": "aatrox",
+    "name": "AATROX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ahri",
+    "name": "AHRI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "akali",
+    "name": "AKALI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "akshan",
+    "name": "AKSHAN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "alistar",
+    "name": "ALISTAR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ambessa",
+    "name": "AMBESSA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "amumu",
+    "name": "AMUMU",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "annie",
+    "name": "ANNIE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ashe",
+    "name": "ASHE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "aurelion-sol",
+    "name": "AURELION SOL",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "aurora",
+    "name": "AURORA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "bard",
+    "name": "BARDO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "blitzcrank",
+    "name": "BLITZCRANK",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "brand",
+    "name": "BRAND",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "braum",
+    "name": "BRAUM",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "caitlyn",
+    "name": "CAITLYN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "camille",
+    "name": "CAMILLE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "chogath",
+    "name": "CHO'GATH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "corki",
+    "name": "CORKI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "darius",
+    "name": "DARIUS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "diana",
+    "name": "DIANA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "dr-mundo",
+    "name": "DR. MUNDO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "draven",
+    "name": "DRAVEN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ekko",
+    "name": "EKKO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "evelynn",
+    "name": "EVELYNN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ezreal",
+    "name": "EZREAL",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "fiddlesticks",
+    "name": "FIDDLESTICKS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "fiora",
+    "name": "FIORA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "fizz",
+    "name": "FIZZ",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "galio",
+    "name": "GALIO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "garen",
+    "name": "GAREN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "gnar",
+    "name": "GNAR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "gragas",
+    "name": "GRAGAS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "graves",
+    "name": "GRAVES",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "gwen",
+    "name": "GWEN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "hecarim",
+    "name": "HECARIM",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "heimerdinger",
+    "name": "HEIMERDINGER",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "hwei",
+    "name": "HWEI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "irelia",
+    "name": "IRELIA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "janna",
+    "name": "JANNA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "jarvan-iv",
+    "name": "JARVAN IV",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "jax",
+    "name": "JAX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "jayce",
+    "name": "JAYCE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "jhin",
+    "name": "JHIN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "jinx",
+    "name": "JINX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ksante",
+    "name": "K'Sante",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kaisa",
+    "name": "KAI'SA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kalista",
+    "name": "KALISTA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kassadin",
+    "name": "KASSADIN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "katarina",
+    "name": "KATARINA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kayle",
+    "name": "KAYLE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kayn",
+    "name": "KAYN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kennen",
+    "name": "KENNEN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "khazix",
+    "name": "KHA'ZIX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kindred",
+    "name": "KINDRED",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "kogmaw",
+    "name": "KOG'MAW",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "karma",
+    "name": "Karma",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lee-sin",
+    "name": "LEE SIN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "leona",
+    "name": "LEONA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lillia",
+    "name": "LILLIA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lissandra",
+    "name": "LISSANDRA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lucian",
+    "name": "LUCIAN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lulu",
+    "name": "LULU",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "lux",
+    "name": "LUX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "master-yi",
+    "name": "MAESTRO YI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "malphite",
+    "name": "MALPHITE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "maokai",
+    "name": "MAOKAI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "mel",
+    "name": "MEL",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "milio",
+    "name": "MILIO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "miss-fortune",
+    "name": "MISS FORTUNE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "mordekaiser",
+    "name": "MORDEKAISER",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "morgana",
+    "name": "MORGANA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nami",
+    "name": "NAMI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nasus",
+    "name": "NASUS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nautilus",
+    "name": "NAUTILUS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nidalee",
+    "name": "NIDALEE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nilah",
+    "name": "NILAH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nocturne",
+    "name": "NOCTURNE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "norra",
+    "name": "NORRA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "nunu-and-willump",
+    "name": "NUNU Y WILLUMP",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "olaf",
+    "name": "OLAF",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "orianna",
+    "name": "ORIANNA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ornn",
+    "name": "ORNN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "pantheon",
+    "name": "PANTHEON",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "poppy",
+    "name": "POPPY",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "pyke",
+    "name": "PYKE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "rakan",
+    "name": "RAKAN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "rammus",
+    "name": "RAMMUS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "rell",
+    "name": "RELL",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "renekton",
+    "name": "RENEKTON",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "rengar",
+    "name": "RENGAR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "riven",
+    "name": "RIVEN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "rumble",
+    "name": "RUMBLE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ryze",
+    "name": "RYZE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "samira",
+    "name": "SAMIRA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "senna",
+    "name": "SENNA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "seraphine",
+    "name": "SERAPHINE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "sett",
+    "name": "SETT",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "shen",
+    "name": "SHEN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "shyvana",
+    "name": "SHYVANA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "singed",
+    "name": "SINGED",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "sion",
+    "name": "SION",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "sivir",
+    "name": "SIVIR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "skarner",
+    "name": "SKARNER",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "smolder",
+    "name": "SMOLDER",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "sona",
+    "name": "SONA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "soraka",
+    "name": "SORAKA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "swain",
+    "name": "SWAIN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "sylas",
+    "name": "SYLAS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "syndra",
+    "name": "SYNDRA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "taliyah",
+    "name": "TALIYAH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "talon",
+    "name": "TALON",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "teemo",
+    "name": "TEEMO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "thresh",
+    "name": "THRESH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "tristana",
+    "name": "TRISTANA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "tryndamere",
+    "name": "TRYNDAMERE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "twisted-fate",
+    "name": "TWISTED FATE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "twitch",
+    "name": "TWITCH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "urgot",
+    "name": "URGOT",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "varus",
+    "name": "VARUS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "vayne",
+    "name": "VAYNE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "veigar",
+    "name": "VEIGAR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "velkoz",
+    "name": "VEL'KOZ",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "vex",
+    "name": "VEX",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "vi",
+    "name": "VI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "viego",
+    "name": "VIEGO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "viktor",
+    "name": "VIKTOR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "vladimir",
+    "name": "VLADIMIR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "volibear",
+    "name": "VOLIBEAR",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "warwick",
+    "name": "WARWICK",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "wukong",
+    "name": "Wukong",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "xayah",
+    "name": "XAYAH",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "xin-zhao",
+    "name": "XIN ZHAO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "yasuo",
+    "name": "YASUO",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "yone",
+    "name": "YONE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "yunara",
+    "name": "YUNARA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "yuumi",
+    "name": "YUUMI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "zed",
+    "name": "ZED",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "zeri",
+    "name": "ZERI",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "ziggs",
+    "name": "ZIGGS",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "zilean",
+    "name": "ZILEAN",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "zoe",
+    "name": "ZOE",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  },
+  {
+    "id": "zyra",
+    "name": "ZYRA",
+    "imageUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\"/>"
+  }
+]
