@@ -1,10 +1,9 @@
 import json
-import re
 import urllib.request
 from bs4 import BeautifulSoup
 
 URL_ROSTER = "https://leagueoflegends.com"
-CDRAGON_BASE = "https://communitydragon.org"
+MERAKI_URL = "https://merakianalytics.com"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
@@ -42,30 +41,15 @@ def fetch_wildrift_champions():
     print(f"Roster guardado: {len(champions_list)} campeones.")
     return champions_list
 
-def clean_cdragon_desc(raw_desc):
-    # Convierte etiquetas de CDragon a texto legible manteniendo números y porcentajes
-    text = re.sub(r"<br\s*/?>", "\n", raw_desc, flags=re.IGNORECASE)
-    text = re.sub(r"<[^>]+>", "", text)
-    # Limpia marcadores @Var@ dejando solo el nombre o eliminando llaves vacías
-    text = re.sub(r"@[^@]+@", "", text)
-    text = re.sub(r"\(\s*\+?\s*\)", "", text)
-    text = re.sub(r"\s{2,}", " ", text).strip()
-    return text
+def fetch_abilities_with_numbers(champions_list):
+    req = urllib.request.Request(MERAKI_URL, headers=HEADERS)
+    meraki_data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
 
-def fetch_cdragon_abilities(champions_list):
-    # Descargamos el resumen oficial de campeones en español de Community Dragon
-    summary_url = f"{CDRAGON_BASE}/champion-summary.json"
-    req = urllib.request.Request(summary_url, headers=HEADERS)
-    summary = json.loads(urllib.request.urlopen(req, timeout=15).read().decode("utf-8"))
-
-    alias_to_id = {}
-    for item in summary:
-        cid = item.get("id", -1)
-        alias = item.get("alias", "").lower()
-        name = item.get("name", "").lower()
-        if cid > 0:
-            alias_to_id[alias] = cid
-            alias_to_id[name] = cid
+    # Indexamos por key y name en minúsculas
+    by_key = {}
+    for k, v in meraki_data.items():
+        by_key[k.lower()] = v
+        by_key[v.get("name", "").lower().replace(" ", "").replace("'", "").replace(".", "")] = v
 
     slug_overrides = {
         "wukong": "monkeyking",
@@ -78,83 +62,60 @@ def fetch_cdragon_abilities(champions_list):
     for champ in champions_list:
         raw_slug = champ["id"].lower().replace("-", "")
         lookup = slug_overrides.get(raw_slug, raw_slug)
-        cid = alias_to_id.get(lookup) or alias_to_id.get(champ["name"].lower())
-        if not cid:
+        c_info = by_key.get(lookup) or by_key.get(champ["name"].lower().replace(" ", ""))
+        if not c_info:
             continue
 
-        try:
-            champ_url = f"{CDRAGON_BASE}/champions/{cid}.json"
-            c_req = urllib.request.Request(champ_url, headers=HEADERS)
-            c_data = json.loads(urllib.request.urlopen(c_req, timeout=10).read().decode("utf-8"))
+        abilities = c_info.get("abilities", {})
+        parsed_spells = {}
 
-            parsed_spells = {}
-            passive = c_data.get("passive", {})
-            if passive:
-                parsed_spells["P"] = {
-                    "name": passive.get("name", ""),
-                    "description": clean_cdragon_desc(passive.get("description", "")),
-                    "cooldown": "",
-                    "cost": ""
-                }
+        for slot in ["P", "Q", "W", "E", "R"]:
+            spell_list = abilities.get(slot, [])
+            if not spell_list:
+                continue
 
-            for sp in c_data.get("spells", []):
-                key = sp.get("spellKey", "").upper()
-                if key not in ["Q", "W", "E", "R"]:
-                    continue
+            sp = spell_list[0]
+            lines = []
+            for eff in sp.get("effects", []):
+                desc = eff.get("description", "").strip()
+                if desc:
+                    lines.append(desc)
 
-                # Extraemos los coeficientes reales (AD, AP, HP, etc.)
-                coeffs = sp.get("coefficients", {})
-                scaling_notes = []
-                for k, v in coeffs.items():
-                    if isinstance(v, (int, float)) and v > 0:
-                        pct = int(round(v * 100)) if v <= 5 else int(round(v))
-                        label = "AP" if "ap" in k.lower() else ("AD" if "ad" in k.lower() else k)
-                        scaling_notes.append(f"+{pct}% {label}")
+                for lvl in eff.get("leveling", []):
+                    attr = lvl.get("attribute", "")
+                    mods = lvl.get("modifiers", [])
+                    parts = []
+                    for m in mods:
+                        vals = m.get("values", [])
+                        units = m.get("units", [])
+                        if vals:
+                            v_str = "/".join(str(int(x) if float(x).is_integer() else round(float(x), 1)) for x in vals[:4])
+                            unit = units[0] if units else ""
+                            parts.append(f"{v_str}{unit}")
+                    if attr and parts:
+                        lines.append(f"• {attr}: {' + '.join(parts)}")
 
-                # Extraemos los montos base por nivel (effectAmounts)
-                effects = sp.get("effectAmounts", {})
-                lvl_values = []
-                for eff_name, arr in effects.items():
-                    if isinstance(arr, list) and len(arr) >= 5:
-                        # Tomamos niveles 1 a 4 (Wild Rift usa 4 niveles en habilidades básicas)
-                        vals = [str(int(x) if float(x).is_integer() else round(float(x), 1)) for x in arr[1:5] if x != 0]
-                        if len(set(vals)) > 1:
-                            lvl_values.append("/".join(vals))
+            cd_vals = sp.get("cooldown", {}).get("modifiers", [{}])[0].get("values", []) if sp.get("cooldown") else []
+            cd_str = "/".join(str(int(x) if float(x).is_integer() else x) for x in cd_vals[:4]) if cd_vals else ""
 
-                base_desc = clean_cdragon_desc(sp.get("description", ""))
-                stats_line = []
-                if lvl_values:
-                    stats_line.append(f"Valores por nivel: {' | '.join(lvl_values[:3])}")
-                if scaling_notes:
-                    stats_line.append(f"Escalado: {', '.join(scaling_notes)}")
+            cost_vals = sp.get("cost", {}).get("modifiers", [{}])[0].get("values", []) if sp.get("cost") else []
+            cost_str = "/".join(str(int(x)) for x in cost_vals[:4] if x > 0) if cost_vals else ""
 
-                full_desc = base_desc
-                if stats_line:
-                    full_desc += "\n\n• " + "\n• ".join(stats_line)
-
-                cd_list = sp.get("cooldownCoefficients", [])
-                cd_str = "/".join(str(int(x) if float(x).is_integer() else x) for x in cd_list[:4]) if cd_list else ""
-
-                cost_list = sp.get("costCoefficients", [])
-                cost_str = "/".join(str(int(x)) for x in cost_list[:4] if x > 0) if cost_list else ""
-
-                parsed_spells[key] = {
+            if lines:
+                parsed_spells[slot] = {
                     "name": sp.get("name", ""),
-                    "description": full_desc,
+                    "description": "\n".join(lines),
                     "cooldown": cd_str,
                     "cost": cost_str
                 }
 
-            if parsed_spells:
-                abilities_db[lookup] = parsed_spells
-        except Exception as e:
-            print(f"Error en {lookup}: {e}")
-            continue
+        if parsed_spells:
+            abilities_db[lookup] = parsed_spells
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
-    print(f"Habilidades guardadas para {len(abilities_db)} campeones.")
+    print(f"Habilidades con stats guardadas para {len(abilities_db)} campeones.")
 
 if __name__ == "__main__":
     champs = fetch_wildrift_champions()
-    fetch_cdragon_abilities(champs)
+    fetch_abilities_with_numbers(champs)
