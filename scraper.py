@@ -1,4 +1,5 @@
 import json
+import ssl
 import urllib.request
 from bs4 import BeautifulSoup
 
@@ -7,10 +8,11 @@ MERAKI_URL = "https://merakianalytics.com"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
+SSL_CTX = ssl._create_unverified_context()
 
 def fetch_wildrift_champions():
     req = urllib.request.Request(URL_ROSTER, headers=HEADERS)
-    html = urllib.request.urlopen(req).read().decode("utf-8")
+    html = urllib.request.urlopen(req, context=SSL_CTX).read().decode("utf-8")
     soup = BeautifulSoup(html, "html.parser")
 
     champions_list = []
@@ -43,9 +45,8 @@ def fetch_wildrift_champions():
 
 def fetch_abilities_with_numbers(champions_list):
     req = urllib.request.Request(MERAKI_URL, headers=HEADERS)
-    meraki_data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
+    meraki_data = json.loads(urllib.request.urlopen(req, timeout=20, context=SSL_CTX).read().decode("utf-8"))
 
-    # Indexamos por key y name en minúsculas
     by_key = {}
     for k, v in meraki_data.items():
         by_key[k.lower()] = v
