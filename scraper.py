@@ -1,122 +1,94 @@
 import json
-import ssl
-import urllib.request
+import re
 from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
-URL_ROSTER = "https://leagueoflegends.com"
-MERAKI_URL = "https://merakianalytics.com"
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-}
-SSL_CTX = ssl._create_unverified_context()
-
-def fetch_wildrift_champions():
-    req = urllib.request.Request(URL_ROSTER, headers=HEADERS)
-    html = urllib.request.urlopen(req, context=SSL_CTX).read().decode("utf-8")
-    soup = BeautifulSoup(html, "html.parser")
-
+def run_scraper():
     champions_list = []
-    seen_slugs = set()
+    abilities_db = {}
 
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        if "/champions/" in href and href.rstrip("/") != "/es-mx/champions":
-            slug = href.rstrip("/").split("/")[-1]
-            if not slug or slug in seen_slugs:
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
+
+        # 1. Obtenemos el roster oficial real de Wild Rift desde WildRiftFire (100% actualizado al parche actual)
+        page.goto("https://wildriftfire.com", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(2000)
+        soup = BeautifulSoup(page.content(), "html.parser")
+
+        seen = set()
+        for a in soup.find_all("a", href=True):
+            href = a["href"]
+            if "/guide/" in href:
+                slug = href.rstrip("/").split("/")[-1].lower()
+                if not slug or slug in seen:
+                    continue
+                name = a.get_text(strip=True)
+                img = a.find("img")
+                img_url = (img.get("src") or img.get("data-src") or "") if img else ""
+                if img_url.startswith("/"):
+                    img_url = "https://wildriftfire.com" + img_url
+
+                if name:
+                    seen.add(slug)
+                    champions_list.append({
+                        "id": slug.replace("-", ""),
+                        "slug": slug,
+                        "name": name,
+                        "imageUrl": img_url
+                    })
+
+        champions_list.sort(key=lambda x: x["name"])
+        print(f"Roster WR encontrado: {len(champions_list)} campeones.")
+
+        # 2. Extraemos las habilidades con todos los montos y porcentajes reales de Wild Rift
+        slot_order = ["P", "Q", "W", "E", "R"]
+        for champ in champions_list:
+            slug = champ["slug"]
+            cid = champ["id"]
+            if cid == "wukong":
+                cid = "monkeyking"
+
+            try:
+                page.goto(f"https://wildriftfire.comguide/{slug}", wait_until="domcontentloaded", timeout=20000)
+                c_soup = BeautifulSoup(page.content(), "html.parser")
+
+                # Buscamos los bloques de habilidades en la guía
+                ability_cards = c_soup.select(".wf-champion__abilities__ability, .ability-box, [class*='ability']")
+                parsed_spells = {}
+                idx = 0
+
+                for card in ability_cards:
+                    text = re.sub(r"\s+", " ", card.get_text(" ", strip=True)).strip()
+                    # Filtramos solo tarjetas que contengan descripciones reales con números o escalados
+                    if len(text) > 45 and any(ch.isdigit() for ch in text) and idx < 5:
+                        slot = slot_order[idx]
+                        cd_m = re.search(r"(\d+(?:/\d+)+s|\d+s)", text)
+                        parsed_spells[slot] = {
+                            "description": text[:700],
+                            "cooldown": cd_m.group(1).replace("s", "") if cd_m else "",
+                            "cost": ""
+                        }
+                        idx += 1
+
+                if parsed_spells:
+                    abilities_db[cid] = parsed_spells
+            except Exception as e:
+                print(f"Saltando {slug}: {e}")
                 continue
 
-            name = a.get_text(strip=True)
-            img = a.find("img")
-            img_url = (img.get("src") or img.get("data-src") or "") if img else ""
+        browser.close()
 
-            if name:
-                seen_slugs.add(slug)
-                champions_list.append({
-                    "id": slug,
-                    "name": name,
-                    "imageUrl": img_url
-                })
-
-    champions_list.sort(key=lambda x: x["name"])
     with open("champions.json", "w", encoding="utf-8") as f:
         json.dump(champions_list, f, ensure_ascii=False, indent=2)
-    print(f"Roster guardado: {len(champions_list)} campeones.")
-    return champions_list
-
-def fetch_abilities_with_numbers(champions_list):
-    req = urllib.request.Request(MERAKI_URL, headers=HEADERS)
-    meraki_data = json.loads(urllib.request.urlopen(req, timeout=20, context=SSL_CTX).read().decode("utf-8"))
-
-    by_key = {}
-    for k, v in meraki_data.items():
-        by_key[k.lower()] = v
-        by_key[v.get("name", "").lower().replace(" ", "").replace("'", "").replace(".", "")] = v
-
-    slug_overrides = {
-        "wukong": "monkeyking",
-        "bardo": "bard",
-        "maestroyi": "masteryi",
-        "nunuandwillump": "nunu"
-    }
-
-    abilities_db = {}
-    for champ in champions_list:
-        raw_slug = champ["id"].lower().replace("-", "")
-        lookup = slug_overrides.get(raw_slug, raw_slug)
-        c_info = by_key.get(lookup) or by_key.get(champ["name"].lower().replace(" ", ""))
-        if not c_info:
-            continue
-
-        abilities = c_info.get("abilities", {})
-        parsed_spells = {}
-
-        for slot in ["P", "Q", "W", "E", "R"]:
-            spell_list = abilities.get(slot, [])
-            if not spell_list:
-                continue
-
-            sp = spell_list[0]
-            lines = []
-            for eff in sp.get("effects", []):
-                desc = eff.get("description", "").strip()
-                if desc:
-                    lines.append(desc)
-
-                for lvl in eff.get("leveling", []):
-                    attr = lvl.get("attribute", "")
-                    mods = lvl.get("modifiers", [])
-                    parts = []
-                    for m in mods:
-                        vals = m.get("values", [])
-                        units = m.get("units", [])
-                        if vals:
-                            v_str = "/".join(str(int(x) if float(x).is_integer() else round(float(x), 1)) for x in vals[:4])
-                            unit = units[0] if units else ""
-                            parts.append(f"{v_str}{unit}")
-                    if attr and parts:
-                        lines.append(f"• {attr}: {' + '.join(parts)}")
-
-            cd_vals = sp.get("cooldown", {}).get("modifiers", [{}])[0].get("values", []) if sp.get("cooldown") else []
-            cd_str = "/".join(str(int(x) if float(x).is_integer() else x) for x in cd_vals[:4]) if cd_vals else ""
-
-            cost_vals = sp.get("cost", {}).get("modifiers", [{}])[0].get("values", []) if sp.get("cost") else []
-            cost_str = "/".join(str(int(x)) for x in cost_vals[:4] if x > 0) if cost_vals else ""
-
-            if lines:
-                parsed_spells[slot] = {
-                    "name": sp.get("name", ""),
-                    "description": "\n".join(lines),
-                    "cooldown": cd_str,
-                    "cost": cost_str
-                }
-
-        if parsed_spells:
-            abilities_db[lookup] = parsed_spells
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
-    print(f"Habilidades con stats guardadas para {len(abilities_db)} campeones.")
+
+    print(f"Guardado completo: {len(champions_list)} campeones y {len(abilities_db)} sets de habilidades.")
 
 if __name__ == "__main__":
-    champs = fetch_wildrift_champions()
-    fetch_abilities_with_numbers(champs)
+    run_scraper()
