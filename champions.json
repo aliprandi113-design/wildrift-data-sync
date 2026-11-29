@@ -2,865 +2,1452 @@
   {
     "id": "aatrox",
     "slug": "aatrox",
-    "name": "AATROX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dbb1d55dfccc9e9ddb8fa1a7915e3a544332958f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Aatrox",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/aatrox",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2PTakHF8PCScaDiOBcMFdz/40425fd5b8a6db71b51d412630706b81/aa_inicio_hanu.mp4"
   },
   {
     "id": "ahri",
     "slug": "ahri",
-    "name": "AHRI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3a7ecf6f50c441a1bfe93f2a835b070c6c0ac639-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ahri",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ahri",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/b6caXWgeioQnfAkHe4n4e/1b4b9d8013f7d1493d2325b8b4d2bca1/ahri_inicio_hanu.mp4"
   },
   {
     "id": "akali",
     "slug": "akali",
-    "name": "AKALI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/80443e3cfae7d2425d05d6e9fec5debf0c8a4f08-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Akali",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/akali",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3L4b3zVNZgSO2yGXtudMxK/2805cbc90f27b4de58a675dadc576900/akali_inicio_hanu.mp4"
   },
   {
     "id": "akshan",
     "slug": "akshan",
-    "name": "AKSHAN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/aec46f6adf185797577a47809893ad6e6089a24e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Akshan",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/akshan",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/53oMbh7R2jSuL6u1ukDoI9/9964eba0a739d37ee4fab3439481935a/akshan_inicio_hanu.mp4"
   },
   {
     "id": "alistar",
     "slug": "alistar",
-    "name": "ALISTAR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c886fb547e17fef8514bd27c97411d382fa02655-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Alistar",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/alistar",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7bkP9YRbBUM4gQLuLMvQDh/927a3769064d80fd6017e0c8cfdbaf51/alistar_inicio_hanu.mp4"
   },
   {
     "id": "ambessa",
     "slug": "ambessa",
-    "name": "AMBESSA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/141dbd483d6e489961620962386a034417879430-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ambessa",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ambessa",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2Ke9v1wDBfbeKlqAEAGHhz/568fd5810b5663a4e8426aed0b1e3385/HOME_AMBESSA.mp4"
   },
   {
     "id": "amumu",
     "slug": "amumu",
-    "name": "AMUMU",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/25044199d797ae84edbf5809966fd33b5a9df8d9-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Amumu",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/amumu",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4MEpyRcrnUxeBBzPW5WKyY/4688537e93e29196b2d5e647940f0825/amumu_inicio_hanu.mp4"
   },
   {
     "id": "annie",
     "slug": "annie",
-    "name": "ANNIE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/761e0840a97e1dbbf620579dce12b8ad3aef85fd-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Annie",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/annie",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4HEH5WZ4jjbzySE63PPfUz/549cb225a2fc8aabf960fada11ee33ff/anni_intro_hanu.mp4"
   },
   {
     "id": "ashe",
     "slug": "ashe",
-    "name": "ASHE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/418813f2226d924771dd24aadaebe0624f39e5fb-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ashe",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ashe",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1nQboIxDRNmdVEdzQ1mYzv/0ad8a174548e1fe09a11e552a938dee6/ashe_intro_hanu.mp4"
   },
   {
     "id": "aurelionsol",
     "slug": "aurelion-sol",
-    "name": "AURELION SOL",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d1ccccc13d3ac4b911e9879c3dedc088c4729210-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Aurelion Sol",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/aurelion-sol",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1ZQOGdINWAYTNWzDcGjQSu/ce972d89f49401b30bcef123c9ac2541/aurelion_sol_inicio_hanu.mp4"
   },
   {
     "id": "aurora",
     "slug": "aurora",
-    "name": "AURORA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d15f85326d86dc268de2ffc2f0a0f4ecd7ba37ba-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Aurora",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/aurora",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2K1TM4RMWBVXdPcruVCQvk/eaf38377ce0c24454687f36ed2784776/aurora_home.mp4"
   },
   {
-    "id": "bard",
-    "slug": "bard",
-    "name": "BARDO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e72bcd4a5b671afa7c07c60d25757c5397b7ad44-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "bardo",
+    "slug": "bardo",
+    "name": "Bardo",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/bardo",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/DKvat2QQNIFDp6a518zsN/ba86be0a7d8c410abec79f168181a51a/bardo_home.mp4"
   },
   {
     "id": "blitzcrank",
     "slug": "blitzcrank",
-    "name": "BLITZCRANK",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/53aa63cbf9950ad1c45c73c372dc085f5e4167d7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Blitzcrank",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/blitzcrank",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1AH91v0AZT4qY3VkDHvlVi/d564f90e5d1b4f8191cf054453fe0bf7/blit_inicio_hanu.mp4"
   },
   {
     "id": "brand",
     "slug": "brand",
-    "name": "BRAND",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/bb7ad76655cc1190dd0dd9a457486f7360e533a3-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Brand",
+    "lanes": [
+      "MID",
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/brand",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3wNyjoI8chHytqokRe7N8i/df0c5b0aa0da18bbd6784852f42f2e0f/brand_inicio_hanu.mp4"
   },
   {
     "id": "braum",
     "slug": "braum",
-    "name": "BRAUM",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2a483e1895f43d972a483694cf654d334d05e82f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Braum",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/braum",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/40jRWX1Uyts2DqvMVxhGJE/0f6d3012f6b2587d45c6d6700b1562e8/braum_inicio_hanu.mp4"
   },
   {
     "id": "caitlyn",
     "slug": "caitlyn",
-    "name": "CAITLYN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e4d985575acb029e19d8a4f02d0f2fe777b13154-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Caitlyn",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/caitlyn",
+    "video3dUrl": ""
   },
   {
     "id": "camille",
     "slug": "camille",
-    "name": "CAMILLE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/18946b90e4865c3581fa2f0fd54c8d664828f875-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Camille",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/camille",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1QwYP2C4gJwlUCvvA8Ndqq/c976331d7da8780a9d00ec1b84b649f6/camille_inicio_hanu.mp4"
   },
   {
-    "id": "champions",
-    "slug": "champions",
-    "name": "CAMPEONES",
-    "imageUrl": ""
-  },
-  {
-    "id": "chogath",
-    "slug": "chogath",
-    "name": "CHO'GATH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d532b61341e7297740f08996d458d589d5ab4c91-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "chogathcaracter27",
+    "slug": "cho-gath?caracter=%27",
+    "name": "Cho'gath",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/cho-gath?caracter=%27",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2l42IcxocWxVWLb2v1x9aU/9be89cc66b7ac2006c9aad3b78291e5e/cho-gath_home.mp4"
   },
   {
     "id": "corki",
     "slug": "corki",
-    "name": "CORKI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/faf41847d99731c5853a08f417bbb9fd87edc4ce-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Corki",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/corki",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/lv5NW4RqogGvW8J65375H/c8a7f9acf0441b9228566be780181036/corki_inicio_hanu.mp4"
   },
   {
     "id": "darius",
     "slug": "darius",
-    "name": "DARIUS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/64d4b577a35cf68bbd13841bb603de28fe14473b-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Darius",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/darius",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1bP1rV2ZanQc4uiDUVp1RC/ee2a0dc4a85878d715899a8eb793be97/darius_inicio_hanu.mp4"
   },
   {
     "id": "diana",
     "slug": "diana",
-    "name": "DIANA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/925b9cb2ee9c84e26cc4aa55287ca03cb3175c28-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Diana",
+    "lanes": [
+      "TOP",
+      "JUNGLE",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/diana",
+    "video3dUrl": ""
   },
   {
     "id": "drmundo",
     "slug": "dr-mundo",
-    "name": "DR. MUNDO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/65dd94a5af9279fdd97563d5a0cf86f332fe2afb-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Dr Mundo",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/dr-mundo",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1f3h64UZhnfLhifLCHVTg3/3289c2fa21cd5d41a54aa57d6be06ab0/mundo_inicio_hanuari.mp4"
   },
   {
     "id": "draven",
     "slug": "draven",
-    "name": "DRAVEN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0b1f50021fca8e0960f226067d3433d533e72a38-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Draven",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/draven",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1Qe1SB7GP5akeKPOQFOVou/f0bdd210a52398a353bec3609340a861/draven_inicio_hanuari.mp4"
   },
   {
     "id": "ekko",
     "slug": "ekko",
-    "name": "EKKO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d4c506aac1c10418d3f40334ebb0bf747fd150f1-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ekko",
+    "lanes": [
+      "JUNGLE",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ekko",
+    "video3dUrl": ""
   },
   {
     "id": "evelynn",
     "slug": "evelynn",
-    "name": "EVELYNN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/52a3a7705f18a74c1ae56f6224e9742705e5404e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Evelynn",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/evelynn",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2Gak9P7IVudqttGTRcCGwO/e382dffdf23438b4397433f3daa20eb3/eve_inicio_hanu.mp4"
   },
   {
     "id": "ezreal",
     "slug": "ezreal",
-    "name": "EZREAL",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/d5193795e3f4c81acb122de52c25243e2ab2f76e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ezreal",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ezreal",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7xst3SfEisj15tupzQZeq4/3847169476baaff49ab5de308c9ca9e7/ez_inicio_hanu.mp4"
   },
   {
     "id": "fiddlesticks",
     "slug": "fiddlesticks",
-    "name": "FIDDLESTICKS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/106cd3a8f9da82ca3533b908d68bf3f303373c14-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Fiddlesticks",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/fiddlesticks",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3o1yCOVwfV0Xt0YHtxvNyl/d883c7bbb3ae9e84b70539438c24a35b/Fiddlesticks__video_home_hanuari_wild_rift_bestbuild_wr.mp4"
   },
   {
     "id": "fiora",
     "slug": "fiora",
-    "name": "FIORA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2dafcddd5b1dfdf4e127464abf3f84b690bac5ec-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Fiora",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/fiora",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2aUM5Jspd0rkRsGMZzt3kp/75bfe4bbe3cae294b33fa4aedc877d7d/fiora_inicio_hanu.mp4"
   },
   {
     "id": "fizz",
     "slug": "fizz",
-    "name": "FIZZ",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9127f3d8365daf1b686d540feee14606304db886-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Fizz",
+    "lanes": [
+      "JUNGLE",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/fizz",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/18SyFOeIunwLrYvtZLsMke/46c43ea930d6aa98a0c6083075d97212/fizz_inicio_hanu.mp4"
   },
   {
     "id": "galio",
     "slug": "galio",
-    "name": "GALIO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3ce641181c33067ab130026356bb66b9c72a7de7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Galio",
+    "lanes": [
+      "MID",
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/galio",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7KSuicbGfoerOSCowNizEK/62eb7357a76658e1fdf12b3092b6e85d/galio_intro_hanu.mp4"
   },
   {
     "id": "garen",
     "slug": "garen",
-    "name": "GAREN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e22e0b14ddfdf70087c47f795ebabfc180055bc7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Garen",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/garen",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4rBXRFvbdhiqiP76QYihSa/680ff58597de29488afebd351b91729c/garen_inicio_hanu.mp4"
   },
   {
     "id": "gnar",
     "slug": "gnar",
-    "name": "GNAR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/2b74cce5203bed8c192ff5c017b01a5231497430-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Gnar",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/gnar",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1H3gpQNJW3atgnguMLQtz4/7a4628de8ca4b74ae6055b4c3e9e6483/inicio_home_gnar.mp4"
   },
   {
     "id": "gragas",
     "slug": "gragas",
-    "name": "GRAGAS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/91eb41547dbcb8e4765559984b8765d8b93cf9c5-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Gragas",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/gragas",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2NvlzTvTwlfYdOZzRYyj50/5322f68b7115073da757f1a1ea36bc34/gragas_inicio_hanu.mp4"
   },
   {
     "id": "graves",
     "slug": "graves",
-    "name": "GRAVES",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1a9925c47327dd6899c2a180335ca28abb52431e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Graves",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/graves",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/60LAAJIQLRfJmeTu2aNswD/dab8216ca96813e7c3229d531ea9c0db/graves_inicio_hanu.mp4"
   },
   {
     "id": "gwen",
     "slug": "gwen",
-    "name": "GWEN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/791a08cd7a00bd8875c9aee470289697d55792a6-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Gwen",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/gwen",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3S2O3CaBij7JfiyD7dxD0X/4ad933159d44a07f366d65e5408166cf/gwen_inicio_hanu.mp4"
   },
   {
     "id": "hecarim",
     "slug": "hecarim",
-    "name": "HECARIM",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/33f7d1c081f03ea787f203f15e0819ba0ef2db3a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Hecarim",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/hecarim",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5wiXqMBOSlvOUVz0G6KoXW/305b05a6ebd97c3fe6651c6609715189/Hecarim_home_hanuari_wild_rift_bestbuild_wr.mp4"
   },
   {
     "id": "heimerdinger",
     "slug": "heimerdinger",
-    "name": "HEIMERDINGER",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/05d7e6408668133c58b09564f97f40b9af70ec8c-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Heimerdinger",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/heimerdinger",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/73Etw0rue9UAjY0nun3d6e/ebb64d19540f20f17e479b518df7dedd/HOME_HEIMERDINGER.mp4"
   },
   {
     "id": "hwei",
     "slug": "hwei",
-    "name": "HWEI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95ec8d04793e6ae018566656751b74dcc2e71e4f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Hwei",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/hwei",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5dI4GpNFaxJBXwKIb6MLZV/0e08cb4569db8680e425a037c637a755/hwei_home.mp4"
   },
   {
     "id": "irelia",
     "slug": "irelia",
-    "name": "IRELIA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c80c9488be046cd2a0bde8e4791aaf0bc6d2996e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Irelia",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/irelia",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5GmvwmUNd8onMWhbZ45Fca/31a73c91be99acc231c7c022e8119ac5/irelia_inicio_hanu.mp4"
   },
   {
     "id": "janna",
     "slug": "janna",
-    "name": "JANNA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/81c7653646f1a6a039675c0765cf541fdf7d5d48-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Janna",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/janna",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1pB5pI8pMLMVgUDox9Up1G/72f57b52ece28c4e24d7fa14a5bcd16b/janna_inicio_hanu.mp4"
   },
   {
     "id": "jarvaniv",
     "slug": "jarvan-iv",
-    "name": "JARVAN IV",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/486df69cef429e122f31d04852a607e622de1184-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Jarvan Iv",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/jarvan-iv",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/cUsSzJxr5PfuNRoByDzlX/e7967d377d70cc559a921764212cfe70/jarvan_inicio_hanu.mp4"
   },
   {
     "id": "jax",
     "slug": "jax",
-    "name": "JAX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/fd521c42d56ebd2d3a043e01040fca2fb91cc5b0-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Jax",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/jax",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/228ZylyMBtOHo8SeTtCHH/3fa77d6f79718319370a70f842a08081/jax_inicio_hanu.mp4"
   },
   {
     "id": "jayce",
     "slug": "jayce",
-    "name": "JAYCE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/12b847ec19834e8653a7e297618b2ed41047708c-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Jayce",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/jayce",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/17HkFN7eskWWiLKFHcrS7L/1344d5779802d4803194b311a44822eb/jayce_inicio_hanu.mp4"
   },
   {
     "id": "jhin",
     "slug": "jhin",
-    "name": "JHIN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c51637d437c6309d4d0f1e7ecfa4052bf33095f4-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Jhin",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/jhin",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/jbJqyn3w1dn4b5adIbHRp/828de98fbf1f9c6a52113d839ecc92a2/jhin_inicio_hanu.mp4"
   },
   {
     "id": "jinx",
     "slug": "jinx",
-    "name": "JINX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2ba338ed3f34e991bb7c678170c27fc42c25b2a0-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Jinx",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/jinx",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3M8xX7uxFM2rCabh6kT9iz/1c726c0a8d3dd17f8c7e3884f38e01fe/jinx_inicio_hanu.mp4"
   },
   {
-    "id": "ksante",
-    "slug": "ksante",
-    "name": "K'Sante",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3a7df03714afd695c4558b8aba7986ec797c6efd-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "ksantecaracter27",
+    "slug": "k-sante?caracter=%27",
+    "name": "K'sante",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/k-sante?caracter=%27",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5TcJQZTHmqcqeQQRfisr9X/2137c25d074270b9a9128ff4bbf633b1/k-sante_home.mp4"
   },
   {
-    "id": "kaisa",
-    "slug": "kaisa",
-    "name": "KAI'SA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/df1ed639ce9c00d8231f73d22da704227204cf4d-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "kaisacaracter27",
+    "slug": "kai-sa?caracter=%27",
+    "name": "Kai'sa",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kai-sa?caracter=%27",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3KZFJT4sGpxUM5NueH6gsb/8d8b2b92bc82b273b3bd361cb77cb032/kaisa_intro_hanu.mp4"
   },
   {
     "id": "kalista",
     "slug": "kalista",
-    "name": "KALISTA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3b9790d6e8580e611e6531f431d3dc321abf0ccc-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kassadin",
-    "slug": "kassadin",
-    "name": "KASSADIN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/92644f2ada40c4b6a699d621bab44d7f0cd157af-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "katarina",
-    "slug": "katarina",
-    "name": "KATARINA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ef0534c53287ade5eb971270788d0928a704cdc5-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kayle",
-    "slug": "kayle",
-    "name": "KAYLE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/62d46f0ab099e7f96521a905db1283fa626dc99a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kayn",
-    "slug": "kayn",
-    "name": "KAYN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/711546f158fc71185f8a6dc701c0dbe3aa9d866e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kennen",
-    "slug": "kennen",
-    "name": "KENNEN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a60e3051d8b0a87287a149fefd565794c3604441-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "khazix",
-    "slug": "khazix",
-    "name": "KHA'ZIX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/23399fc627a7f13e21d57cc7e618c859e1203980-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kindred",
-    "slug": "kindred",
-    "name": "KINDRED",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/61da72c43e45e119868f3616293c0ea4c950e44d-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "kogmaw",
-    "slug": "kogmaw",
-    "name": "KOG'MAW",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4b94917c3fd10e913256106dcb536aae8f3922e7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Kalista",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kalista",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2MY2Ar3BVuL84D7pZCCkJd/a46a0c4dc4ce34e46bf215c629b5510c/kalista_home_bbwr_hanu.mp4"
   },
   {
     "id": "karma",
     "slug": "karma",
     "name": "Karma",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e3926a6c4a4f6d5bb224005ef6cbc3a29d5fd952-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/karma",
+    "video3dUrl": ""
+  },
+  {
+    "id": "kassadin",
+    "slug": "kassadin",
+    "name": "Kassadin",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kassadin",
+    "video3dUrl": ""
+  },
+  {
+    "id": "katarina",
+    "slug": "katarina",
+    "name": "Katarina",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/katarina",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3GRvBvXI56ZGYgZ9SlJ2wP/68518b79362d6497e49f0a134a3b7c56/kata_inicio_hanu.mp4"
+  },
+  {
+    "id": "kayle",
+    "slug": "kayle",
+    "name": "Kayle",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kayle",
+    "video3dUrl": ""
+  },
+  {
+    "id": "kayn",
+    "slug": "kayn",
+    "name": "Kayn",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kayn",
+    "video3dUrl": ""
+  },
+  {
+    "id": "kennen",
+    "slug": "kennen",
+    "name": "Kennen",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kennen",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/WbGj0LrsOnOCMlEk3u0uF/1d6ae86461a3f541b91d5c017675ebab/kennen_incio_hanu.mp4"
+  },
+  {
+    "id": "khazixcaracter27",
+    "slug": "kha-zix?caracter=%27",
+    "name": "Kha'zix",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kha-zix?caracter=%27",
+    "video3dUrl": ""
+  },
+  {
+    "id": "kindred",
+    "slug": "kindred",
+    "name": "Kindred",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kindred",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4NOEjJB6iXt5UbbKC6ygKO/528061d000a9e118b513b63dd8f0c911/kindre_home_hanu_bbwr.mp4"
+  },
+  {
+    "id": "kogmawcaracter27",
+    "slug": "kog-maw?caracter=%27",
+    "name": "Kog'maw",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/kog-maw?caracter=%27",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7wH9cItWtEhbfRaLGi7ZsB/b720fac2ee815f48b4a06b204c122b87/kog-maw_home.mp4"
   },
   {
     "id": "leesin",
     "slug": "lee-sin",
-    "name": "LEE SIN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c9f11b9fbdeec59ed58ead8fb232f41bb17d9ac3-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lee Sin",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lee-sin",
+    "video3dUrl": ""
   },
   {
     "id": "leona",
     "slug": "leona",
-    "name": "LEONA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8a1915cfa8e5454697c0a5914f15cc71830fbf4f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Leona",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/leona",
+    "video3dUrl": ""
   },
   {
     "id": "lillia",
     "slug": "lillia",
-    "name": "LILLIA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/2c2411d61886497c29b3874d81ddd1a844a35d79-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lillia",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lillia",
+    "video3dUrl": ""
   },
   {
     "id": "lissandra",
     "slug": "lissandra",
-    "name": "LISSANDRA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/345aaf7c4860326ca2df1d76e1d66337cb4de472-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lissandra",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lissandra",
+    "video3dUrl": ""
   },
   {
     "id": "lucian",
     "slug": "lucian",
-    "name": "LUCIAN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ffac1a7d5718cf25d9f57d2cdc099be1951d606a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lucian",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lucian",
+    "video3dUrl": ""
   },
   {
     "id": "lulu",
     "slug": "lulu",
-    "name": "LULU",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/037e014fe9e10822a0cc156561bae2b31a3803a1-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lulu",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lulu",
+    "video3dUrl": ""
   },
   {
     "id": "lux",
     "slug": "lux",
-    "name": "LUX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e22157610b3f8a197cbc45d28d1a0d0ff7cb7378-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Lux",
+    "lanes": [
+      "MID",
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/lux",
+    "video3dUrl": ""
   },
   {
-    "id": "masteryi",
-    "slug": "master-yi",
-    "name": "MAESTRO YI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8e0e462641e47b86e9e10e8f27f08dbb87dffaf8-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "maestroyi",
+    "slug": "maestro-yi",
+    "name": "Maestro Yi",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/maestro-yi",
+    "video3dUrl": ""
   },
   {
     "id": "malphite",
     "slug": "malphite",
-    "name": "MALPHITE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4ccb2b985e326ea4d8793f8647797f97739fe22b-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Malphite",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/malphite",
+    "video3dUrl": ""
   },
   {
     "id": "maokai",
     "slug": "maokai",
-    "name": "MAOKAI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1163376dc1c8bfe91f5b3658b0837e6487a34a0a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Maokai",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/maokai",
+    "video3dUrl": ""
   },
   {
     "id": "mel",
     "slug": "mel",
-    "name": "MEL",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/759c5501dda9a39525061225e0024b3742a0f382-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Mel",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/mel",
+    "video3dUrl": ""
   },
   {
     "id": "milio",
     "slug": "milio",
-    "name": "MILIO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/49db0ecb0ee7c82470b4c468062b056632c548bd-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Milio",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/milio",
+    "video3dUrl": ""
   },
   {
     "id": "missfortune",
     "slug": "miss-fortune",
-    "name": "MISS FORTUNE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/ec2feb5bc10ae2fb645d240bf291f62049380856-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Miss Fortune",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/miss-fortune",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/19dlxeG5Wiqf2UHxENS3In/0937566e02385d14197e626bb2db4278/mf_inicio_hanu.mp4"
   },
   {
     "id": "mordekaiser",
     "slug": "mordekaiser",
-    "name": "MORDEKAISER",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/8515e3f6f0955eeab611bb8434556a031a970644-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Mordekaiser",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/mordekaiser",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/s7lx2n59kvQXurWOvudLW/2facdf51a55c50f17440691326043cf5/mordekaiser_hanu_wwbr.mp4"
   },
   {
     "id": "morgana",
     "slug": "morgana",
-    "name": "MORGANA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/eccecc05caf593d9125e54cec2af8418eb891d07-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Morgana",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/morgana",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6X6IQHJengxrTBJmrefyhC/2b217b2cad17d891d3edda43600b4c6c/morgana_inicio_hanu.mp4"
   },
   {
     "id": "nami",
     "slug": "nami",
-    "name": "NAMI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/356d557a4c38e27a001e6498ec6cb58a97814739-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nami",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nami",
+    "video3dUrl": ""
   },
   {
     "id": "nasus",
     "slug": "nasus",
-    "name": "NASUS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/11c5035096b35403af6d6fc19a4c9e474c6ce658-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nasus",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nasus",
+    "video3dUrl": ""
   },
   {
     "id": "nautilus",
     "slug": "nautilus",
-    "name": "NAUTILUS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b8ba22659d0bcd44b659c63eed609852ce334693-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nautilus",
+    "lanes": [
+      "JUNGLE",
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nautilus",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6Ykt3X9Kf3EpPWM2OTy1J6/3c195abec8442e4b46ab6d0684585452/naut_inicio_hanu.mp4"
   },
   {
     "id": "nidalee",
     "slug": "nidalee",
-    "name": "NIDALEE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/55aff8863fe623be889c1754518fa21bf5a2ec33-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nidalee",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nidalee",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4trAJNFN6VtQDNSIqhauZi/ba8ee259d34728ab84b012fc5c7292df/nidalee_home.mp4"
   },
   {
     "id": "nilah",
     "slug": "nilah",
-    "name": "NILAH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ab18652f86c0d9840b79d9e1eeabdf3e780b9db2-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nilah",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nilah",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4L2cJwBdnmDIinjmyKVpWr/f70dd4a24db9d07189cb5312fe5149dd/nilah_fondito_hanu.mp4"
   },
   {
     "id": "nocturne",
     "slug": "nocturne",
-    "name": "NOCTURNE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/401c6039075be773174cc07a447fe37ede3f6edb-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Nocturne",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nocturne",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/WlXkqBJWNYKSmoeNc6Seq/aebdd0d412b62b453ca82372c64f20c2/home_video_nocturne.mp4"
   },
   {
     "id": "norra",
     "slug": "norra",
-    "name": "NORRA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6a1ba2f0d1178b81cf869741e94e9453ffd3e69f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Norra",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/norra",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1b0vXMEhPa1BJDP5YtmJ56/3b44ca3e3b68f3edfc4df9507620165c/norra_home.mp4"
   },
   {
-    "id": "nunuandwillump",
-    "slug": "nunu-and-willump",
-    "name": "NUNU Y WILLUMP",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b62121686dbb3602f85a5184f2793e643a764fbb-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "nunuywillump",
+    "slug": "nunu-y-willump",
+    "name": "Nunu Y Willump",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/nunu-y-willump",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/Zue7wsGdd7I5CCJ7Rwz1C/0a8eafb7b2f700e19174f12bcc3db226/nunu_inicio_hanu.mp4"
   },
   {
     "id": "olaf",
     "slug": "olaf",
-    "name": "OLAF",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c7218ca3fa28cd4b2d8cbafb7f712c44b2c342a3-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Olaf",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/olaf",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/oUT2fSvaERtk5H6c6076Q/35227b9ba3cbbaf5bfde498b65221c2f/olaf_inicio_hanu.mp4"
   },
   {
     "id": "orianna",
     "slug": "orianna",
-    "name": "ORIANNA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1f897c1d72ffd15041c1a014bf4ed244bede5dbe-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Orianna",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/orianna",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5RLgFmtwV9c7HDJvMqXkVE/7f92bf1db8c1d8ffc853abde137b6ee8/oriana_inicio_hanu.mp4"
   },
   {
     "id": "ornn",
     "slug": "ornn",
-    "name": "ORNN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/be99d24fc00bc88a562e1fe0c1a0cfc2eb82a57d-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ornn",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ornn",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/296rNiffZ8x3mSiLY94zHH/c84668a48bc555de6a1707084adca9c9/ornn_fondito_hanu.mp4"
   },
   {
     "id": "pantheon",
     "slug": "pantheon",
-    "name": "PANTHEON",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/269fda31aef7eb1c73466c4690cc08f9e4c04e37-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Pantheon",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/pantheon",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/IEhwVFW2LgacJW1LVvrG0/7fedf386f3bb5e3ba01b9a42ae6c1ffe/pantheon_inicio_hanu.mp4"
   },
   {
     "id": "poppy",
     "slug": "poppy",
-    "name": "POPPY",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/f7d42547737f5b3df01743ae5e99f6f37193a45b-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Poppy",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/poppy",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6f04TIYulXILCP0sXK2j6e/850fd539e5f0a4bc03fcc36c7a59d35e/inicio_home_poppy.mp4"
   },
   {
     "id": "pyke",
     "slug": "pyke",
-    "name": "PYKE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c3f5603716698795f749be1658cbd8296491f7a8-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Pyke",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/pyke",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5d1HYhYUG8SKv8XAH65tpQ/60204517e89342e2dbb09bebf9199db4/pyke_inicio_hanu.mp4"
   },
   {
     "id": "rakan",
     "slug": "rakan",
-    "name": "RAKAN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/e2505693c2fa65dfa3ac5865f448666683759b5e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Rakan",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/rakan",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7jjGHKD9LYeJXR2r6M25HM/634560b94f51677aef9bacf9aa31d1c1/rakan_inicio_hanu.mp4"
   },
   {
     "id": "rammus",
     "slug": "rammus",
-    "name": "RAMMUS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2ac50d528c0505db1a35ab5663bb1783c977c72d-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Rammus",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/rammus",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/eyrJT9JdwlyRseX8in7So/378a9a4a68924d213353f9e98431b96d/rammus_inicio_hanu.mp4"
   },
   {
     "id": "rell",
     "slug": "rell",
-    "name": "RELL",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0b00075ef09190e496e780436963b3dcb2d35b68-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Rell",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/rell",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3cmfZTH0OhyJK80pq6cFFF/df061e5efed60459c0b763a24d9bbc93/rell_home.mp4"
   },
   {
     "id": "renekton",
     "slug": "renekton",
-    "name": "RENEKTON",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d71da849a00e19983454e03e157ed91b55afb8e2-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Renekton",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/renekton",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7B6Mx5pc6LO2pHgRSV4Qat/b5a39161a90bfe8e1c5a2c5e44c5519e/renekton_inicio_hanu.mp4"
   },
   {
     "id": "rengar",
     "slug": "rengar",
-    "name": "RENGAR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ab6887e69775c18bac138dbad45bc427ca111f6e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Rengar",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/rengar",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1ICjHChDVxz9PeX6ggcMTD/cb12108a11be8d91aad2384bbfdb0ee5/rengar_inicio_hanu.mp4"
   },
   {
     "id": "riven",
     "slug": "riven",
-    "name": "RIVEN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/155ccc38a8bae3bbe20e50878b7c8c038d468b80-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Riven",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/riven",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4YxMXl4eZ6YqFvTtjh3Fgl/4b895b3786dd4ac2c90be8e21d903a26/riven_inicio_hanu.mp4"
   },
   {
     "id": "rumble",
     "slug": "rumble",
-    "name": "RUMBLE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/82ce17611af10fd53bd213ee25a95938b587a421-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Rumble",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/rumble",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3jYEHvbKmv89tleHACuNpK/80187396cd1d817f9dc5d144976c33af/RUMBLE_HOME.mp4"
   },
   {
     "id": "ryze",
     "slug": "ryze",
-    "name": "RYZE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/db6eed107ed96045dd1b7f83087493806b93c349-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ryze",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ryze",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3OtzUJIJUjBSQItxIg1XOr/fcdb33ed847d440108608a8b8e2bbb16/ryze_home_inicio.mp4"
   },
   {
     "id": "samira",
     "slug": "samira",
-    "name": "SAMIRA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/b9ce1da2229255f5dc81bee1b5cecee3ed39e035-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Samira",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/samira",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3dADN2Y9XVeJHOhcgb8xKQ/3f5e056dcec06750e31dcc7432993896/samira_intro_hanu.mp4"
   },
   {
     "id": "senna",
     "slug": "senna",
-    "name": "SENNA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/61ec8874d20f8d60a2d2a0021af82bad225d10d1-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Senna",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/senna",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/71XO9iqJHoP4ADxjFnaKPe/8c5f7ef5a2440ce9bf2d980262060581/senna_intro_hanu.mp4"
   },
   {
     "id": "seraphine",
     "slug": "seraphine",
-    "name": "SERAPHINE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/115574cabea3c98bffd4fc47378c8cd4edbb3340-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Seraphine",
+    "lanes": [
+      "MID",
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/seraphine",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2dRtmbttLoBptG7EqcwGmt/79fdd72466d753713987dfd886e40551/seraphine_intro_hanu.mp4"
   },
   {
     "id": "sett",
     "slug": "sett",
-    "name": "SETT",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1a8806fa26c29d3cf363480f91e7af339a59e0f2-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Sett",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/sett",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5Jac8I6oOFwyVjPV642fW2/8fe0189da3485941b0c83b9c3445bddf/sett_intro_hanu.mp4"
   },
   {
     "id": "shen",
     "slug": "shen",
-    "name": "SHEN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/71e3d7ca7d26158874a567f8a2d9d8bb5c11b1db-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Shen",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/shen",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2D39e13nXG6jQkBWLfaJUz/75fa67fc27d8e1c47392125196f249ab/shen_intro_hanu.mp4"
   },
   {
     "id": "shyvana",
     "slug": "shyvana",
-    "name": "SHYVANA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/2da9174190af1472ce49266702e17d113ce7697a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Shyvana",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/shyvana",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/53SwLGkcwdZU9ptHMqOypc/d416decdbcf20e4104d83a34709010e9/shyvana_intro_hanu.mp4"
   },
   {
     "id": "singed",
     "slug": "singed",
-    "name": "SINGED",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/0acabb2aef28c1cdabcfa1cc97a3c55b946fa5aa-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Singed",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/singed",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2zEfhHDSuIhU6qmXgzWW8N/3b84c0361e6454ff5ec60c04e415128c/singed_intro_hanu.mp4"
   },
   {
     "id": "sion",
     "slug": "sion",
-    "name": "SION",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4307bbb9f9bc476daf3fc9452a929f5200cc9174-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Sion",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/sion",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/31YU7TaHAQrj3sD92no5lk/e501be3fd51a694382a4bc3ddc8b27cf/sion_inicio_hanu.mp4"
   },
   {
     "id": "sivir",
     "slug": "sivir",
-    "name": "SIVIR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d427ef3a36baeabb16d24e702e0a66a7a89f4db8-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Sivir",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/sivir",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/18tK7wKRmywWoN9JQ1SGbW/403a9f1870d5262877dc812ec75a6dfd/Sivir_home_Video_hanuari_wild_rift_bestbuild_wr.mp4"
   },
   {
     "id": "skarner",
     "slug": "skarner",
-    "name": "SKARNER",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7829853403818fecfe447864e5359624a379c26d-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Skarner",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/skarner",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1KJHIgDUCAbP5uX5oks1fs/88d96a147f7f8b7d1e01cd7e19b37b84/skarner_home.mp4"
   },
   {
     "id": "smolder",
     "slug": "smolder",
-    "name": "SMOLDER",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/471870cc28273c1a64bc9ace981133492225081c-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Smolder",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/smolder",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1Z80n1m29t6xuGWltYgvB8/5c2af2b35b8643dd0f63dae19fbc3b9c/smolder_home.mp4"
   },
   {
     "id": "sona",
     "slug": "sona",
-    "name": "SONA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/30d7e7b516c26e695678bf138cda3d27aceb8dbd-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Sona",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/sona",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5brYIMmcUMmRm1rFjYAzXZ/91645c5c0437c45ec7c5cafcd906b816/sona_inicio_hanu.mp4"
   },
   {
     "id": "soraka",
     "slug": "soraka",
-    "name": "SORAKA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1cae735dc336de0b27054053760eb5bb69f5296f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Soraka",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/soraka",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7BSWJ7FwcOZYF30taTsCad/04a40efd2f1804fe345cf33f95a215fe/soraka_inicio_hanu.mp4"
   },
   {
     "id": "swain",
     "slug": "swain",
-    "name": "SWAIN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/343896be8966bbdfbaef4bb71fb9a956ea7e813a-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
-  },
-  {
-    "id": "sylas",
-    "slug": "sylas",
-    "name": "SYLAS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b7ed4d20c87a5f975e189ac397bc54e6c93f6d7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Swain",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/swain",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6t7D1xa4uvgF33NjONRA8h/469ac7b5560acd7a1ef2e923c9b833ff/swain_fondito_hanu.mp4"
   },
   {
     "id": "syndra",
     "slug": "syndra",
-    "name": "SYNDRA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/afe2af12bc4093a1339e42253c60bb0abf54d5f3-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Syndra",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/syndra",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1gpNWm98ZTJsDTaO4Y0z56/b9100cdd7aa27118957c06f1ef06fcb1/Syndra_home_hanuari_wild_rift_bestbuild_wr.mp4"
   },
   {
     "id": "taliyah",
     "slug": "taliyah",
-    "name": "TALIYAH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18126e948c466734781770a100bbaecba8526702-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Taliyah",
+    "lanes": [
+      "JUNGLE",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/taliyah",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4M1pl3Q9wynKwp6QwmGhSN/afe38828e0579b91562e4b7e935782ec/taliyah_home.mp4"
   },
   {
     "id": "talon",
     "slug": "talon",
-    "name": "TALON",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e35b396a540cd65db0b5f1a86d81662c74be4ddf-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Talon",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/talon",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2N1BOptnaUb33vrqWgibBJ/d3db848bcfd38aed75a5ec5128411749/Talon_home_hanuari_wild_rift_bestbuild_wr.mp4"
   },
   {
     "id": "teemo",
     "slug": "teemo",
-    "name": "TEEMO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1a32e31a330157f441f3b007a28eea49036a7dd3-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Teemo",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/teemo",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7Jh8pfZ9VegwHOUTM7dhza/c960b059228463a635d7560a9a452067/teemo_inicio_hanu.mp4"
   },
   {
     "id": "thresh",
     "slug": "thresh",
-    "name": "THRESH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6d56721ba65a6740d8696205c2b0d4b60181330e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Thresh",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/thresh",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/8uZz9JAomFu1gekOcR3KD/cfcc377aef2054477243d6741759e635/thresh_inicio_hanu.mp4"
   },
   {
     "id": "tristana",
     "slug": "tristana",
-    "name": "TRISTANA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/17b80232bc951c5feefdfb43eb03abab8f3420fd-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Tristana",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/tristana",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/135EZcCQbM8f8ccBoaX0xQ/e7f02336215aedd990fb6d6495a9875e/tristana_inicio_hanu.mp4"
   },
   {
     "id": "tryndamere",
     "slug": "tryndamere",
-    "name": "TRYNDAMERE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/24c0c376e074f21b43184372f0aae7fa04defd63-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Tryndamere",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/tryndamere",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4seRuT86eaE95SA7nX7g7m/b3fff125807f70028410a94ae0f13056/trynda_inicio.mp4"
   },
   {
     "id": "twistedfate",
     "slug": "twisted-fate",
-    "name": "TWISTED FATE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fc7e88a5c33bcc95df95189b80f32a644bb08208-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Twisted Fate",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/twisted-fate",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3SR7thtqTmxeOm8BhgwFCX/aa60161b9a5743ce23f2103d13daf559/tw_inicio_hanu.mp4"
   },
   {
     "id": "twitch",
     "slug": "twitch",
-    "name": "TWITCH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4657f1ab80489515a2534b9fbe87b93e1a755533-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Twitch",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/twitch",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1bITC1xGiy74O63pA4MKqH/b5432dcb23f9561c5c2e7d4b4a947fb7/twitch_intro_hanu.mp4"
   },
   {
     "id": "urgot",
     "slug": "urgot",
-    "name": "URGOT",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7b5459e9b96913e08af78bba1323387f02bf712e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Urgot",
+    "lanes": [
+      "TOP"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/urgot",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3EjB46cfPhfK3XNnSKijqE/1e250a091bfc845d96bcb8a5a676c9f5/urgot_intro_hanu.mp4"
   },
   {
     "id": "varus",
     "slug": "varus",
-    "name": "VARUS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/306929e43330e836c567b237f622e8372f2b0fb8-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Varus",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/varus",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3U7hvO8xawRo1brNF5HIin/5e72d3a88baf63bddd935dbbe1b4777b/varus_intro_hanu.mp4"
   },
   {
     "id": "vayne",
     "slug": "vayne",
-    "name": "VAYNE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9353f647f42e40569934d15dc5b8d3fe77faaa48-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Vayne",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/vayne",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5rOXzPXrSIvJtHGbEhsP50/0728048067610590bc8e0ece046c970b/vayne_intro_hanu.mp4"
   },
   {
     "id": "veigar",
     "slug": "veigar",
-    "name": "VEIGAR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a4070b89b69159d6aef2b2bbc517c7f87ac4e5b7-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Veigar",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/veigar",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1ovWlnKtyXCOGwU4smjfxm/5b6b185e39c6c4b827ab0d4002fc31e9/veigar_intro_hanu.mp4"
   },
   {
-    "id": "velkoz",
-    "slug": "velkoz",
-    "name": "VEL'KOZ",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7883ed4bc84dadddf1208b55e3c1327870f22e5e-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "id": "velkozcaracter27",
+    "slug": "vel-koz?caracter=%27",
+    "name": "Vel'koz",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/vel-koz?caracter=%27",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7Myuz1VxArTv0vn8dVAxaZ/60a9fba080fa8218405cef46c911d49c/vel-koz_home.mp4"
   },
   {
     "id": "vex",
     "slug": "vex",
-    "name": "VEX",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dd071cb9c5d0c57224fe26cd7d303bbb5342e5bb-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Vex",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/vex",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2l6G6zmgDUFRMYhOv3RCqB/51ffa6a364b68d1ee270def446c08193/vex_intro_hanu.mp4"
   },
   {
     "id": "vi",
     "slug": "vi",
-    "name": "VI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a78c07fec8238af98971b5de942e77cb1c600922-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Vi",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/vi",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3onZ4jZ46grNKaPwtxfDK7/f926e1dc10ff2d4bb0db425c28adee01/vi_intro_hanu.mp4"
   },
   {
     "id": "viego",
     "slug": "viego",
-    "name": "VIEGO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/9d87fe0b943dabe1c3a5d0b42fa1b38961d5395b-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Viego",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/viego",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1TYYK4bUFufgXGtUKyXyks/4ad4544307f72c5dbff95f0893e78109/viego_hanu_bbwr.webm"
   },
   {
     "id": "viktor",
     "slug": "viktor",
-    "name": "VIKTOR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/a181fcb11c7f7c423b3156f0482398ea7ef24379-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Viktor",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/viktor",
+    "video3dUrl": ""
   },
   {
     "id": "vladimir",
     "slug": "vladimir",
-    "name": "VLADIMIR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/5b947e2d2b2c618c669a6d87ac1248d4611c67f2-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Vladimir",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/vladimir",
+    "video3dUrl": ""
   },
   {
     "id": "volibear",
     "slug": "volibear",
-    "name": "VOLIBEAR",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/717020ebeb667da0a0061c55015d175d0d5a88d5-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Volibear",
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/volibear",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7dd1Ta2lXeqrDk8Hf5odf7/b2365c6b3be3128f4d8f2de9ca20ff27/volibear_home.mp4"
   },
   {
     "id": "warwick",
     "slug": "warwick",
-    "name": "WARWICK",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3877115ff2db8522cc9e9c87ed554c02dcd774c6-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Warwick",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/warwick",
+    "video3dUrl": ""
   },
   {
     "id": "monkeyking",
     "slug": "wukong",
     "name": "Wukong",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/10d97ab0a3d1852eca0803ebb8ad063fb923c76b-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "lanes": [
+      "TOP",
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/wukong",
+    "video3dUrl": ""
   },
   {
     "id": "xayah",
     "slug": "xayah",
-    "name": "XAYAH",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e215e85898f1f9a52924136d1c6dab0dcf782ed6-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Xayah",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/xayah",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5QhW3Ue4fggncL4xmaChfK/02372953e78e08d3449c1e132a698abb/xayah_intro_hanu.mp4"
   },
   {
     "id": "xinzhao",
     "slug": "xin-zhao",
-    "name": "XIN ZHAO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/5335eb9ededf36af430339ae00d178508f163e3c-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Xin Zhao",
+    "lanes": [
+      "JUNGLE"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/xin-zhao",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1Z4ERhHzgFOcVP4Tqyy5ms/2e5d082def8a1111d3f31b779491f932/xinzhao_intro__hanu.mp4"
   },
   {
     "id": "yasuo",
     "slug": "yasuo",
-    "name": "YASUO",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/4bb74e4eced7ff33fff5853da95aa4ae8044e417-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Yasuo",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/yasuo",
+    "video3dUrl": ""
   },
   {
     "id": "yone",
     "slug": "yone",
-    "name": "YONE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/2acc4e225bed2896719dc80233f9dec80b490748-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Yone",
+    "lanes": [
+      "TOP",
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/yone",
+    "video3dUrl": ""
   },
   {
     "id": "yunara",
     "slug": "yunara",
-    "name": "YUNARA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/50157a1e1a9597825b3bcfac15b87c0cbac94450-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Yunara",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/yunara",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5KFljQKut2GdEhvYxwOljb/cfd49d8f72a35031eefc46ab28daaf8d/yunara_home.mp4"
   },
   {
     "id": "yuumi",
     "slug": "yuumi",
-    "name": "YUUMI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/97c4e293f961cade702300981a4f2f80e8a844af-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Yuumi",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/yuumi",
+    "video3dUrl": ""
   },
   {
     "id": "zed",
     "slug": "zed",
-    "name": "ZED",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/5aec4f6c69c30415dfa03c58c3e7bcee36992649-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Zed",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/zed",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3uoDLwBHKKd3nqMakgAhQe/95b63933258cb70b3a2b968e61735034/zed_intro_hanu.mp4"
   },
   {
     "id": "zeri",
     "slug": "zeri",
-    "name": "ZERI",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ded1acb06a88316f32c54be24083209440fa19c2-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Zeri",
+    "lanes": [
+      "ADC"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/zeri",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/DYaQZ86If9YP3Sk6vTuVt/990b4b34b8a2b7c2f13a836bbc8af108/zeri_intro_hanu.mp4"
   },
   {
     "id": "ziggs",
     "slug": "ziggs",
-    "name": "ZIGGS",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/12dfd0ae9fa0de33d5c617dc69fab205e5a5733f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Ziggs",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/ziggs",
+    "video3dUrl": ""
   },
   {
     "id": "zilean",
     "slug": "zilean",
-    "name": "ZILEAN",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/968798e27ba225183db6ca6edfaa92def0acd74e-285x328.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Zilean",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/zilean",
+    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3GYFM1VcigoZtQxJOQbX8h/c99f050a3acca7238c30fe32ac73aa6f/zilean_home.mp4"
   },
   {
     "id": "zoe",
     "slug": "zoe",
-    "name": "ZOE",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d29638a3813e14c520f8de5d7275caea925c934-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Zoe",
+    "lanes": [
+      "MID"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/zoe",
+    "video3dUrl": ""
   },
   {
     "id": "zyra",
     "slug": "zyra",
-    "name": "ZYRA",
-    "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cce39159a887f0405d9ed13750b16f8bccdb417f-285x323.jpg?accountingTag=WR&fm=jpg&q=80&w=272"
+    "name": "Zyra",
+    "lanes": [
+      "SUPPORT"
+    ],
+    "guideUrl": "https://bestbuildwr.com/champions/zyra",
+    "video3dUrl": ""
   }
 ]
