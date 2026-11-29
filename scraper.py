@@ -17,9 +17,9 @@ def run_scraper():
         )
         page = context.new_page()
 
-        # 1. Obtenemos todos los campeones, líneas reales y enlaces desde BestBuildWR
-        page.goto(f"{BASE_URL}/champions", wait_until="networkidle", timeout=45000)
-        page.wait_for_timeout(2000)
+        # Usamos domcontentloaded para evitar timeout por scripts externos
+        page.goto(f"{BASE_URL}/champions", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(2500)
         soup = BeautifulSoup(page.content(), "html.parser")
 
         seen = set()
@@ -56,15 +56,14 @@ def run_scraper():
                 })
 
         champions_list.sort(key=lambda x: x["name"])
-        print(f"Campeones encontrados en BestBuildWR: {len(champions_list)}")
+        print(f"Campeones encontrados: {len(champions_list)}")
 
-        # 2. Entramos a cada guía de campeón para extraer video 3D y habilidades en español
         slot_order = ["P", "Q", "W", "E", "R"]
         for champ in champions_list:
             cid = champ["id"]
             try:
-                page.goto(champ["guideUrl"], wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1200)
+                page.goto(champ["guideUrl"], wait_until="domcontentloaded", timeout=20000)
+                page.wait_for_timeout(1000)
                 html = page.content()
                 c_soup = BeautifulSoup(html, "html.parser")
 
@@ -109,7 +108,7 @@ def run_scraper():
                 if parsed_spells:
                     abilities_db[cid] = parsed_spells
             except Exception as e:
-                print(f"Error en {cid}: {e}")
+                print(f"Saltando {cid}: {e}")
                 continue
 
         browser.close()
