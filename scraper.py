@@ -17,7 +17,7 @@ def run_scraper():
         )
         page = context.new_page()
 
-        # 1. Abrimos el listado completo de BestBuildWR
+        # 1. Obtenemos todos los campeones, líneas reales y enlaces desde BestBuildWR
         page.goto(f"{BASE_URL}/champions", wait_until="networkidle", timeout=45000)
         page.wait_for_timeout(2000)
         soup = BeautifulSoup(page.content(), "html.parser")
@@ -36,7 +36,6 @@ def run_scraper():
                 if not name:
                     continue
 
-                # Extraemos las líneas reales desde los iconos /media/roles/<rol>.png
                 lanes = []
                 for img in a.find_all("img"):
                     src = img.get("src", "")
@@ -59,7 +58,7 @@ def run_scraper():
         champions_list.sort(key=lambda x: x["name"])
         print(f"Campeones encontrados en BestBuildWR: {len(champions_list)}")
 
-        # 2. Entramos a cada campeón para extraer su video 3D y habilidades en español
+        # 2. Entramos a cada guía de campeón para extraer video 3D y habilidades en español
         slot_order = ["P", "Q", "W", "E", "R"]
         for champ in champions_list:
             cid = champ["id"]
@@ -69,7 +68,6 @@ def run_scraper():
                 html = page.content()
                 c_soup = BeautifulSoup(html, "html.parser")
 
-                # Buscamos etiqueta <video> o <source> o URL .mp4 / .webm en el HTML
                 video_url = ""
                 vid_tag = c_soup.find("video")
                 if vid_tag:
@@ -93,7 +91,6 @@ def run_scraper():
 
                 champ["video3dUrl"] = video_url
 
-                # Extraemos las habilidades de la página de detalle
                 parsed_spells = {}
                 skill_blocks = c_soup.select("[class*='habilidad'], [class*='skill'], [class*='ability']")
                 texts = []
