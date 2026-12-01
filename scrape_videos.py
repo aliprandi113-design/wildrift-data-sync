@@ -48,14 +48,27 @@ def run_video_scraper():
             url = f"{RIOT_CHAMPIONS_URL}{slug}/"
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1500)
-                html = page.content()
+                page.wait_for_timeout(1800)
+                c_soup = BeautifulSoup(page.content(), "html.parser")
 
-                mp4s = re.findall(r'https://[^"\'\\\s>]+\.mp4', html, re.IGNORECASE)
                 video_url = ""
-                if mp4s:
-                    turntable = [v for v in mp4s if "turntable" in v.lower() or "champ" in v.lower()]
-                    video_url = turntable[0] if turntable else mp4s[0]
+                # 1. El primer <video> del DOM es siempre el Hero/Presentación 3D de arriba
+                first_video = c_soup.find("video")
+                if first_video:
+                    video_url = first_video.get("src") or ""
+                    if not video_url:
+                        source_tag = first_video.find("source")
+                        if source_tag:
+                            video_url = source_tag.get("src") or ""
+
+                # 2. Fallback: buscar el primer .mp4 en el HTML descartando videos de habilidades
+                if not video_url:
+                    mp4s = re.findall(r'https://[^"\'\\\s>]+\.mp4', page.content(), re.IGNORECASE)
+                    non_ability = [v for v in mp4s if not any(k in v.lower() for k in ("ability", "skill", "passive", "_q", "_w", "_e", "_r"))]
+                    if non_ability:
+                        video_url = non_ability[0]
+                    elif mp4s:
+                        video_url = mp4s[0]
 
                 if video_url:
                     videos_db[cid] = {
