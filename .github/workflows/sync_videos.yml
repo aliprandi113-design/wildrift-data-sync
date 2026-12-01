@@ -1,0 +1,36 @@
+name: Sync Wild Rift 3D Videos
+
+on:
+  schedule:
+    - cron: '0 8 * * 1' # Se ejecuta todos los lunes a las 08:00 UTC
+  workflow_dispatch:    # Te permite ejecutarlo manualmente cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-videos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install beautifulsoup4 playwright
+          playwright install chromium
+
+      - name: Run video scraper
+        run: python scrape_videos.py
+
+      - name: Commit and push videos_wr.json
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@://github.com"
+          git add videos_wr.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de videos 3D" && git push)
