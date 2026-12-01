@@ -14,6 +14,44 @@ def normalize_id(slug: str) -> str:
         return "nunu"
     return re.sub(r"[^a-z0-9]", "", slug)
 
+def pick_hero_video(page, html: str) -> str:
+    # 1. Buscar el <video> ubicado en la cabecera superior (Y < 750px) que no sea de habilidades
+    hero_src = page.evaluate("""() => {
+        const videos = Array.from(document.querySelectorAll('video'));
+        for (const v of videos) {
+            const rect = v.getBoundingClientRect();
+            const src = v.currentSrc || v.src || (v.querySelector('source') ? v.querySelector('source').src : '');
+            if (src && src.includes('.mp4') && !src.includes('champion-abilities') && rect.top < 750) {
+                return src;
+            }
+        }
+        return '';
+    }""")
+    if hero_src:
+        return hero_src
+
+    # 2. Extraer todos los enlaces .mp4 del HTML / __NEXT_DATA__
+    mp4s = re.findall(r'https://[^"\'\\\s>]+\.mp4', html, re.IGNORECASE)
+    unique_mp4s = list(dict.fromkeys(mp4s))
+
+    # 3. Filtrar estrictamente los videos de habilidades (champion-abilities, _P1, _Q1, etc.)
+    non_ability_mp4s = [
+        u for u in unique_mp4s
+        if "champion-abilities" not in u.lower()
+        and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.mp4)', u, re.IGNORECASE)
+    ]
+
+    # 4. Priorizar palabras clave típicas de presentación / modelo 3D
+    for kw in ("turntable", "intro", "hero", "header", "showcase", "reveal", "idle"):
+        for url in non_ability_mp4s:
+            if kw in url.lower():
+                return url
+
+    if non_ability_mp4s:
+        return non_ability_mp4s[0]
+
+    return ""
+
 def run_video_scraper():
     videos_db = {}
 
@@ -21,7 +59,8 @@ def run_video_scraper():
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            locale="es-MX"
+            locale="es-MX",
+            viewport={"width": 1440, "height": 900}
         )
         page = context.new_page()
 
@@ -47,28 +86,11 @@ def run_video_scraper():
             name = champs[slug]
             url = f"{RIOT_CHAMPIONS_URL}{slug}/"
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1800)
-                c_soup = BeautifulSoup(page.content(), "html.parser")
+                page.goto(url, wait_until="networkidle", timeout=25000)
+                page.wait_for_timeout(1200)
+                html = page.content()
 
-                video_url = ""
-                # 1. El primer <video> del DOM es siempre el Hero/Presentación 3D de arriba
-                first_video = c_soup.find("video")
-                if first_video:
-                    video_url = first_video.get("src") or ""
-                    if not video_url:
-                        source_tag = first_video.find("source")
-                        if source_tag:
-                            video_url = source_tag.get("src") or ""
-
-                # 2. Fallback: buscar el primer .mp4 en el HTML descartando videos de habilidades
-                if not video_url:
-                    mp4s = re.findall(r'https://[^"\'\\\s>]+\.mp4', page.content(), re.IGNORECASE)
-                    non_ability = [v for v in mp4s if not any(k in v.lower() for k in ("ability", "skill", "passive", "_q", "_w", "_e", "_r"))]
-                    if non_ability:
-                        video_url = non_ability[0]
-                    elif mp4s:
-                        video_url = mp4s[0]
+                video_url = pick_hero_video(page, html)
 
                 if video_url:
                     videos_db[cid] = {
@@ -79,7 +101,7 @@ def run_video_scraper():
                     }
                     print(f"[OK] {name} ({cid}) -> {video_url}")
                 else:
-                    print(f"[!] Sin video para {name} ({cid})")
+                    print(f"[!] Sin video 3D para {name} ({cid})")
             except Exception as e:
                 print(f"[Error] {cid}: {e}")
 
