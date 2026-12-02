@@ -2,1452 +2,2253 @@
   {
     "id": "aatrox",
     "slug": "aatrox",
-    "name": "Aatrox",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/aatrox",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2PTakHF8PCScaDiOBcMFdz/40425fd5b8a6db71b51d412630706b81/aa_inicio_hanu.mp4"
+    "name": "AATROX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/aatrox/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf554377cbbbf8cf0a2631f69d968ea36ed6133c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7b9d571fb0a138a038e15a82544573d7332a7c4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf554377cbbbf8cf0a2631f69d968ea36ed6133c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7b9d571fb0a138a038e15a82544573d7332a7c4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/33115b1f696863710d4dedb3076b6d2fd1c0dc14.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/67bf47c42425d4b849fc70f64e43774e12ead655.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b12ddd84205a0f9598a0143fb2ab7078e93cfeef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fc15d9c323d23377212e5669aa050e63c5c3b6d1.mp4"
+    ]
   },
   {
     "id": "ahri",
     "slug": "ahri",
-    "name": "Ahri",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ahri",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/b6caXWgeioQnfAkHe4n4e/1b4b9d8013f7d1493d2325b8b4d2bca1/ahri_inicio_hanu.mp4"
+    "name": "AHRI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ahri/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f636ebad2e689e67f1e228160153be35ce6c9d7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2e94a612896bde91a045729d85c68ce66cf4fa0c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f636ebad2e689e67f1e228160153be35ce6c9d7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2e94a612896bde91a045729d85c68ce66cf4fa0c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/97ff1c3bc6f2d260b48c1e712dd11097f6950bf3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87ddb515bde7a1729cfca77c58cde1039452a0f0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/323c5b385b8c1a9906254c7629261b62f753255d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9b69836a004d82162114cc00d2a97fe4a6bc094e.mp4"
+    ]
   },
   {
     "id": "akali",
     "slug": "akali",
-    "name": "Akali",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/akali",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3L4b3zVNZgSO2yGXtudMxK/2805cbc90f27b4de58a675dadc576900/akali_inicio_hanu.mp4"
+    "name": "AKALI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/akali/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0cdd4c3b2e4e3515620b42961074e8c5238d35ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/db496e214271adbf8ef2fe6d65cc98713cd050ee.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0cdd4c3b2e4e3515620b42961074e8c5238d35ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/db496e214271adbf8ef2fe6d65cc98713cd050ee.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/784ad53169fe72abacd92ed4520ffbbd215eba66.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/853d85903c99aa15bb880d03cf958260378b04c9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0f663812cc15bd9ddea3b732eeb23e254071b6f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4ee4dd2ed594bb61940359181384ce35bfcd4975.mp4"
+    ]
   },
   {
     "id": "akshan",
     "slug": "akshan",
-    "name": "Akshan",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/akshan",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/53oMbh7R2jSuL6u1ukDoI9/9964eba0a739d37ee4fab3439481935a/akshan_inicio_hanu.mp4"
+    "name": "AKSHAN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/akshan/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb05ae0a36ac500fd8451969a388c878de9d570d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c1b0a7bc10ae383b664480001311c25376686c09.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb05ae0a36ac500fd8451969a388c878de9d570d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c1b0a7bc10ae383b664480001311c25376686c09.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2f341710635153be0ec07435d90b5e108f20e7d2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e102bb88de47d54ab2eba8646150b1c02a31966b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9fb108af4765e8b1423af51ff879eb1cca638bc5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ff716174845c71ebe33f5252b09b4bc055204e34.mp4"
+    ]
   },
   {
     "id": "alistar",
     "slug": "alistar",
-    "name": "Alistar",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/alistar",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7bkP9YRbBUM4gQLuLMvQDh/927a3769064d80fd6017e0c8cfdbaf51/alistar_inicio_hanu.mp4"
+    "name": "ALISTAR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/alistar/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/75b514833fc03a8a7fd18dcdfcd75517e6111e32.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d80c44ce6b0a19afe6ce4338a81cb69738869460.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/75b514833fc03a8a7fd18dcdfcd75517e6111e32.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d80c44ce6b0a19afe6ce4338a81cb69738869460.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/25cdb271ad8491e8d585baeb29d1f1ff7496ac22.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/77df76b1c6761ea2da1be0540dca0e9184be37d3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3c469452aac5f82a275144dc82527de443375c4e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/660a6d02d6044f0c37d1b9369ecb09f05a3f504b.mp4"
+    ]
   },
   {
     "id": "ambessa",
     "slug": "ambessa",
-    "name": "Ambessa",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ambessa",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2Ke9v1wDBfbeKlqAEAGHhz/568fd5810b5663a4e8426aed0b1e3385/HOME_AMBESSA.mp4"
+    "name": "AMBESSA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ambessa/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/beb74f23f3713c9191faca75b63a25cf8065c64d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06464756ac3dbe53dcb14ccdf96708a9bfe67cea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/beb74f23f3713c9191faca75b63a25cf8065c64d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06464756ac3dbe53dcb14ccdf96708a9bfe67cea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3294c8e418e599980bd845fd919d321e91271c8c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f53dc1afe0c7baeb9a677c91e17d8c76d47305f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8a39eb910618b634a6ed0b919ee55de77b614cd9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/304bc3f57fa84cc8a7c80e19be70ed343bd0cc5e.mp4"
+    ]
   },
   {
     "id": "amumu",
     "slug": "amumu",
-    "name": "Amumu",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/amumu",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4MEpyRcrnUxeBBzPW5WKyY/4688537e93e29196b2d5e647940f0825/amumu_inicio_hanu.mp4"
+    "name": "AMUMU",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/amumu/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/88843e79505dfa6a6c843d5dfc48bafef3dc8021.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87a6b65b507ca624ff7250c771c45e0bbf702e3c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/88843e79505dfa6a6c843d5dfc48bafef3dc8021.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87a6b65b507ca624ff7250c771c45e0bbf702e3c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8773ff4582a5c00b2c8e5434880e6ef5bfadb0cc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0d27d99621ae0f31c64e5fb3f984bd50d754779c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/52cb70f47fa0396b440d1538cfe4be5315ba4340.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d520b2037c623708b2a3272dcbf8c3a46be0f0d6.mp4"
+    ]
   },
   {
     "id": "annie",
     "slug": "annie",
-    "name": "Annie",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/annie",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4HEH5WZ4jjbzySE63PPfUz/549cb225a2fc8aabf960fada11ee33ff/anni_intro_hanu.mp4"
+    "name": "ANNIE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/annie/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/85ccb99df06b506376129f39d88ddbbfa6e1fc1c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cc0dd35d1b08086500839b17f14704366549a58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/85ccb99df06b506376129f39d88ddbbfa6e1fc1c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cc0dd35d1b08086500839b17f14704366549a58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/923dc830ad0c55fe545392795582e520ea1c9107.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f91ed23d2bd905a63b7e8555f4a85619e1bb1ac7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5154f049b288877a308623bb3302adbaf30389f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f88f933b8ebed6c804c5eab2cf18d077d9205c6a.mp4"
+    ]
   },
   {
     "id": "ashe",
     "slug": "ashe",
-    "name": "Ashe",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ashe",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1nQboIxDRNmdVEdzQ1mYzv/0ad8a174548e1fe09a11e552a938dee6/ashe_intro_hanu.mp4"
+    "name": "ASHE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ashe/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f3e6f6db5dd0ff6c92723f12e3e2c81067ee9ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2fab9262e09b57a3964de11cc62d3e391bfc6290.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f3e6f6db5dd0ff6c92723f12e3e2c81067ee9ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2fab9262e09b57a3964de11cc62d3e391bfc6290.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/07f8d9b7cb570dbaf58ea788583fa0a45fe02229.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/867539d3f71df846e666d8f14d762336c6708092.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/054585f36949add141ce7f75c337bd3bbd36b622.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba6f57da07604dffc2b5466e2f94a02dd2516101.mp4"
+    ]
   },
   {
     "id": "aurelionsol",
     "slug": "aurelion-sol",
-    "name": "Aurelion Sol",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/aurelion-sol",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1ZQOGdINWAYTNWzDcGjQSu/ce972d89f49401b30bcef123c9ac2541/aurelion_sol_inicio_hanu.mp4"
+    "name": "AURELION SOL",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/aurelion-sol/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4b1e8921336742d0f1b6d905519d4784f0b46f4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/441e07a7836bcc4d708ba486905b842049b4d4d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4b1e8921336742d0f1b6d905519d4784f0b46f4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/441e07a7836bcc4d708ba486905b842049b4d4d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bd28bb6f5c3ab266eb3479ef6fbfc6fc5a3cefcc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2ab90a4ac0dc1a2e1ca29c18b6a212ff874079bd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/abfcbb7d99039495de7126437f250a1aa6e4f58e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d4202439cd411bc8b56e0c4d891b23e5abab32a6.mp4"
+    ]
   },
   {
     "id": "aurora",
     "slug": "aurora",
-    "name": "Aurora",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/aurora",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2K1TM4RMWBVXdPcruVCQvk/eaf38377ce0c24454687f36ed2784776/aurora_home.mp4"
+    "name": "AURORA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/aurora/",
+    "video3dUrl": ""
   },
   {
-    "id": "bardo",
-    "slug": "bardo",
-    "name": "Bardo",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/bardo",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/DKvat2QQNIFDp6a518zsN/ba86be0a7d8c410abec79f168181a51a/bardo_home.mp4"
+    "id": "bard",
+    "slug": "bard",
+    "name": "BARDO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/bard/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43a67345174ea4b4a86fe6a468370d70a91d7011.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/01d02198f290474f65932fe84a8f34b54debdcfa.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43a67345174ea4b4a86fe6a468370d70a91d7011.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/01d02198f290474f65932fe84a8f34b54debdcfa.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e1a01fde5c6a05f0f3e7e33fa17580aaac067c9e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/78e36dea956b1c24c28653a8392a8de6ceebbab5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/86ecefdbe60ef1385f1411e7beb4c2c54e86ff64.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/625b9ab00f4c99b0d33b00982c4ae3e0ab8d802e.mp4"
+    ]
   },
   {
     "id": "blitzcrank",
     "slug": "blitzcrank",
-    "name": "Blitzcrank",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/blitzcrank",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1AH91v0AZT4qY3VkDHvlVi/d564f90e5d1b4f8191cf054453fe0bf7/blit_inicio_hanu.mp4"
+    "name": "BLITZCRANK",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/blitzcrank/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e2e360385d5827a07f0ec2cf727db51cad90eb52.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0dd20e73c2d6c2aa6bb9005fc60acadd28cb5364.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e2e360385d5827a07f0ec2cf727db51cad90eb52.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0dd20e73c2d6c2aa6bb9005fc60acadd28cb5364.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/25d0bf0eeea05843a09590f925cccc349baceecd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/950e1ba499f61e45f6a039d00a7572f984659cbe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bff523bf66c021ebcd08b63673d90e385c913aaa.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d7b8200d4d5bcf89cd0ac5419f3e361286f6af74.mp4"
+    ]
   },
   {
     "id": "brand",
     "slug": "brand",
-    "name": "Brand",
-    "lanes": [
-      "MID",
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/brand",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3wNyjoI8chHytqokRe7N8i/df0c5b0aa0da18bbd6784852f42f2e0f/brand_inicio_hanu.mp4"
+    "name": "BRAND",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/brand/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1998141f39bed2ad2f64ec70ba51a5e404299c72.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/37d1a1ab4b342bddc60a8d02786b23f4842cdbd3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1998141f39bed2ad2f64ec70ba51a5e404299c72.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/37d1a1ab4b342bddc60a8d02786b23f4842cdbd3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/472523d80015de7d5bbc09a9ee4954b279e80cee.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9430eacab7960adde32fbd510fe66235ab557414.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1e41a27a637d8c00065295fddc869860ebbb23aa.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ae4479eccad86bb2573619c7131611a84dccb943.mp4"
+    ]
   },
   {
     "id": "braum",
     "slug": "braum",
-    "name": "Braum",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/braum",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/40jRWX1Uyts2DqvMVxhGJE/0f6d3012f6b2587d45c6d6700b1562e8/braum_inicio_hanu.mp4"
+    "name": "BRAUM",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/braum/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dbdc080f4852d87442107bda03a24a03dfad021e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6e775d06e65279e00e0ed1e1e11cb7cf315adf05.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dbdc080f4852d87442107bda03a24a03dfad021e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6e775d06e65279e00e0ed1e1e11cb7cf315adf05.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/56d56e6e9a74884f16f73c95a6295708718c9678.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc466afe15ed3c498a6379b67b54cc260094494d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9f114ceaaf602e4525c1fd0b15cf26b30b7fad89.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/83bba8942417acc2eb6380c2f649d961b6be92a0.mp4"
+    ]
   },
   {
     "id": "caitlyn",
     "slug": "caitlyn",
-    "name": "Caitlyn",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/caitlyn",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1oY2AzAkFU06S1cAbFfRye/23dc213dacc46f65911bf8d4a34b9beb/caitlyn_inicio_hanu.mp4"
+    "name": "CAITLYN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/caitlyn/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7c9e7b12b5fdca1d74dd5e01e542e72ac70929a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/044e6404fced0f5050da599ed468e18df9c8afe3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7c9e7b12b5fdca1d74dd5e01e542e72ac70929a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/044e6404fced0f5050da599ed468e18df9c8afe3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f7f4dc1d0403917b0fe3e9168f03fbeac9e4e765.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/524c25d83bd9f93acbcd2b2d4386df68dc83d7a5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2bb5cb8fbac236c38590d9adbdf20fbf68bdc66a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a6aa8559fdb3bbb4db73b5d4a64170fa8596fb9d.mp4"
+    ]
   },
   {
     "id": "camille",
     "slug": "camille",
-    "name": "Camille",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/camille",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1QwYP2C4gJwlUCvvA8Ndqq/c976331d7da8780a9d00ec1b84b649f6/camille_inicio_hanu.mp4"
+    "name": "CAMILLE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/camille/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41c0b66707eef22ab8ac307c3337afce92a7ccef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/90e5351570d4b0628fc516f9841bd74ecfdf0abb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41c0b66707eef22ab8ac307c3337afce92a7ccef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/90e5351570d4b0628fc516f9841bd74ecfdf0abb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8eb3aa80ed1e3dcb254a097f4605e4061f572cd0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/37feb165431f392959c203b80691621b6122af1e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c5b4b81ec3d1f1bb1c3d008bf0ddc11847ae3fd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8cc5666db6cb09ca55ca0406f77c19e870e81e80.mp4"
+    ]
   },
   {
-    "id": "chogathcaracter27",
-    "slug": "cho-gath?caracter=%27",
-    "name": "Cho'gath",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/cho-gath?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2l42IcxocWxVWLb2v1x9aU/9be89cc66b7ac2006c9aad3b78291e5e/cho-gath_home.mp4"
+    "id": "chogath",
+    "slug": "chogath",
+    "name": "CHO'GATH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/chogath/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c44855d195e7e0d95e3ba501bcbc629e8e192dc6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4462ec48fbb7c2085358da65f949042f9c7efa3b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c44855d195e7e0d95e3ba501bcbc629e8e192dc6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4462ec48fbb7c2085358da65f949042f9c7efa3b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3576fe1a880cf3785095e6fb26a5fad04fb316af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6914b03843ff316ade513dc428e1938b9ae524dd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ab387b5fbfc4e66ad3ecbc1bf1f143d223f01ac5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ce9481953894d09a31e0a907ca761e40ec81a831.mp4"
+    ]
   },
   {
     "id": "corki",
     "slug": "corki",
-    "name": "Corki",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/corki",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/lv5NW4RqogGvW8J65375H/c8a7f9acf0441b9228566be780181036/corki_inicio_hanu.mp4"
+    "name": "CORKI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/corki/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a349e39c12637a380e3afaa2dd78a281ba9b7da.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fc6560b0e38471c571f4e8bf64d05bc9a1bb878e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a349e39c12637a380e3afaa2dd78a281ba9b7da.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fc6560b0e38471c571f4e8bf64d05bc9a1bb878e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/afebac477759d81cf5204f9a89a37d650c2cd8d2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba9dedf33fb754902cc63c3c82e0444b9c6d12f3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4e0b55558f6de8d4fc4aaa7af21bf0540226350b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/662ba490aff6226bd33c93484f9efa480de7a7ac.mp4"
+    ]
   },
   {
     "id": "darius",
     "slug": "darius",
-    "name": "Darius",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/darius",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1bP1rV2ZanQc4uiDUVp1RC/ee2a0dc4a85878d715899a8eb793be97/darius_inicio_hanu.mp4"
+    "name": "DARIUS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/darius/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/718dbc3e7a3469998dbfec707664aba54fa7b13b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e3880df8737dc2e9478c1f2d790938de1a277c15.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/718dbc3e7a3469998dbfec707664aba54fa7b13b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e3880df8737dc2e9478c1f2d790938de1a277c15.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ba90fc1bc5b137e93bfdeec550bfb85a94eed07.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/68b9baa664c5e936ba14229fbb78cf06ca9d91e8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7560936d68d97c1809335109c6c049029532f266.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9e1263fcc55658fb1d57124860ed98030feedab1.mp4"
+    ]
   },
   {
     "id": "diana",
     "slug": "diana",
-    "name": "Diana",
-    "lanes": [
-      "TOP",
-      "JUNGLE",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/diana",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2U5zC8SJ9z1HYxMvtsmZ5J/fffa91fe07bc46d50c8844e5fdb540f5/diana_inicio_hanuari.mp4"
+    "name": "DIANA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/diana/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a0bee5ebafef29f1c3c50dee895c808fbc45bfea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/783e55aef27f7b44752178435b04e59f7b870434.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a0bee5ebafef29f1c3c50dee895c808fbc45bfea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/783e55aef27f7b44752178435b04e59f7b870434.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/abfc83f310f6076671b0e3d5e6fcf8b459fca0e0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/65219e60a915e6324fc4b3962ea258db3db1f80c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/eb15bce6a39f28663e30d7c383b5bbe9c91d248e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3048245f616d9292d50b6ff0f2ba1ea4ea1a57f4.mp4"
+    ]
   },
   {
     "id": "drmundo",
     "slug": "dr-mundo",
-    "name": "Dr Mundo",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/dr-mundo",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1f3h64UZhnfLhifLCHVTg3/3289c2fa21cd5d41a54aa57d6be06ab0/mundo_inicio_hanuari.mp4"
+    "name": "DR. MUNDO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/dr-mundo/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/800440c0d31a20e456a347267cb8f72f2707e466.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3aafa6d12269d0e7f63ceecc8c1e346c167c91d9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/800440c0d31a20e456a347267cb8f72f2707e466.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3aafa6d12269d0e7f63ceecc8c1e346c167c91d9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4582fb0aeb7f7225bc77fe8d427ae9e0c7132a06.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32860a23a833a1486f95be45582c580fe2470a1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c1e348ed5c9b44b61ba7d3f9f1388fead27a61b0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8007b7ad58134bf0d77a334018af20564be6b890.mp4"
+    ]
   },
   {
     "id": "draven",
     "slug": "draven",
-    "name": "Draven",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/draven",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1Qe1SB7GP5akeKPOQFOVou/f0bdd210a52398a353bec3609340a861/draven_inicio_hanuari.mp4"
+    "name": "DRAVEN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/draven/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/47b5262c475a76d27198eae276d90236c370e31c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a934ab1bae1801c454c2fd9e36925576134f7be2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/47b5262c475a76d27198eae276d90236c370e31c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a934ab1bae1801c454c2fd9e36925576134f7be2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/153eba43587b1b9c4680c8acc89c1816edbd1965.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb7b3e99b2f67e90d34faaa9fe215a78914ca6d2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3b0f9d2575eee138b9f7736996539026a1355595.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fdae7346872993fa5249f234a23547bd7a794add.mp4"
+    ]
   },
   {
     "id": "ekko",
     "slug": "ekko",
-    "name": "Ekko",
-    "lanes": [
-      "JUNGLE",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ekko",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2AHQ62jA8NMXS4gobUSEE9/669f84ebdaa18223a045840139261a4b/ekko_inicio_hanuari.mp4"
+    "name": "EKKO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ekko/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f9d81d6d01d870b58597b6d971be75fa6e08773.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f830293d013b86f36c5e9dfa69b5528adaf1581e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f9d81d6d01d870b58597b6d971be75fa6e08773.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f830293d013b86f36c5e9dfa69b5528adaf1581e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/73f961e26b61a5f14199f7ee253fdec9e1f1511b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fd9e19d13fc2a930a2b1fd513561e1f0bde50b92.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2218d1ceeebb34315e817977827873cc48aee464.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c89d7d68c89364f08dfd55ca854aa4d72f27cee2.mp4"
+    ]
   },
   {
     "id": "evelynn",
     "slug": "evelynn",
-    "name": "Evelynn",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/evelynn",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2Gak9P7IVudqttGTRcCGwO/e382dffdf23438b4397433f3daa20eb3/eve_inicio_hanu.mp4"
+    "name": "EVELYNN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/evelynn/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6cf6ae8ab90e8dbfc6cf68809cccad53c226d7f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0ed3012852050cd4cf4b5313b126025ceb1ce334.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6cf6ae8ab90e8dbfc6cf68809cccad53c226d7f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0ed3012852050cd4cf4b5313b126025ceb1ce334.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/23718dcd1aac8a54b2324a40c20fd699049bd206.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/07849cdcc4546ce584c1ad3b5273b3af75eb231e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dc13f82eca374cb388fe634023961a2c31f84dbc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4dcb7e45486afdc5a35e1d7c1dd48a1b6c39c128.mp4"
+    ]
   },
   {
     "id": "ezreal",
     "slug": "ezreal",
-    "name": "Ezreal",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ezreal",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7xst3SfEisj15tupzQZeq4/3847169476baaff49ab5de308c9ca9e7/ez_inicio_hanu.mp4"
+    "name": "EZREAL",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ezreal/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/721de7837d0aaeb4b380ebc9f3b291d7167f4dad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/135bf34d91d65cf0742edd843c69a37f2699ac95.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/721de7837d0aaeb4b380ebc9f3b291d7167f4dad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/135bf34d91d65cf0742edd843c69a37f2699ac95.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c47525a2c9ee9a9f67b75e8f594631b8bbd1ab2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ff1783dbe92d692a6700985edc3e082da5d9e737.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/89b15958fa8aeb86ad3dd6363f0380024730e62e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bbae2dc4b408b6307c52105b0263c0d3991ba592.mp4"
+    ]
   },
   {
     "id": "fiddlesticks",
     "slug": "fiddlesticks",
-    "name": "Fiddlesticks",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/fiddlesticks",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3o1yCOVwfV0Xt0YHtxvNyl/d883c7bbb3ae9e84b70539438c24a35b/Fiddlesticks__video_home_hanuari_wild_rift_bestbuild_wr.mp4"
+    "name": "FIDDLESTICKS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/fiddlesticks/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0098e5bb16271d831afe861b2b5818e3a72bfca0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b4112b98ed702466f7d7089f3facd44d6d7fb394.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0098e5bb16271d831afe861b2b5818e3a72bfca0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b4112b98ed702466f7d7089f3facd44d6d7fb394.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e0a5676554882fbff640614d49826313088c49db.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a8ec76929b3c1b6abb161ce2f7d6133fa4fecf49.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1dcc892a9f6dff0d06e6b21b713380dbeeda8ef0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c77d2619e9ca20612cfb4cce43a460157ba49cd5.mp4"
+    ]
   },
   {
     "id": "fiora",
     "slug": "fiora",
-    "name": "Fiora",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/fiora",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2aUM5Jspd0rkRsGMZzt3kp/75bfe4bbe3cae294b33fa4aedc877d7d/fiora_inicio_hanu.mp4"
+    "name": "FIORA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/fiora/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c0c8e5445cc0ccd6f6d97fb620db67e5bb8f574.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7af117514f994559fec28ac6a240149c53263966.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c0c8e5445cc0ccd6f6d97fb620db67e5bb8f574.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7af117514f994559fec28ac6a240149c53263966.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cc05b307ff86611e64ae76182b4b199338c9554.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/32d21fb5968a596e4b2d2dcbc0151373d0920163.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/703876c71e288b2a4286651aef62032c13d7f4fc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d34ec1eac2fb77e8317e5bfef280672e7b2875c9.mp4"
+    ]
   },
   {
     "id": "fizz",
     "slug": "fizz",
-    "name": "Fizz",
-    "lanes": [
-      "JUNGLE",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/fizz",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/18SyFOeIunwLrYvtZLsMke/46c43ea930d6aa98a0c6083075d97212/fizz_inicio_hanu.mp4"
+    "name": "FIZZ",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/fizz/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3477146d1fbd65c66187474bd08f0d12aeb9b9af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e26aae26341d25c58fabbd60fb1b4323a85b87e7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3477146d1fbd65c66187474bd08f0d12aeb9b9af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e26aae26341d25c58fabbd60fb1b4323a85b87e7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6daf7cf5649671c5eebdad8012fbbe86283a5141.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3a8482faf0b5543ca2a9d0de804f561e9645b085.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/be824cebb02ac9cd9c02e51083284cea81f097c2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bcf6561441e6dadb562a69d68c4e5233586a3e56.mp4"
+    ]
   },
   {
     "id": "galio",
     "slug": "galio",
-    "name": "Galio",
-    "lanes": [
-      "MID",
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/galio",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7KSuicbGfoerOSCowNizEK/62eb7357a76658e1fdf12b3092b6e85d/galio_intro_hanu.mp4"
+    "name": "GALIO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/galio/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/64ba88d52b51d4204fd91e3038ddcf12827b1f70.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/851f7de71dcac9acebd8714a73486e3a27a6b41a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/64ba88d52b51d4204fd91e3038ddcf12827b1f70.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/851f7de71dcac9acebd8714a73486e3a27a6b41a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5ddaffade320f7a8dc5ff4a216f513fdfc5a1d57.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6e0978e6158f5add09191cfc7a3f5084e7911c4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27fa497650c91dfa95c407f3ee0a35db586b309a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bf6af593101431b2558759616a0ab18417c945cc.mp4"
+    ]
   },
   {
     "id": "garen",
     "slug": "garen",
-    "name": "Garen",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/garen",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4rBXRFvbdhiqiP76QYihSa/680ff58597de29488afebd351b91729c/garen_inicio_hanu.mp4"
+    "name": "GAREN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/garen/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cbebcbcc98bc0f42a964b5e4b0d2ffaf5f5cd6f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1dfe4e239a0a1c9abb4fd49343db890d41559508.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cbebcbcc98bc0f42a964b5e4b0d2ffaf5f5cd6f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1dfe4e239a0a1c9abb4fd49343db890d41559508.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ad8ef0749c1dcf3d65c76ca8d4e354a2125aa162.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b41a2c31801299ae469854f30f0bcbe20eaa0f44.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/da6881b12074e91611385d95646190d477ed700a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/40ea348bc391e67d432e8a5c4af677ac23ab9cec.mp4"
+    ]
   },
   {
     "id": "gnar",
     "slug": "gnar",
-    "name": "Gnar",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/gnar",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1H3gpQNJW3atgnguMLQtz4/7a4628de8ca4b74ae6055b4c3e9e6483/inicio_home_gnar.mp4"
+    "name": "GNAR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/gnar/",
+    "video3dUrl": ""
   },
   {
     "id": "gragas",
     "slug": "gragas",
-    "name": "Gragas",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/gragas",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2NvlzTvTwlfYdOZzRYyj50/5322f68b7115073da757f1a1ea36bc34/gragas_inicio_hanu.mp4"
+    "name": "GRAGAS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/gragas/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a475e264b267a87dd0f9cd0c8f4982fc410026ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/768dccd5184dabc3a477ebcb0be14465e7cf455a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a475e264b267a87dd0f9cd0c8f4982fc410026ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/768dccd5184dabc3a477ebcb0be14465e7cf455a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7feea54d036680642040410da22f4b2b896d6617.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c7ecd9f044c122278e470afe576e43613044dd4d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f2994152ea76acc10e90f1b0d5df34a0b3b10fad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/08a59f463c893f9f9e13032c32fa9d3a4cb66d14.mp4"
+    ]
   },
   {
     "id": "graves",
     "slug": "graves",
-    "name": "Graves",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/graves",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/60LAAJIQLRfJmeTu2aNswD/dab8216ca96813e7c3229d531ea9c0db/graves_inicio_hanu.mp4"
+    "name": "GRAVES",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/graves/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27855544e1b84e83f89903653aeef57a5928fbbe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/903542c1ae9934a8a4eb4ca45b21a5484cec078a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27855544e1b84e83f89903653aeef57a5928fbbe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/903542c1ae9934a8a4eb4ca45b21a5484cec078a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/28d6299727ceddf7d84255f52444b212330b112d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ae15709d5b5ef0a42eecec05ff7fa5e05bda41a5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5432c5eb9b9996d0d522f8af5a45e3102714a242.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3f330ec65b42b8bbc6ae1cf4b50e8a5e07c421a.mp4"
+    ]
   },
   {
     "id": "gwen",
     "slug": "gwen",
-    "name": "Gwen",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/gwen",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3S2O3CaBij7JfiyD7dxD0X/4ad933159d44a07f366d65e5408166cf/gwen_inicio_hanu.mp4"
+    "name": "GWEN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/gwen/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/776862f949269bf8ea67cd0544605db312f7e094.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b0789e61844ac031f80b0ec9a855080c0cec2c51.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/776862f949269bf8ea67cd0544605db312f7e094.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b0789e61844ac031f80b0ec9a855080c0cec2c51.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bf655e9b693a1a38fd9e029847e3ebd85ecc2f5f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0adbc08d972ddf7a516135ebea269e30b8b382ff.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/248e3901c3b42aef251c3fead951dac8ea38b74c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a145d2de462c2386531d65ce6a8b536851a0917.mp4"
+    ]
   },
   {
     "id": "hecarim",
     "slug": "hecarim",
-    "name": "Hecarim",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/hecarim",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5wiXqMBOSlvOUVz0G6KoXW/305b05a6ebd97c3fe6651c6609715189/Hecarim_home_hanuari_wild_rift_bestbuild_wr.mp4"
+    "name": "HECARIM",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/hecarim/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7137a0c7e183e7adbb7474abcb70c0db3d750052.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/827ec6a7614b8f3b34b07e4adaec3db412975f38.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7137a0c7e183e7adbb7474abcb70c0db3d750052.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/827ec6a7614b8f3b34b07e4adaec3db412975f38.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/eeb0ae169185df716adc4f7a09437e13af23c05e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/df2d902e287ba00df124bd6393bac9048429504c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/10e24358c5e46df4170ee9d3cca96369028c877c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d3a71a1b61ceb0727adb79fc866ac96fb8913036.mp4"
+    ]
   },
   {
     "id": "heimerdinger",
     "slug": "heimerdinger",
-    "name": "Heimerdinger",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/heimerdinger",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/73Etw0rue9UAjY0nun3d6e/ebb64d19540f20f17e479b518df7dedd/HOME_HEIMERDINGER.mp4"
+    "name": "HEIMERDINGER",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/heimerdinger/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce18e40c92a43ea415aa77dc79aebfd9586a263d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/46d77ec880047c0ed5ef2a955e842e151a563913.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce18e40c92a43ea415aa77dc79aebfd9586a263d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/46d77ec880047c0ed5ef2a955e842e151a563913.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a2930b16a7f79918bbb2968894805a5a0d5f3b19.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c662c7383352e5d8514abfb46ae5231c6bb46f9b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce4c92979bd902078f401ca5a12279aba00259b0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/26c7d1dc1dad0cb6cb77dc50285336861e71c420.mp4"
+    ]
   },
   {
     "id": "hwei",
     "slug": "hwei",
-    "name": "Hwei",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/hwei",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5dI4GpNFaxJBXwKIb6MLZV/0e08cb4569db8680e425a037c637a755/hwei_home.mp4"
+    "name": "HWEI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/hwei/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fe5e1e729cee83fa6ed09376b4fa35ebfd86c89d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b28a33cacc4b88059fc2febaaf33c6b58d3bbc31.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fe5e1e729cee83fa6ed09376b4fa35ebfd86c89d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b28a33cacc4b88059fc2febaaf33c6b58d3bbc31.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6f6157f8dc49ffe56c1945076b29094e285276c8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/cb11ae3de82ca2434fa99fd874e4fd0ed3646aa4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6778017c2890eb240c687145820de637abe11539.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7bf7441b6ebed225db495e930e524728729580cc.mp4"
+    ]
   },
   {
     "id": "irelia",
     "slug": "irelia",
-    "name": "Irelia",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/irelia",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5GmvwmUNd8onMWhbZ45Fca/31a73c91be99acc231c7c022e8119ac5/irelia_inicio_hanu.mp4"
+    "name": "IRELIA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/irelia/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cbfc58b62168d43028b3322c75de316ad190691b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fdc33eb21d14ff5781abf3cb038c3c0051429df0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cbfc58b62168d43028b3322c75de316ad190691b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fdc33eb21d14ff5781abf3cb038c3c0051429df0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5925a902f6f12b8d8dc6a0d0f31f9f9404ac1c49.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/32d4fd7c20aa401ac795794482f5712d884d2e83.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3dd92b74693e9ebd4fed740903564d72a04773d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7001bcc44aa6edfadc47cf420402535b7bb79a65.mp4"
+    ]
   },
   {
     "id": "janna",
     "slug": "janna",
-    "name": "Janna",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/janna",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1pB5pI8pMLMVgUDox9Up1G/72f57b52ece28c4e24d7fa14a5bcd16b/janna_inicio_hanu.mp4"
+    "name": "JANNA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/janna/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5d7d61387cb3707b2cd7961c55a244798bf12465.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1ab281bb694372d6f9f45f81baee90b29cfb27f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5d7d61387cb3707b2cd7961c55a244798bf12465.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1ab281bb694372d6f9f45f81baee90b29cfb27f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ae58e099ceaa642e92b1d1c01547d51b08b69a1a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1f2cb99f451a47e137afb9b72072eb8a2111e224.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7d5c0831d074efc4d2c90221a2c212d9e6618a1e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9b6ab1254706d0097352c9a9a2cc43eca811e991.mp4"
+    ]
   },
   {
     "id": "jarvaniv",
     "slug": "jarvan-iv",
-    "name": "Jarvan Iv",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/jarvan-iv",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/cUsSzJxr5PfuNRoByDzlX/e7967d377d70cc559a921764212cfe70/jarvan_inicio_hanu.mp4"
+    "name": "JARVAN IV",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/jarvan-iv/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f539d9801afff0ae1c45abcd6946646fc24f746.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f6c24cf2e8e5a591c07ae057b0830d690c913b9d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f539d9801afff0ae1c45abcd6946646fc24f746.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f6c24cf2e8e5a591c07ae057b0830d690c913b9d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5cd5e5273aeb2bfe95f3e35e1ac507a9022ccdb0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a183420df75eb486641d55012b3fd8b5db6cced.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6c36d3df2a31bbed821fdbaeff2174da2e2a64e3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8551adf76e53c2090690d6b48f14aafc485d32c9.mp4"
+    ]
   },
   {
     "id": "jax",
     "slug": "jax",
-    "name": "Jax",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/jax",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/228ZylyMBtOHo8SeTtCHH/3fa77d6f79718319370a70f842a08081/jax_inicio_hanu.mp4"
+    "name": "JAX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/jax/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c59fba74c268c3f80a483083cb787ecfbc10abb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eef79a4de7a316fa50194850c5569b903be6b576.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c59fba74c268c3f80a483083cb787ecfbc10abb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eef79a4de7a316fa50194850c5569b903be6b576.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9a057af3a0cf63dfc510643d972774916b6e0790.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b6f60c8a9c63b83fb4e25db1547e587f89afa3b7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc6c7c7a8fa813fbe206f89989d81b6f54e4d173.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e8601904a593aea2d1c0d6ee9d45f422eeb99dbe.mp4"
+    ]
   },
   {
     "id": "jayce",
     "slug": "jayce",
-    "name": "Jayce",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/jayce",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/17HkFN7eskWWiLKFHcrS7L/1344d5779802d4803194b311a44822eb/jayce_inicio_hanu.mp4"
+    "name": "JAYCE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/jayce/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f24809aa7a87b615d397ae05bf430c99b5d80c58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5a9bc40b33ca1c4b2b4011f5dc26b75efff9d8ef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f24809aa7a87b615d397ae05bf430c99b5d80c58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5a9bc40b33ca1c4b2b4011f5dc26b75efff9d8ef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/679697e44e3cb31ea21fd2ecb245e67aa35d64a0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/527397a179c274294e8d8d620bda93e4136e4241.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5a4a03cef3965050e88377c69bd553bfe3fd985.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/852731b84b54861dff8cb94d7c1537a66f64fb58.mp4"
+    ]
   },
   {
     "id": "jhin",
     "slug": "jhin",
-    "name": "Jhin",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/jhin",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/jbJqyn3w1dn4b5adIbHRp/828de98fbf1f9c6a52113d839ecc92a2/jhin_inicio_hanu.mp4"
+    "name": "JHIN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/jhin/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e6a4b0080c56b2417f458f5f9efa323877874c0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b8f85702bd8fde57ca32815abebcc29ec4446b4b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e6a4b0080c56b2417f458f5f9efa323877874c0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b8f85702bd8fde57ca32815abebcc29ec4446b4b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9b1db2076182639a8b7ece8f439d786073242556.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3b67f24c14d28908c7bdb67c40be1a4adb1c4538.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9ec80dc0dd6707b25e1acc9edff80341c2a3ae5c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d0419ca6be65d6a568dfac85e1ff9dc75aec9b44.mp4"
+    ]
   },
   {
     "id": "jinx",
     "slug": "jinx",
-    "name": "Jinx",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/jinx",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3M8xX7uxFM2rCabh6kT9iz/1c726c0a8d3dd17f8c7e3884f38e01fe/jinx_inicio_hanu.mp4"
+    "name": "JINX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/jinx/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/020928efce26ed846764475dce2cdd0c1fbbfab8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d30d4b6c186d3cc1b230d8bccf8f2260d02a8aff.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/020928efce26ed846764475dce2cdd0c1fbbfab8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d30d4b6c186d3cc1b230d8bccf8f2260d02a8aff.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8ef378364dc17511b1330d6d5f7c41ab7e228b1a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/194c44635fb66ea8142a7dcdcca0d49b2582019e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3c1b720f6c247ba417556d9cc25eeb0ede2310a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e176bc4d17e65cce0f811f2f703f38b375a6c45e.mp4"
+    ]
   },
   {
-    "id": "ksantecaracter27",
-    "slug": "k-sante?caracter=%27",
-    "name": "K'sante",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/k-sante?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5TcJQZTHmqcqeQQRfisr9X/2137c25d074270b9a9128ff4bbf633b1/k-sante_home.mp4"
+    "id": "ksante",
+    "slug": "ksante",
+    "name": "K'Sante",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ksante/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c655ac09a2e07c13d7a7bfb0402b8c255d36ea7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/262e399d3ff6f73e0038e848fb6501bae804d825.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c655ac09a2e07c13d7a7bfb0402b8c255d36ea7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/262e399d3ff6f73e0038e848fb6501bae804d825.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/45b9c27bd42f340bfe52a729eb98bc831b3776e9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ebc0bdb76f23a741fa41c6464380ddf95ed16eb9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/40add2024c9dbd4db3799957286e719f21150243.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/099cd97aec1678f9cf36fbe13d3d4c65178e90da.mp4"
+    ]
   },
   {
-    "id": "kaisacaracter27",
-    "slug": "kai-sa?caracter=%27",
-    "name": "Kai'sa",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kai-sa?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3KZFJT4sGpxUM5NueH6gsb/8d8b2b92bc82b273b3bd361cb77cb032/kaisa_intro_hanu.mp4"
+    "id": "kaisa",
+    "slug": "kaisa",
+    "name": "KAI'SA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kaisa/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f7a855343f6b16a1fe30fb240ea64976f023bdab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/35ae1639300370804f7baa08c8b4b54959d23111.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f7a855343f6b16a1fe30fb240ea64976f023bdab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/35ae1639300370804f7baa08c8b4b54959d23111.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0ce275aa20161ac8a79674401a186924b0fd4720.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/895eec74a2874af21d9602b65cbd68f7cc753ee1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8afd84b76547f91c33dc4e751ed89f78338be9a0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf4f6d523e12ef866444a3708b6c4ac6086d0731.mp4"
+    ]
   },
   {
     "id": "kalista",
     "slug": "kalista",
-    "name": "Kalista",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kalista",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2MY2Ar3BVuL84D7pZCCkJd/a46a0c4dc4ce34e46bf215c629b5510c/kalista_home_bbwr_hanu.mp4"
+    "name": "KALISTA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kalista/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e30ecd61270a32f0c815733e7662fa34fc1558d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/56ea3ab4801785d8e4ff326c3b6d590dd81bd8ad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e30ecd61270a32f0c815733e7662fa34fc1558d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/56ea3ab4801785d8e4ff326c3b6d590dd81bd8ad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/79e16daa298ccf3c8f0dfd82fa02d1dab16b4e9d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9bbf1c19210edeb23ec22bee0f0aed81eed418cf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8e6b9b19060ae1a1111239e5b0a13022df4e15bf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3ba5b40185f27d24a4b43a8aa9d5429981c54176.mp4"
+    ]
+  },
+  {
+    "id": "kassadin",
+    "slug": "kassadin",
+    "name": "KASSADIN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kassadin/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e40dd72f59bc30c4dda8eb544fac59e3365be09b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a97c344b5bca92cbcb94edde6cc907f3d250afa0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e40dd72f59bc30c4dda8eb544fac59e3365be09b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a97c344b5bca92cbcb94edde6cc907f3d250afa0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/aec030bbfd50bb0cfb1ad97c53ce6de53577f507.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9d0a4513a61aa0bb756cb6b4ed012a6a62220daa.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0bd88e64a4272976038d8d4007bbdaf54e2cbad1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ee4e10aa2d37f93473e64d89d84dcd4ed8db21e6.mp4"
+    ]
+  },
+  {
+    "id": "katarina",
+    "slug": "katarina",
+    "name": "KATARINA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/katarina/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6109f90c2d5ba3047b88401b71eb0f42c2a3c1b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/da74bb5aace60b5b3839dc503ad79d49fde007bf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6109f90c2d5ba3047b88401b71eb0f42c2a3c1b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/da74bb5aace60b5b3839dc503ad79d49fde007bf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a11bf669361e778c0ca8330c41a85942d50d00f9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8720cd3df2c29252152a280d875e0d2dca3c3153.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bd7c38e0d397aab297b0dbef26e6dad18f662216.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a8fc114a2b6214b04b3042c319f813c3aed77ece.mp4"
+    ]
+  },
+  {
+    "id": "kayle",
+    "slug": "kayle",
+    "name": "KAYLE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kayle/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/561d47b12261a6e5526b2c72b4ada9b7da3b0aa2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c55f5dcbaa8215416113306a7834ff3becb303f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/561d47b12261a6e5526b2c72b4ada9b7da3b0aa2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c55f5dcbaa8215416113306a7834ff3becb303f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2e9a94443aa2e4e9c9170d241d0a0f24916210a1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/135f71d14b30dea23c724bf23f757e1e4f6d7526.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6847992123a98a3799f26d7f3f1c5b353d99a46.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4d3bf1688376287599faefa44be756b8c08a695e.mp4"
+    ]
+  },
+  {
+    "id": "kayn",
+    "slug": "kayn",
+    "name": "KAYN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kayn/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a148d772b6e2c69e5402d2fc0bc0bb8457327340.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/13fa1bda4c5bf03e73b71653d5bc63cd437193c8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a148d772b6e2c69e5402d2fc0bc0bb8457327340.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/13fa1bda4c5bf03e73b71653d5bc63cd437193c8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0d6be28a7dfd17d74994b6df3ecd60dd26c7290c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5889f9812af5021bbb3f343c566003e38601b107.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/28d02b2ce0c37ebea3f7cf4e839c2ac0c7b7ee61.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/940595e561cda53f3cb7c0cf3eba4f60f52c8fc4.mp4"
+    ]
+  },
+  {
+    "id": "kennen",
+    "slug": "kennen",
+    "name": "KENNEN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kennen/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/087d6f86955a5b5067307b6ceed58b66f16b9090.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc874d466ea3c6d0c5988e662788eafb294e5484.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/087d6f86955a5b5067307b6ceed58b66f16b9090.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc874d466ea3c6d0c5988e662788eafb294e5484.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e85584b96b2ef1bb9eb80f3b78be971b3d920e0b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6dae2137ebaa05583c5d8e83bdc90af4674a1664.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5540b023c3b805e5118acb8003cb21878b7fee0f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0d001dd8d11e33568e60a8bed3fcd9565854e7ed.mp4"
+    ]
+  },
+  {
+    "id": "khazix",
+    "slug": "khazix",
+    "name": "KHA'ZIX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/khazix/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dfced93cd2cf0147b941a6eebd75d18ab2812971.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/34ab877980af46b075d5e1d47b110fe339c20357.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dfced93cd2cf0147b941a6eebd75d18ab2812971.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/34ab877980af46b075d5e1d47b110fe339c20357.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/483b89eb6f88c0b0f9297c0fde170dfe3e6170ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0ff3f5b405163fe5794e19feaeaa77b42e48b643.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc27a40a8b9048d0c5c9f8536278dd59a44b79b1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2b6a3bf785f47a3a321859a20503ee6fd889332d.mp4"
+    ]
+  },
+  {
+    "id": "kindred",
+    "slug": "kindred",
+    "name": "KINDRED",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kindred/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ff486e4683855b80efca1c051a155b9e7432d4ea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3bb5a1708277546756fa4dc2d7e5c900a14590cc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ff486e4683855b80efca1c051a155b9e7432d4ea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3bb5a1708277546756fa4dc2d7e5c900a14590cc.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/cb38417bf908d841ee7cb15f7adb6e014ef6182a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/eeda22bae65310ceef0402f96bea5c91529a7de5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1176191fc671464a64d61ac3c3cf6556b01f853.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/97932129b1554a8defbcb6eb8e0d39fd53f1bda9.mp4"
+    ]
+  },
+  {
+    "id": "kogmaw",
+    "slug": "kogmaw",
+    "name": "KOG'MAW",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/kogmaw/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ae0927f50157921835af459a366f7370dffe713.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/391c55e8aca3963179d21e77b1282c0b8cc53ff7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ae0927f50157921835af459a366f7370dffe713.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/391c55e8aca3963179d21e77b1282c0b8cc53ff7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5317b61f251eaf5267528c2ff425e9b041b76b57.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8a8a6e2c058f291c7e3c1715072ba3b47bf54236.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e433de8ce8d9c7555bd19d65ca2aadb12de0756d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fe27fcc17486630b3887d9ddcd5f01e13f8a5613.mp4"
+    ]
   },
   {
     "id": "karma",
     "slug": "karma",
     "name": "Karma",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/karma",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4SYhHD85HgU84oJdMrS1dp/fca197e9453d9e31e0f09fdab1d899ad/karma_inicio_hanu_.mp4"
-  },
-  {
-    "id": "kassadin",
-    "slug": "kassadin",
-    "name": "Kassadin",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kassadin",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4NyTghLitUQYCjRK8EgJGN/e2ddbe27869b28ff8c8de41fb02eb52a/kassadin_inicio_hanu.mp4"
-  },
-  {
-    "id": "katarina",
-    "slug": "katarina",
-    "name": "Katarina",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/katarina",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3GRvBvXI56ZGYgZ9SlJ2wP/68518b79362d6497e49f0a134a3b7c56/kata_inicio_hanu.mp4"
-  },
-  {
-    "id": "kayle",
-    "slug": "kayle",
-    "name": "Kayle",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kayle",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6q71qnV32OEYcwKlFVj2g9/441bd45b5177874430899bf1711f08e5/kayle_intro_hanu.mp4"
-  },
-  {
-    "id": "kayn",
-    "slug": "kayn",
-    "name": "Kayn",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kayn",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2FP1vtpkTEm4NrJBxEQCqP/e72e10894d079f69691166627f454b1a/kayn_inicio_hanu.mp4"
-  },
-  {
-    "id": "kennen",
-    "slug": "kennen",
-    "name": "Kennen",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kennen",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/WbGj0LrsOnOCMlEk3u0uF/1d6ae86461a3f541b91d5c017675ebab/kennen_incio_hanu.mp4"
-  },
-  {
-    "id": "khazixcaracter27",
-    "slug": "kha-zix?caracter=%27",
-    "name": "Kha'zix",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kha-zix?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/23LZMW6G6Nrmo7xmpTvWiB/d1373ea23d694c95d2ee2057a91a734d/kha_inicio_hanu.mp4"
-  },
-  {
-    "id": "kindred",
-    "slug": "kindred",
-    "name": "Kindred",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kindred",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4NOEjJB6iXt5UbbKC6ygKO/528061d000a9e118b513b63dd8f0c911/kindre_home_hanu_bbwr.mp4"
-  },
-  {
-    "id": "kogmawcaracter27",
-    "slug": "kog-maw?caracter=%27",
-    "name": "Kog'maw",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/kog-maw?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7wH9cItWtEhbfRaLGi7ZsB/b720fac2ee815f48b4a06b204c122b87/kog-maw_home.mp4"
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/karma/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f779651c88fde9b80103afd892dd843a0e12227d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96fa5bb113ca6d4ef71ff1038eb7c2ef01db7bc2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f779651c88fde9b80103afd892dd843a0e12227d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96fa5bb113ca6d4ef71ff1038eb7c2ef01db7bc2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f9d85de5a17aeaf43fb6a80b53bde96831b2d590.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5b4baa115e13512cef03dd9f93fac4a475655a83.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f6bcbf820b556ed9fe059a0a0494bb6c16037fb2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9e1c9327a1eb1c5fc902c5abc4fff485b50c0b99.mp4"
+    ]
   },
   {
     "id": "leesin",
     "slug": "lee-sin",
-    "name": "Lee Sin",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lee-sin",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7xElU9XXnpXJdnyc9ovEEd/f103f84990851e9f180ccacf473f7396/lee_iniciio_hanu.mp4"
+    "name": "LEE SIN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lee-sin/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fe2cf0e8ac9a0ef9206acd845e1346da359ad3e9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7fc9c84e969da41b6cd9733ce1315dc3dceb7767.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fe2cf0e8ac9a0ef9206acd845e1346da359ad3e9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7fc9c84e969da41b6cd9733ce1315dc3dceb7767.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1fc55e43259f1ab5848bf44bdeaa6b1d42e7473a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/58aa51b982bd3ec53cd4e378ed26d8310a65e02f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1bb3d0d0f30f009489d4dec2bf3a08c5666f3b59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a816b8796b77a7ca6e82d397e8f73dced8d9bc68.mp4"
+    ]
   },
   {
     "id": "leona",
     "slug": "leona",
-    "name": "Leona",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/leona",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5sdMOZ39Eqk7pVbUuwGZp7/865f04c410ad35f1d28d8a6f663ec383/leona_inicio_hanu.mp4"
+    "name": "LEONA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/leona/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6688ce5003fa77ab7959b1c3d4048bb6f80deeb2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d03676e92a99ada6e4de95694fd146098b4af9b9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6688ce5003fa77ab7959b1c3d4048bb6f80deeb2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d03676e92a99ada6e4de95694fd146098b4af9b9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d03676e92a99ada6e4de95694fd146098b4af9b9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c774335445144678845f370b720c36dc4d76508c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e48f5c7a876c5f5c7c5332e3850bbad55d0b3318.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/58ef7d00cbd08471c7ae7e7240afab618a898a52.mp4"
+    ]
   },
   {
     "id": "lillia",
     "slug": "lillia",
-    "name": "Lillia",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lillia",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/B5y0ZvU92K7Sh79yteYbu/a1200c6c5f9960bd3e0461dd642110d8/lilia_intro_hanu.mp4"
+    "name": "LILLIA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lillia/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cfd3e6c886289bfcb6db7ccab4f0ca689b327382.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/61d44c5024e3fe67c373bea303700e115ecd829b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cfd3e6c886289bfcb6db7ccab4f0ca689b327382.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/61d44c5024e3fe67c373bea303700e115ecd829b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d4dbb779456b49aff59a9dca1dbbd3e5056529e1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d0739e4867425e1757ac342bcd114d4b87772564.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5ab7b80320a3e114e475080f74a373a71c1615ce.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/15bd7c4edaeb3ef4927129ddbb2d79880db6cbc7.mp4"
+    ]
   },
   {
     "id": "lissandra",
     "slug": "lissandra",
-    "name": "Lissandra",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lissandra",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2dVGbleI445XOAXUSmHXqt/8ce452005f77ccfb0d306f3c9883f63a/lissandra_hanu_bbwr.webm"
+    "name": "LISSANDRA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lissandra/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e7291ab6589e83687f82493dc992ac54ab8b1df.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96b227b070e7926dd0cfcd25f75ad2335efb7992.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e7291ab6589e83687f82493dc992ac54ab8b1df.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96b227b070e7926dd0cfcd25f75ad2335efb7992.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fa875ea606f140b4f8c41bac0d96eb7e25762830.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eaebd98cdb0ab9c820f5155b71310bfc89c9a9b3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1dc889562de2f5d662995372e9bf1f17deb01d1a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/65b1bbadcd5ee6e2d97eb91b8f422c7b61d989bc.mp4"
+    ]
   },
   {
     "id": "lucian",
     "slug": "lucian",
-    "name": "Lucian",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lucian",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5cP8MI6ma2EG7Vo3Az97Gp/5e6811840812f55139d0dcf876e1a3e0/lucian_intro_hanu.mp4"
+    "name": "LUCIAN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lucian/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5cd7e5391f4d93ec10dd11cd5e7442373716c89.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fadad9074ffedf8e72a8be5d3b264339f9ea2e63.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5cd7e5391f4d93ec10dd11cd5e7442373716c89.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fadad9074ffedf8e72a8be5d3b264339f9ea2e63.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/415677945d73c17122e9ab678efd7be546fbaa3d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3b0dbde0bf40ca7404acd15809fd1924af6eb1cd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3ac68548a8098f3514de48c55c91f20b2d2558ee.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6374f34d0e68b93ff714745a2fd408309a058966.mp4"
+    ]
   },
   {
     "id": "lulu",
     "slug": "lulu",
-    "name": "Lulu",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lulu",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2MvYflkbAoO8Swydw2tBFj/8bf874bb2640a4babe3a244321cab15e/lulu_inicio_hanu.mp4"
+    "name": "LULU",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lulu/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d691f38484d4705ba81415c1dbc82007d47d8532.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3fc8845e0b8af1db36551afade95b6bd6586feb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d691f38484d4705ba81415c1dbc82007d47d8532.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3fc8845e0b8af1db36551afade95b6bd6586feb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba84f5f46c7f2aef986372dde29f111d4f6ad15f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd17c73d09f6509e92e7157e544ddca70659c924.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a4c8d570bb5fef380327fb976307e4e05a4045af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/216cb7b5abd3e40b3474a29f282cf51ae1cfe678.mp4"
+    ]
   },
   {
     "id": "lux",
     "slug": "lux",
-    "name": "Lux",
-    "lanes": [
-      "MID",
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/lux",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1uS6A3NigdKnJSqujrg9PP/90a3e675cc5f64f7db4c4e8c3f1becb5/lux_inicio_hanu.mp4"
+    "name": "LUX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/lux/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d7c63924dcdc7668dd484ef6cd8b035e86864257.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c119461b59888cae6c77a4f4166ff3f886888a4c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d7c63924dcdc7668dd484ef6cd8b035e86864257.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c119461b59888cae6c77a4f4166ff3f886888a4c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1aa08ea6f34dfb0255c77291881f2d40480f0245.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f9cecde17c2c7e072358b6602e026a6887bd6e8b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/207e9ab4362556e6ad2a033d42add52dbfcee311.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/273a8741c07c0c76a1833d8f69ee0cac277f1125.mp4"
+    ]
   },
   {
-    "id": "maestroyi",
-    "slug": "maestro-yi",
-    "name": "Maestro Yi",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/maestro-yi",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/71UpIjUz55iYsw3yQtZefl/e90b9b80a29e6e7cf69c8700bb698f22/master_yi_inicio_hanu.mp4"
+    "id": "masteryi",
+    "slug": "master-yi",
+    "name": "MAESTRO YI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/master-yi/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6adf1aa5828b911302b34ea4ef68c371ff401148.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/91cc69667980f21927a62cfd31d785b3233d3b80.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6adf1aa5828b911302b34ea4ef68c371ff401148.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/91cc69667980f21927a62cfd31d785b3233d3b80.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a88ddf1934a6c0580d8510e6f025cc3bfcb18603.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/aaa94245e247c84ec7f63c44cf5ae87dd477f5bf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/55fca812bb81eb6d7bc4c0e9eae55401802e8522.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b6a058df4d2ab0f2ff1fe2e361d0b0bd6337785e.mp4"
+    ]
   },
   {
     "id": "malphite",
     "slug": "malphite",
-    "name": "Malphite",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/malphite",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4ufVyORlMKbBWtLGdWucJd/88c989f44d0c5aca1cfe9f188ab75bae/malphite_inicio_hanu.mp4"
+    "name": "MALPHITE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/malphite/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c53aa61c66a0afee5ff012bace6adeed3dc0efa0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c0f48a68e3c6ff7bf4319a0cd4a5cd11388a4610.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c53aa61c66a0afee5ff012bace6adeed3dc0efa0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c0f48a68e3c6ff7bf4319a0cd4a5cd11388a4610.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b0cdb6939d23af04a8cb9ca2c8efed24c6b1b33e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/78050154ebf275e298b32bfc69fd55c18eb32c86.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c22ce4986b3d4c2e70f33e7c17c695e28f253829.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ecb634815030e7fa0277ae404cbfd21c462ca990.mp4"
+    ]
   },
   {
     "id": "maokai",
     "slug": "maokai",
-    "name": "Maokai",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/maokai",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1YXZyNeGejldXay2C0pJZ2/4110e1438537268dd0a22ecffee07e43/Maokai_home.mp4"
+    "name": "MAOKAI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/maokai/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0fbd66e6f0f75e1725b84cefff33678bc5974470.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/debf32b49653060732122f1155e8ecc5a8946fbf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0fbd66e6f0f75e1725b84cefff33678bc5974470.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/debf32b49653060732122f1155e8ecc5a8946fbf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/509551ba7d279883005bf7f006e18cdebe4d0e08.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ad8f0e783c97503a4dcd39cd7a39905b3f666772.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a97b2095e63e53de0ed7d4f5067068aa22c09a0a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/224357dc25bd4f090626ad592657db98072e52fb.mp4"
+    ]
   },
   {
     "id": "mel",
     "slug": "mel",
-    "name": "Mel",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/mel",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/b6caXWgeioQnfAkHe4n4e/1b4b9d8013f7d1493d2325b8b4d2bca1/ahri_inicio_hanu.mp4"
+    "name": "MEL",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/mel/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/41881d40fb7fe0ba36d72659a227b03dd352e252.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2b78982f9082edc8e1f9a05c0b04c1f428e85ac6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/41881d40fb7fe0ba36d72659a227b03dd352e252.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2b78982f9082edc8e1f9a05c0b04c1f428e85ac6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e7e3da5fc48ae17101dcd3c3b6471f53265b1c5a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3e94b903bdefc89b143c91e8870d5ee678d3fea8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b3cde3cdd7df99aa348d8f6af571aa50ccd850e0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/15e5542cd410d052c4a6e3ae530a5a610d93125e.mp4"
+    ]
   },
   {
     "id": "milio",
     "slug": "milio",
-    "name": "Milio",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/milio",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5uQ12LRe4HwVRDUPYOwp7k/751dfe6d80afcf6cf4a00c1dc5d1e9da/milio_hanu_bbr.webm"
+    "name": "MILIO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/milio/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/65939f689279f10c1e980a5070bf688fe277e738.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7ebd22aaf40ccc3e71a3855be8c5b34937e0efb5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/65939f689279f10c1e980a5070bf688fe277e738.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7ebd22aaf40ccc3e71a3855be8c5b34937e0efb5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/228a5a8d89c499732c35e146d3aaad8812b87bb4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f956fc25f93b37f49a2b4baa23a6808df4e938ad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f81f66a27ebe34d2ece35550655742117410816.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4ec15694f84287ec58178755ede4e9ffa3dc310.mp4"
+    ]
   },
   {
     "id": "missfortune",
     "slug": "miss-fortune",
-    "name": "Miss Fortune",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/miss-fortune",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/19dlxeG5Wiqf2UHxENS3In/0937566e02385d14197e626bb2db4278/mf_inicio_hanu.mp4"
+    "name": "MISS FORTUNE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/miss-fortune/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8820d38ffb8b4270d545f0a6c1867f59d7b84a07.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f513b86b43e0427f1e282811ccaad994f5a72a61.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8820d38ffb8b4270d545f0a6c1867f59d7b84a07.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f513b86b43e0427f1e282811ccaad994f5a72a61.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6b2309586938e8b42684db8ac1344bdfd000b16c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0583e0c29006e44e443035d339fbfee00d1e042f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06dbac7e4b9d938da46f6c8465500d0099da984b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7eda26f190286f6b44d75f232676ef3b3df52500.mp4"
+    ]
   },
   {
     "id": "mordekaiser",
     "slug": "mordekaiser",
-    "name": "Mordekaiser",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/mordekaiser",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/s7lx2n59kvQXurWOvudLW/2facdf51a55c50f17440691326043cf5/mordekaiser_hanu_wwbr.mp4"
+    "name": "MORDEKAISER",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/mordekaiser/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba6a541a9ac6f09df2c156d08e97fb32e6545d1c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/10a5682a8f6f4752f41f65df89de019a926945e3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba6a541a9ac6f09df2c156d08e97fb32e6545d1c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/10a5682a8f6f4752f41f65df89de019a926945e3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6e2251bd78bad2b26c8422a2157397133238c8d0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0522a9c32be6ad1ff330969cd2314c6b2175c603.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a158a466bdb9290c55d1188454148a1bda8d3745.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2cd9bf98a914750478298744df7912c0fb270f23.mp4"
+    ]
   },
   {
     "id": "morgana",
     "slug": "morgana",
-    "name": "Morgana",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/morgana",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6X6IQHJengxrTBJmrefyhC/2b217b2cad17d891d3edda43600b4c6c/morgana_inicio_hanu.mp4"
+    "name": "MORGANA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/morgana/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/24a7728ef32afaa45f51f0f6698b70d0fe8094f1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ed5a4a223b1250e84708afd8ca1aaab1e5c5f68c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/24a7728ef32afaa45f51f0f6698b70d0fe8094f1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ed5a4a223b1250e84708afd8ca1aaab1e5c5f68c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c82a0d7991b7ff8ef3d4a350e578407f2f141c8e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6f7b868a52925205d68ff034b96a743cb0b3b631.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6b13e420dae8e8f1b22db88127d37f2755cf5494.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/66a495c7c03598c38a2d2c926931f6d91f2f367e.mp4"
+    ]
   },
   {
     "id": "nami",
     "slug": "nami",
-    "name": "Nami",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nami",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5uyOGsIzCghT237DIi1D5M/b635a057d9bc2c00bca3e59bd30482dc/nami_inicio_hanu.mp4"
+    "name": "NAMI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nami/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ece0aff1cd030d9f0bf26f5a5f9ca07ad7e4ffc7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf8fc86766773435a7b132da8a17837b4703c5e4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ece0aff1cd030d9f0bf26f5a5f9ca07ad7e4ffc7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf8fc86766773435a7b132da8a17837b4703c5e4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2588b49af6bcf86f6b8a7802e76026a905887d25.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/10cbd94576d0c7b0378e01b49dc55abb0aebccbb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a6915253631bfe26de0cd8dab2dcd7397cdaa661.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bb878cd1e36afded56653c3e49fb616d2fc92fe3.mp4"
+    ]
   },
   {
     "id": "nasus",
     "slug": "nasus",
-    "name": "Nasus",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nasus",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3j7302JtVsMFGBWZJPZ9O7/d574a3a3f11dce4d453378814f93bd0a/nasus_iniciohanu.mp4"
+    "name": "NASUS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nasus/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1a90116aa45649b9028cb97186f187f28f1e79fe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41065e71a9395a9b19f3aafc4efc3825a89c4be0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1a90116aa45649b9028cb97186f187f28f1e79fe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41065e71a9395a9b19f3aafc4efc3825a89c4be0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0b98f403dc72e30e72af84259801c9010ed87042.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3da356e1f3c01f303d37e3e6cc05525937fee101.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bdd05195e1eb89f0ed498f3e6d695938ee88b7cf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/beaf48682beb60d6ddf41278fd6a175724e565a1.mp4"
+    ]
   },
   {
     "id": "nautilus",
     "slug": "nautilus",
-    "name": "Nautilus",
-    "lanes": [
-      "JUNGLE",
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nautilus",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6Ykt3X9Kf3EpPWM2OTy1J6/3c195abec8442e4b46ab6d0684585452/naut_inicio_hanu.mp4"
+    "name": "NAUTILUS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nautilus/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a25913239c0fd7ddf95c951d5995999807f833d4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7de7666fa9d08a3bc9af541ccc4102be6febcf03.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a25913239c0fd7ddf95c951d5995999807f833d4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7de7666fa9d08a3bc9af541ccc4102be6febcf03.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/61f2690981146ddc98ff6d0d50ae28174be4df81.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/aef9300be65bd76b39baaa560d8184e265942a55.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e3dbd030a4f73880438463e069f6a6dd61aaaabf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/115a4f826b905677b64d123558f412f21b16675a.mp4"
+    ]
   },
   {
     "id": "nidalee",
     "slug": "nidalee",
-    "name": "Nidalee",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nidalee",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4trAJNFN6VtQDNSIqhauZi/ba8ee259d34728ab84b012fc5c7292df/nidalee_home.mp4"
+    "name": "NIDALEE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nidalee/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1ccff21e4ec9ec99f8d557b1e63b6cdc4bfc8e2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d09a6805b0e2e5bb4e4f7d8ecbd607a2198f260e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1ccff21e4ec9ec99f8d557b1e63b6cdc4bfc8e2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d09a6805b0e2e5bb4e4f7d8ecbd607a2198f260e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1abe920fc142d65237f027e2bb63ff415911c2f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e0d74c1a65437c88d99e6f092f23b018f4ede41b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9240878f94e79ba46c1ccd6332316fa1cb49449a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/752cc7f942b300a4dbf2770da2c63e18751b48a2.mp4"
+    ]
   },
   {
     "id": "nilah",
     "slug": "nilah",
-    "name": "Nilah",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nilah",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4L2cJwBdnmDIinjmyKVpWr/f70dd4a24db9d07189cb5312fe5149dd/nilah_fondito_hanu.mp4"
+    "name": "NILAH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nilah/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c592fa2b3b6c60b869d48b02e945939b5a9e0ff.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c94e23a5702445e1effe543b4058b9867e71dbf5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c592fa2b3b6c60b869d48b02e945939b5a9e0ff.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c94e23a5702445e1effe543b4058b9867e71dbf5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a711b32ff8caa0c4071decdddf8c6fd55907e446.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5fc8ee71b7f32737ff0a5a00a52251bbe80b284a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1ba7139993544e1c1c0011694eeb002665c30d0a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4842428e3722fd3817bcf4cbaf52d1fd646600f.mp4"
+    ]
   },
   {
     "id": "nocturne",
     "slug": "nocturne",
-    "name": "Nocturne",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nocturne",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/WlXkqBJWNYKSmoeNc6Seq/aebdd0d412b62b453ca82372c64f20c2/home_video_nocturne.mp4"
+    "name": "NOCTURNE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nocturne/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ab12f4af4383831b190ed1b52a537476c90174b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bc7d9aa642319c05658d05ea0f48c9d940ffb7e8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ab12f4af4383831b190ed1b52a537476c90174b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bc7d9aa642319c05658d05ea0f48c9d940ffb7e8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bbb1a16e22a558ca69a9a3c84bc89d0c5e484282.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b08d3dd834e401db9f9fd5bdc20d46e903b44d98.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a9dd1ec96ab645a230f419bcd7eafe6cb001dffd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/75923fbd6b0c2d38529d2fab6fd728bdd2232c44.mp4"
+    ]
   },
   {
     "id": "norra",
     "slug": "norra",
-    "name": "Norra",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/norra",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1b0vXMEhPa1BJDP5YtmJ56/3b44ca3e3b68f3edfc4df9507620165c/norra_home.mp4"
+    "name": "NORRA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/norra/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/acaaf4ca851070d496137ec0bd21d66cab905412.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c6b5b631188e52df2d80ce27a64a0f69690c5611.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/acaaf4ca851070d496137ec0bd21d66cab905412.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c6b5b631188e52df2d80ce27a64a0f69690c5611.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d7e7bd1e8782ab35b20160e0297a8afbfbe02b55.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/25b71ee5e2a2ef4a47eb03ccfde8099ab1ef629f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/49b7fe06c46296473b38202b4ad9408399861db4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/673ef5ceaa01a07106acc35f2c7de80f4356c7d1.mp4"
+    ]
   },
   {
-    "id": "nunuywillump",
-    "slug": "nunu-y-willump",
-    "name": "Nunu Y Willump",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/nunu-y-willump",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/Zue7wsGdd7I5CCJ7Rwz1C/0a8eafb7b2f700e19174f12bcc3db226/nunu_inicio_hanu.mp4"
+    "id": "nunuandwillump",
+    "slug": "nunu-and-willump",
+    "name": "NUNU Y WILLUMP",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/nunu-and-willump/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5f372850e9278adb82138ad798e487b84061a3c2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2b8dba4c10814678be5b2d97013b7f66e4ca6a59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5f372850e9278adb82138ad798e487b84061a3c2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2b8dba4c10814678be5b2d97013b7f66e4ca6a59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7b3571aa422311809bd926f3e9de677b3e970c53.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2e7d6d878ffa4bf50d0bf0a0f750d2186ee1fabd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8a93ca4db6aa85272d8cc1ae66df6e79e76bc1ee.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b92bc00ed3796640706d4b5a8263fcb6668eccea.mp4"
+    ]
   },
   {
     "id": "olaf",
     "slug": "olaf",
-    "name": "Olaf",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/olaf",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/oUT2fSvaERtk5H6c6076Q/35227b9ba3cbbaf5bfde498b65221c2f/olaf_inicio_hanu.mp4"
+    "name": "OLAF",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/olaf/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f5e64b6508662b3303ac852636b69dd31d695353.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3e63c36ef9c45eb9f57a69647fc4226e49dcdca4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f5e64b6508662b3303ac852636b69dd31d695353.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3e63c36ef9c45eb9f57a69647fc4226e49dcdca4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9f8f6ffae16f2e969739c2fc21c3c97b566a974c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f10ffb568f8f577468f8ca310851c2c9b5d98d1a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/90ee4c7710be5aac278ac9ce169422577a3321ac.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0cbf904dda21fadbf0ca3aa726be05a2c1fe5ce3.mp4"
+    ]
   },
   {
     "id": "orianna",
     "slug": "orianna",
-    "name": "Orianna",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/orianna",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5RLgFmtwV9c7HDJvMqXkVE/7f92bf1db8c1d8ffc853abde137b6ee8/oriana_inicio_hanu.mp4"
+    "name": "ORIANNA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/orianna/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c03c70ef5b3faddea58b09126c5207024bb61b35.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4e0d3357f6f7be9797f2c8b072829ce34a120966.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c03c70ef5b3faddea58b09126c5207024bb61b35.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4e0d3357f6f7be9797f2c8b072829ce34a120966.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/75915c3fede8814e4d07706ee8187f57a8e63d59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bd0e7fc22aa5957e57b5efe24a5ef06e2ffdde3f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/805d0a8d9874617d4e650fdf7299a4847e7f0d9e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/97b6b1b51e0ad90043a487f2a9a87070922f3e2e.mp4"
+    ]
   },
   {
     "id": "ornn",
     "slug": "ornn",
-    "name": "Ornn",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ornn",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/296rNiffZ8x3mSiLY94zHH/c84668a48bc555de6a1707084adca9c9/ornn_fondito_hanu.mp4"
+    "name": "ORNN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ornn/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3f267505bd8abf2afc98c487c5b594cece73131.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8aa37d76977ffa7285d3c853c630032575473203.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3f267505bd8abf2afc98c487c5b594cece73131.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8aa37d76977ffa7285d3c853c630032575473203.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/428777ecc9a585c8fd68df4303c4fac5b6a8e085.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c420915270d12504047a0bc061c2eea264036c9d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c2a52e43ac73a00f3ba2733cb4cc1afc2ec5e00.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/03c3ae1ae9597413c3fa315d508287ae20d9755c.mp4"
+    ]
   },
   {
     "id": "pantheon",
     "slug": "pantheon",
-    "name": "Pantheon",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/pantheon",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/IEhwVFW2LgacJW1LVvrG0/7fedf386f3bb5e3ba01b9a42ae6c1ffe/pantheon_inicio_hanu.mp4"
+    "name": "PANTHEON",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/pantheon/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f21107b8cde46059231cd16abba07b11b0812c34.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6034a3205726b25d846d394d40493cc93d220056.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f21107b8cde46059231cd16abba07b11b0812c34.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6034a3205726b25d846d394d40493cc93d220056.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0fa47792e8556ac47310bdc60d004cac0ebc3d7f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/035d81496ec69e43727ec415726656161421e98e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e676f6983dbadb851aff980d37323a1bbc769c8b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c240442fb150d209f259ccc65fab33a6302f52b3.mp4"
+    ]
   },
   {
     "id": "poppy",
     "slug": "poppy",
-    "name": "Poppy",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/poppy",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6f04TIYulXILCP0sXK2j6e/850fd539e5f0a4bc03fcc36c7a59d35e/inicio_home_poppy.mp4"
+    "name": "POPPY",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/poppy/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2736606b8b581915a5fb6a1288aa3718fb71c3d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41caaaee3af703abdbb053b90a7e75ea98b8dd92.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2736606b8b581915a5fb6a1288aa3718fb71c3d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41caaaee3af703abdbb053b90a7e75ea98b8dd92.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5eed9ed1feccb691b57f8dc2ae91a6326e8de3fd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96e014e7c4e57ce99d6d34f56440f0b31158444b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/33af463702babae89127ffa93fdf35f2e6271d99.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0343252eea458b4e6e458ecaf09d788f15376db6.mp4"
+    ]
   },
   {
     "id": "pyke",
     "slug": "pyke",
-    "name": "Pyke",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/pyke",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5d1HYhYUG8SKv8XAH65tpQ/60204517e89342e2dbb09bebf9199db4/pyke_inicio_hanu.mp4"
+    "name": "PYKE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/pyke/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1f8daaff5cce6c3c360f65bb2d8918ea1d153635.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3d714ac9a42252cf54835e3a25dd6e1161dc7ee6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1f8daaff5cce6c3c360f65bb2d8918ea1d153635.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3d714ac9a42252cf54835e3a25dd6e1161dc7ee6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/437e1de26db9f4564d08a5b0bfb47c3b3d6961d9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/61d1ca8be8a7cc8b7633a4c4511e34bc8225b97d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0e0fe28f47ca2e3da339b25335f26dfd53b1dd6d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ad3c36b4631777bee4dba9f6a142f98b9f0ede03.mp4"
+    ]
   },
   {
     "id": "rakan",
     "slug": "rakan",
-    "name": "Rakan",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/rakan",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7jjGHKD9LYeJXR2r6M25HM/634560b94f51677aef9bacf9aa31d1c1/rakan_inicio_hanu.mp4"
+    "name": "RAKAN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rakan/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1d09c1306e2812eb68e603019d53987dde9fc20e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/695c6b500a3509fd99c1bb85b65dfed6c250d0ea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1d09c1306e2812eb68e603019d53987dde9fc20e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/695c6b500a3509fd99c1bb85b65dfed6c250d0ea.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32adf0fc1a430e4876c368882335247adcdb82d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/73e1b65c38f626dba10e53c8564f1f5e00f7f597.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/16ca3bd51efa49b0baf233d2c418156c888a9600.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/022d5945dc98551487aa44fbe719b44a5d7ac29e.mp4"
+    ]
   },
   {
     "id": "rammus",
     "slug": "rammus",
-    "name": "Rammus",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/rammus",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/eyrJT9JdwlyRseX8in7So/378a9a4a68924d213353f9e98431b96d/rammus_inicio_hanu.mp4"
+    "name": "RAMMUS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rammus/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/94079d329c1dbd95c7441a1b568dff54c641e111.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5394f12a9918e6fc28830910d4a26ee985feab72.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/94079d329c1dbd95c7441a1b568dff54c641e111.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5394f12a9918e6fc28830910d4a26ee985feab72.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7f283000fa3633802c00ff6f94824e330b9f0576.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/17382d6df474671830531e53a7b3cd21993265cb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f64270c2eced265f9a0753a15e28f93d71001718.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e38f9d3231e041329b9a261718e2cbe81c5fd0a7.mp4"
+    ]
   },
   {
     "id": "rell",
     "slug": "rell",
-    "name": "Rell",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/rell",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3cmfZTH0OhyJK80pq6cFFF/df061e5efed60459c0b763a24d9bbc93/rell_home.mp4"
+    "name": "RELL",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rell/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bf7815cddb80356f49394062fb34e5c03bf257d1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bf7815cddb80356f49394062fb34e5c03bf257d1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/52f384df6ec5be4c21f91d00e47774ce98322e6a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0e677fd8b3172dfe2f59fd1443dff438b3fd472e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6077b3eed2c69268d97ea2036c504afc9c743ca3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8935b271ce46c8714d82dd3485af33f41f4724ac.mp4"
+    ]
   },
   {
     "id": "renekton",
     "slug": "renekton",
-    "name": "Renekton",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/renekton",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7B6Mx5pc6LO2pHgRSV4Qat/b5a39161a90bfe8e1c5a2c5e44c5519e/renekton_inicio_hanu.mp4"
+    "name": "RENEKTON",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/renekton/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/22fc22571ec815aca3217db888ce109eb762ee7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7ea9dcc15712c98d09ae20e7e3e5dad676809009.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/22fc22571ec815aca3217db888ce109eb762ee7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7ea9dcc15712c98d09ae20e7e3e5dad676809009.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b77a052ed166a8ffdf3debff97edfddb54134bed.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f23c00a0ceeef13e2565219ea974be504299ba0d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8b3156e2261984779b61f13e70a68d75eb6b892e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/164d9b6774b8d8e882b6185a9fa88b8787e1d025.mp4"
+    ]
   },
   {
     "id": "rengar",
     "slug": "rengar",
-    "name": "Rengar",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/rengar",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1ICjHChDVxz9PeX6ggcMTD/cb12108a11be8d91aad2384bbfdb0ee5/rengar_inicio_hanu.mp4"
+    "name": "RENGAR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rengar/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1fe2b06656801e4b61b7c36ed0d90fd9afbccc7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f4e2b8f1ff6f1cc01621e551ebd59b2dea39755.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1fe2b06656801e4b61b7c36ed0d90fd9afbccc7a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f4e2b8f1ff6f1cc01621e551ebd59b2dea39755.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/18c3947f7cb832877f3104c1b88d469b42b592af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c4799c3db530de71ffdce207e33a5c522c15fa37.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/11d560fc365433f4e2ea48683ef58ab61821a5ad.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ee530ea02444e753c21becb3a333db5595227b2a.mp4"
+    ]
   },
   {
     "id": "riven",
     "slug": "riven",
-    "name": "Riven",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/riven",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4YxMXl4eZ6YqFvTtjh3Fgl/4b895b3786dd4ac2c90be8e21d903a26/riven_inicio_hanu.mp4"
+    "name": "RIVEN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/riven/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9aec049887724602218fe639a0753d48d5e788cd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bf07f9e5c12b93abe086b7e19c1cdfaae518ff6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9aec049887724602218fe639a0753d48d5e788cd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bf07f9e5c12b93abe086b7e19c1cdfaae518ff6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e43c56cece92826aa07c5e17cafbd8c3cc768f8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/320300351b6a408f5c96d0bceeffd3655268d064.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8025ee86107b11128bc82fb514f40764acf2e71b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/879b6e9bf36aa76be35339e1c722c7583e07cfbf.mp4"
+    ]
   },
   {
     "id": "rumble",
     "slug": "rumble",
-    "name": "Rumble",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/rumble",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3jYEHvbKmv89tleHACuNpK/80187396cd1d817f9dc5d144976c33af/RUMBLE_HOME.mp4"
+    "name": "RUMBLE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rumble/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fac99329a8f739c6c35f44fbca90796329138877.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c6cba11153cc515432fcdaac3e154bad944c61c7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fac99329a8f739c6c35f44fbca90796329138877.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c6cba11153cc515432fcdaac3e154bad944c61c7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/978414b13780e19a393badb76af5f6abd9f4f26d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1c6869f48229cab8589d562f7eb7588781f645eb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9ef9ed356fcf29ecef036dbf4df0556b7560acfd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/467c96f702a78a5294638d70d0f05b8bfba3c2db.mp4"
+    ]
   },
   {
     "id": "ryze",
     "slug": "ryze",
-    "name": "Ryze",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ryze",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3OtzUJIJUjBSQItxIg1XOr/fcdb33ed847d440108608a8b8e2bbb16/ryze_home_inicio.mp4"
+    "name": "RYZE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ryze/",
+    "video3dUrl": ""
   },
   {
     "id": "samira",
     "slug": "samira",
-    "name": "Samira",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/samira",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3dADN2Y9XVeJHOhcgb8xKQ/3f5e056dcec06750e31dcc7432993896/samira_intro_hanu.mp4"
+    "name": "SAMIRA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/samira/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a73cbe97f43850304678df6695c3a6cbd5bef8f2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/40d8b02b3033367b830359bfd1b8378714ea1481.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a73cbe97f43850304678df6695c3a6cbd5bef8f2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/40d8b02b3033367b830359bfd1b8378714ea1481.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6f038c23f670bccdf41dc0fbc1ad716943f00a79.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/592d1e6dc36b2c928c9e15f860ae4726402753d6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/769078fb4296de0db35f8607d0da6605991ed8e6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/10c2f28c7c2840d85eb0bbddc3d0399ad064688b.mp4"
+    ]
   },
   {
     "id": "senna",
     "slug": "senna",
-    "name": "Senna",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/senna",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/71XO9iqJHoP4ADxjFnaKPe/8c5f7ef5a2440ce9bf2d980262060581/senna_intro_hanu.mp4"
+    "name": "SENNA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/senna/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd081373dfce183f7b87c8ef9a2ecd13cfb80a3f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/55b87bab4ba342ff71993f6771a97124c3bb1a4e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd081373dfce183f7b87c8ef9a2ecd13cfb80a3f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/55b87bab4ba342ff71993f6771a97124c3bb1a4e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/afd8731fd203c88761efaad0888d0d2deae30e0a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b6ea4566c7c85d62256969148d4f977b8455b11b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c6d031edf22afda1bdd4f90454b2e7c2eb3e7fab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/26b1aaeab4a270b9871559c203bdaf052e1e8c5b.mp4"
+    ]
   },
   {
     "id": "seraphine",
     "slug": "seraphine",
-    "name": "Seraphine",
-    "lanes": [
-      "MID",
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/seraphine",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2dRtmbttLoBptG7EqcwGmt/79fdd72466d753713987dfd886e40551/seraphine_intro_hanu.mp4"
+    "name": "SERAPHINE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/seraphine/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87c3b1ff37f87d1927ed38e8c9091d040c1b35b6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e4d9adad24f56bd9688b0a34d0e7f920260efc1f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87c3b1ff37f87d1927ed38e8c9091d040c1b35b6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e4d9adad24f56bd9688b0a34d0e7f920260efc1f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4fcf744b5d24ccf203aa90eeaa5e8f7b4e985d85.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5c6212f0dce9bd44c93a50a48a228891e99b571c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d2dd8c1faeca2d1d452ac4df4a5372af35fbe54f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ec94ba12accccc5161bfa8d2fbd403dd5a61395c.mp4"
+    ]
   },
   {
     "id": "sett",
     "slug": "sett",
-    "name": "Sett",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/sett",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5Jac8I6oOFwyVjPV642fW2/8fe0189da3485941b0c83b9c3445bddf/sett_intro_hanu.mp4"
+    "name": "SETT",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/sett/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43cc8935f67717388499317e7ee27d5d449d16c8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5194528a012b3e925b2c1db924b4fe734d0f66a4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43cc8935f67717388499317e7ee27d5d449d16c8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5194528a012b3e925b2c1db924b4fe734d0f66a4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a9e6d4c131fbcaf5ba5c22a05c8c0a01a58b2791.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/79a0d313369b745668e8d30c60b32fa5ffc7a94e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba574639a20fe593a0115762e28e22271ee5892c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0dc92685db10e3b40daf784620ac88bc7c8afa2.mp4"
+    ]
   },
   {
     "id": "shen",
     "slug": "shen",
-    "name": "Shen",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/shen",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2D39e13nXG6jQkBWLfaJUz/75fa67fc27d8e1c47392125196f249ab/shen_intro_hanu.mp4"
+    "name": "SHEN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/shen/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e25d4740a04bd9f594923f67a6d0818f48ab1383.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a2d7b44a54d61b611da90205a6f6dad3468e9089.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e25d4740a04bd9f594923f67a6d0818f48ab1383.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a2d7b44a54d61b611da90205a6f6dad3468e9089.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e5b017a4bfa7d58295b2989499c7e07eedb0dd46.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/26592251b8d5d51367b5cf82e3e7c637098ebd03.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5b750ccad14f1a3263522bf2dfa9e2d55a447d1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4e5299247070c0b2e5589417991ad9f5b2349ebd.mp4"
+    ]
   },
   {
     "id": "shyvana",
     "slug": "shyvana",
-    "name": "Shyvana",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/shyvana",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/53SwLGkcwdZU9ptHMqOypc/d416decdbcf20e4104d83a34709010e9/shyvana_intro_hanu.mp4"
+    "name": "SHYVANA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/shyvana/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5d7f25cecf6fb60fad38f939946af2ac7b2d403.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eaa4e4f1b264b14bf6d32d993d882a63dd26f01e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5d7f25cecf6fb60fad38f939946af2ac7b2d403.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eaa4e4f1b264b14bf6d32d993d882a63dd26f01e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/46a92e1183e4b240854c035e098503aace823e84.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/506b2e1fddff9d2001f716dab9e84ec890b544af.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1b0f96ba80b9c184a1341428462dc7bf53c06a3b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5c8f8d9df336a860ae7446bec56b09016f90292.mp4"
+    ]
   },
   {
     "id": "singed",
     "slug": "singed",
-    "name": "Singed",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/singed",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2zEfhHDSuIhU6qmXgzWW8N/3b84c0361e6454ff5ec60c04e415128c/singed_intro_hanu.mp4"
+    "name": "SINGED",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/singed/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5525a2a990e7689bf22a9cf3c778ff19b734ef01.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f9292051079ee51166685e0a190720c8c34a9412.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5525a2a990e7689bf22a9cf3c778ff19b734ef01.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f9292051079ee51166685e0a190720c8c34a9412.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e268ee7bda3d29a01f468ac614ae039731eda4da.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0e0ead24ac03223c0389a92ada29dfcec3b0e722.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4e655594d7ac2ef5b5d52c44d26a5da502837cdf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/aea9bff224a944e7aea988bdd9da53877b0cf7a4.mp4"
+    ]
   },
   {
     "id": "sion",
     "slug": "sion",
-    "name": "Sion",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/sion",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/31YU7TaHAQrj3sD92no5lk/e501be3fd51a694382a4bc3ddc8b27cf/sion_inicio_hanu.mp4"
+    "name": "SION",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/sion/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/384061eb2ac072ce004646a8c74563372275f4d3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cac16096c54ac5397ba0d51248e55832e09e91c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/384061eb2ac072ce004646a8c74563372275f4d3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cac16096c54ac5397ba0d51248e55832e09e91c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9d272f35aff4ed00eca92d5a7433c578837d1796.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f071fef835e6b76e7557b8b7482c99722f80c3c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/34e9f8a114c4cdce4987b8d6503aeb8d71813a0c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a596ce7b68b3cdbb6cb6559cb8e2c40caa7cf095.mp4"
+    ]
   },
   {
     "id": "sivir",
     "slug": "sivir",
-    "name": "Sivir",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/sivir",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/18tK7wKRmywWoN9JQ1SGbW/403a9f1870d5262877dc812ec75a6dfd/Sivir_home_Video_hanuari_wild_rift_bestbuild_wr.mp4"
+    "name": "SIVIR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/sivir/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b77ef8d644f2e3fef04793c9aa34072e56304ddb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a1afd8d34af26ce795d31872edd58041a079d5fe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b77ef8d644f2e3fef04793c9aa34072e56304ddb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a1afd8d34af26ce795d31872edd58041a079d5fe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/047e21ba1b259e61d13f79ed54c22f3802d7f088.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4d27fa72392ead89ce0fdd16f8e7315b16d47a3b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2d106b6213bf60dcdd8e22bc0a33d88b12939dc3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c344606399811ee4ada9b9ad6748cbc0b1795427.mp4"
+    ]
   },
   {
     "id": "skarner",
     "slug": "skarner",
-    "name": "Skarner",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/skarner",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1KJHIgDUCAbP5uX5oks1fs/88d96a147f7f8b7d1e01cd7e19b37b84/skarner_home.mp4"
+    "name": "SKARNER",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/skarner/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0c6f3447e2118b977a1b8e85af63017bbde119c2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/82c4e86180811bce4dc0943a47065c0ff98163ab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0c6f3447e2118b977a1b8e85af63017bbde119c2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/82c4e86180811bce4dc0943a47065c0ff98163ab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2c942428e91017cc9ec4ee94ad05a76ea8d4fb3a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d9788215bf9e8577519659ab07a94f2d9d4241a8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8ff64688c67ed1121c0509d78f2b293792a08c69.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4b9149fe62dc9521388adffcdc8078a692951701.mp4"
+    ]
   },
   {
     "id": "smolder",
     "slug": "smolder",
-    "name": "Smolder",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/smolder",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1Z80n1m29t6xuGWltYgvB8/5c2af2b35b8643dd0f63dae19fbc3b9c/smolder_home.mp4"
+    "name": "SMOLDER",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/smolder/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/937095edeaa81ee72125de2210982a1cf96325d5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c74f72a06a481a6f04fd224fda97e34c670e8079.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/937095edeaa81ee72125de2210982a1cf96325d5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c74f72a06a481a6f04fd224fda97e34c670e8079.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1b127048f160334fc1954a649abf832a38f4c17.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3654012f7d6f238e34d06da60b20fee4e6878e9e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/da5fd189a35a586561e3675d2ad17b15965bec6c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c441b6d746dc439b576b2454421aa1d75456efa6.mp4"
+    ]
   },
   {
     "id": "sona",
     "slug": "sona",
-    "name": "Sona",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/sona",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5brYIMmcUMmRm1rFjYAzXZ/91645c5c0437c45ec7c5cafcd906b816/sona_inicio_hanu.mp4"
+    "name": "SONA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/sona/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06d3ab8900153612cceb4f7f8eed978683d22c5a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/40ac094e61e19a2d340e4b5f02e8fc623ce729b2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06d3ab8900153612cceb4f7f8eed978683d22c5a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/40ac094e61e19a2d340e4b5f02e8fc623ce729b2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f419ee27aa66031627323aebd2692c3488293ca3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/30e25a71c9ba8ef1ceddd30cb9176045e071c265.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/050b87e5c814ce56dd9690ffc8c1ea5e757ae0cd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/367e5d97ea69c301d11c43306d63621d6d75208d.mp4"
+    ]
   },
   {
     "id": "soraka",
     "slug": "soraka",
-    "name": "Soraka",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/soraka",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7BSWJ7FwcOZYF30taTsCad/04a40efd2f1804fe345cf33f95a215fe/soraka_inicio_hanu.mp4"
+    "name": "SORAKA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/soraka/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a277dfe7182f5f5f751c1076aab2c70ba0b44f26.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/aaafe89552b776f9fc57209522dafd61c5c30c0e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a277dfe7182f5f5f751c1076aab2c70ba0b44f26.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/aaafe89552b776f9fc57209522dafd61c5c30c0e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9c9101404faa53864decefcff2814a65a42da68d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e9af3b946c48c3be77df921c27075265d54d7719.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fa4ec0f9cb754e34daefe48338f649440779e412.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/db05bd3fffc7f6c2b14c9cb7e3c73f98b0dfaf33.mp4"
+    ]
   },
   {
     "id": "swain",
     "slug": "swain",
-    "name": "Swain",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/swain",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/6t7D1xa4uvgF33NjONRA8h/469ac7b5560acd7a1ef2e923c9b833ff/swain_fondito_hanu.mp4"
+    "name": "SWAIN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/swain/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3279b1ba388c901b5d4c79b6757b325df3304053.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c838bef391248b4d668549b22896a7ea322cbf4b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3279b1ba388c901b5d4c79b6757b325df3304053.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c838bef391248b4d668549b22896a7ea322cbf4b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b83bf439e66afaa251b8b789e4a7d5aef776fca3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8daa275e3a0a3752fe38a2096e0d1ffd1c05b73e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c5c62b10eae5cc330fb0bbfcf04b36a1aabc6d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0694f427bba4f00cca6f0965c243cca8fb6db83f.mp4"
+    ]
+  },
+  {
+    "id": "sylas",
+    "slug": "sylas",
+    "name": "SYLAS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/sylas/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d224822f886ba6b804239197af0c82ef9ff281a0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b5ffb5aa19273b7d2831be4dd6ed3d1b659ff619.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d224822f886ba6b804239197af0c82ef9ff281a0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b5ffb5aa19273b7d2831be4dd6ed3d1b659ff619.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/204fc9e01de3cc02ffa49ebefe3de19fb09a1348.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0834092c9ba29fa0c7baefa86847b25f363c4054.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3bb485bb8e7e7f147df78f964f037c7d44a4b9ba.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/59fd2254b8b62de66bdc1803746b74f490812af8.mp4"
+    ]
   },
   {
     "id": "syndra",
     "slug": "syndra",
-    "name": "Syndra",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/syndra",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1gpNWm98ZTJsDTaO4Y0z56/b9100cdd7aa27118957c06f1ef06fcb1/Syndra_home_hanuari_wild_rift_bestbuild_wr.mp4"
+    "name": "SYNDRA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/syndra/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd2e66661e1e7e025c5124128376c2a37160cf58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/397432ccba0ad4ecb6c67694ee12c00b50adf375.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd2e66661e1e7e025c5124128376c2a37160cf58.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/397432ccba0ad4ecb6c67694ee12c00b50adf375.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8289f72b6c0f955eef8092c4e2514c719452a025.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/535e91cc140ca258deac63cacf70ef9e465fa079.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bbe86a09a3e86882042d74d16f21eecc107ae61c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9f94910cebaed641ff2da95c1714db7db12889c0.mp4"
+    ]
   },
   {
     "id": "taliyah",
     "slug": "taliyah",
-    "name": "Taliyah",
-    "lanes": [
-      "JUNGLE",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/taliyah",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4M1pl3Q9wynKwp6QwmGhSN/afe38828e0579b91562e4b7e935782ec/taliyah_home.mp4"
+    "name": "TALIYAH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/taliyah/",
+    "video3dUrl": ""
   },
   {
     "id": "talon",
     "slug": "talon",
-    "name": "Talon",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/talon",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2N1BOptnaUb33vrqWgibBJ/d3db848bcfd38aed75a5ec5128411749/Talon_home_hanuari_wild_rift_bestbuild_wr.mp4"
+    "name": "TALON",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/talon/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/407aa2fbe687679dfe949e8d019e8baa54126893.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43c26bb8f298679d20de2a834fdbaf84594f0c6d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/407aa2fbe687679dfe949e8d019e8baa54126893.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43c26bb8f298679d20de2a834fdbaf84594f0c6d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/72d3e96e4c36ab5c521053b187bd696fac806465.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d1939b8111ae627d0d467a622940f8c9cec11869.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/592d28dc1240adeb96afca414c6c9f48516975b7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d772bdf16842e8fea3977d125575a4ce46b5252b.mp4"
+    ]
   },
   {
     "id": "teemo",
     "slug": "teemo",
-    "name": "Teemo",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/teemo",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7Jh8pfZ9VegwHOUTM7dhza/c960b059228463a635d7560a9a452067/teemo_inicio_hanu.mp4"
+    "name": "TEEMO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/teemo/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32657259d6a712ccd53a54208346f4eb105d1b2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c9fcdcbbe686071f3196c99d577c318ce8573c87.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32657259d6a712ccd53a54208346f4eb105d1b2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c9fcdcbbe686071f3196c99d577c318ce8573c87.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9266b97c0a10c6b72f0ce814d94ed168f9ac8884.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/25e2446551c2b87eff7ea91c0eb38b6d87d00c5d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ca7d08bc32f77828435b614ed0fb761ebed53a28.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/96dc88242893c2b14fe0e8b3701eb99d5710b1dc.mp4"
+    ]
   },
   {
     "id": "thresh",
     "slug": "thresh",
-    "name": "Thresh",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/thresh",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/8uZz9JAomFu1gekOcR3KD/cfcc377aef2054477243d6741759e635/thresh_inicio_hanu.mp4"
+    "name": "THRESH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/thresh/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/16deb21c4eb85fbac9a9112a86424c9373945c95.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dcff83f2a94abb8d1880ef13b6927fcd92eefae9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/16deb21c4eb85fbac9a9112a86424c9373945c95.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dcff83f2a94abb8d1880ef13b6927fcd92eefae9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5e9b820bc39ac0790dff6bdced33f7563452bb2d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/960e82a8e1bafb597e2dcc5ec19080925c3d6298.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/62191ebf06ef654b067769eda2cee8fb96f412f4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0a580e346666f5c757d5e5beb7331fd0dc45d04b.mp4"
+    ]
   },
   {
     "id": "tristana",
     "slug": "tristana",
-    "name": "Tristana",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/tristana",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/135EZcCQbM8f8ccBoaX0xQ/e7f02336215aedd990fb6d6495a9875e/tristana_inicio_hanu.mp4"
+    "name": "TRISTANA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/tristana/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ccfafe31bed15b4fe60573c2e8eae5bd875aab7f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/308259f96e9dbe0190e54b8394ee2f019769eee4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ccfafe31bed15b4fe60573c2e8eae5bd875aab7f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/308259f96e9dbe0190e54b8394ee2f019769eee4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4054c9363859fb471a1e6c834c5f24f55c440af4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/60182e15e3ad8a0ccb1df038af8b2ded4584b47a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bc39cdda87e3c8d8f4465108f7c954122930e9d0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/49f921ecab20f4069b6bdf6e520323fd92ef92b2.mp4"
+    ]
   },
   {
     "id": "tryndamere",
     "slug": "tryndamere",
-    "name": "Tryndamere",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/tryndamere",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4seRuT86eaE95SA7nX7g7m/b3fff125807f70028410a94ae0f13056/trynda_inicio.mp4"
+    "name": "TRYNDAMERE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/tryndamere/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0710f5f7341e32703c5f0b51170d49d5257c1c35.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c0d9c6428c7a9b6f780099fef1290e16365041d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0710f5f7341e32703c5f0b51170d49d5257c1c35.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c0d9c6428c7a9b6f780099fef1290e16365041d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/34b893041ed9ae6481b68a99edb3732d9bae2f77.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f8b694563d9fac975c582f214bb7c4e9838c331f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3012dd7572e43ab9442a87714f225ae4b5383f2c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f8dcd2e60e7b324389b68872c9d15d770ef351ac.mp4"
+    ]
   },
   {
     "id": "twistedfate",
     "slug": "twisted-fate",
-    "name": "Twisted Fate",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/twisted-fate",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3SR7thtqTmxeOm8BhgwFCX/aa60161b9a5743ce23f2103d13daf559/tw_inicio_hanu.mp4"
+    "name": "TWISTED FATE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/twisted-fate/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/176f6f3ba49361fb7194b5aa58325cd91f0a41ab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a02cb9d7036188e395b97bdb2cf7fb349c623fd5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/176f6f3ba49361fb7194b5aa58325cd91f0a41ab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a02cb9d7036188e395b97bdb2cf7fb349c623fd5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e270f50cbc7110b75dc5f3cdf6c636566659dcd0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e17aff48d384083075576b96762aada64f426aa2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a04c49c0f64195ed10d72360477c69038c328559.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0c55a963735b761c9efc553e05d08304c17d485c.mp4"
+    ]
   },
   {
     "id": "twitch",
     "slug": "twitch",
-    "name": "Twitch",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/twitch",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1bITC1xGiy74O63pA4MKqH/b5432dcb23f9561c5c2e7d4b4a947fb7/twitch_intro_hanu.mp4"
+    "name": "TWITCH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/twitch/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/50d41f7caa4656c00dfbbfaef650b751f089b2e0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb4fb75763b45b3534002713c7bef56cddac44c3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/50d41f7caa4656c00dfbbfaef650b751f089b2e0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb4fb75763b45b3534002713c7bef56cddac44c3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9a211369adbf117291c1127e4439adbb51d57b04.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/81b856e63e04dbde41ee971564d32df42101b484.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f5c634bf6b4755c735724a2a3d17f0d1ec83f3a4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba2d87f44d8430ef04e8ae998b7a6e20724992ea.mp4"
+    ]
   },
   {
     "id": "urgot",
     "slug": "urgot",
-    "name": "Urgot",
-    "lanes": [
-      "TOP"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/urgot",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3EjB46cfPhfK3XNnSKijqE/1e250a091bfc845d96bcb8a5a676c9f5/urgot_intro_hanu.mp4"
+    "name": "URGOT",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/urgot/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/26c11f21d932a454bac075fe508142149b45ac2d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b3a7df81078fbf00baa3678d7b2e514dda9f5612.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/26c11f21d932a454bac075fe508142149b45ac2d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b3a7df81078fbf00baa3678d7b2e514dda9f5612.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5c217667913d1264e3ca1ecad1b18fc33a605009.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0f8784dbad8fbb533ebd0e708afc450a9d5e70ef.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/733085767967e38e54b4425b8f1dac085d6c709a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5330323dc9369750b02cbdf71bafe1f3a8dec055.mp4"
+    ]
   },
   {
     "id": "varus",
     "slug": "varus",
-    "name": "Varus",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/varus",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3U7hvO8xawRo1brNF5HIin/5e72d3a88baf63bddd935dbbe1b4777b/varus_intro_hanu.mp4"
+    "name": "VARUS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/varus/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/69026105f9c63d8d1a65506cc0ca06c5a990ae92.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3f9a364048cf5228459864e3d1a2edd499933834.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/69026105f9c63d8d1a65506cc0ca06c5a990ae92.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3f9a364048cf5228459864e3d1a2edd499933834.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/486848de5ddb481fc8edf0e38889a5fa688b114f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dc184a61c08e58f81455dafe92cadddf145cf70f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ac97acdeb13ae2e5dd5c0f44cc6dfd21a105943.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ed00c2b1b2f6a0815ba5c0f5fcfe17bb769367a5.mp4"
+    ]
   },
   {
     "id": "vayne",
     "slug": "vayne",
-    "name": "Vayne",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/vayne",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5rOXzPXrSIvJtHGbEhsP50/0728048067610590bc8e0ece046c970b/vayne_intro_hanu.mp4"
+    "name": "VAYNE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/vayne/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ac4fdc01a0470c392b99da0f0f2ca194afb2213e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b82f8c0a560f908634a7c56fbaaaa4f43ac954b9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ac4fdc01a0470c392b99da0f0f2ca194afb2213e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b82f8c0a560f908634a7c56fbaaaa4f43ac954b9.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/015f9fd3cf1c1d28325c72db7f775a4b3e6dd621.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b7bffc5fd9bbb36873b193fabc7131bf79074376.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/106258014b88173e0d6b94a52c25aab1be4cd79b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3d802b189103c5c105a80430e479239b52ba0aef.mp4"
+    ]
   },
   {
     "id": "veigar",
     "slug": "veigar",
-    "name": "Veigar",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/veigar",
-    "video3dUrl": ""
+    "name": "VEIGAR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/veigar/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b7027f307d082d5532d9a2632a1f5c3038030733.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3a4e74dc0bef4060aa12908509ba732d29aaf36c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b7027f307d082d5532d9a2632a1f5c3038030733.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3a4e74dc0bef4060aa12908509ba732d29aaf36c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b094898568f7ef22e3a0c7cefd25326757cacc33.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/35570e2269df4c68836bf2c86b686fe8afc54e8f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a9fbfed26b87fc7fcb7244c344544296b7c94d0f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c5578a17782d3b0dcb220aa6f79018ba38c22b74.mp4"
+    ]
   },
   {
-    "id": "velkozcaracter27",
-    "slug": "vel-koz?caracter=%27",
-    "name": "Vel'koz",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/vel-koz?caracter=%27",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7Myuz1VxArTv0vn8dVAxaZ/60a9fba080fa8218405cef46c911d49c/vel-koz_home.mp4"
+    "id": "velkoz",
+    "slug": "velkoz",
+    "name": "VEL'KOZ",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/velkoz/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9bc102a945b1d8cfba825d982cabd16a5f521abe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/198d069ff5c3a5d7ff98a9bafcebebaced3b5e5e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9bc102a945b1d8cfba825d982cabd16a5f521abe.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/198d069ff5c3a5d7ff98a9bafcebebaced3b5e5e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bc3b163a0432cef27a415f27e11c5d8d79faa77b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b669a8975014b11fb18bad55ca92de451e869b94.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5aef9fcdf6e4a0e4db1d68fb4a5461ccb3be0d63.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ed96950d2ac53441161ea9d12b377335193329c2.mp4"
+    ]
   },
   {
     "id": "vex",
     "slug": "vex",
-    "name": "Vex",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/vex",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2l6G6zmgDUFRMYhOv3RCqB/51ffa6a364b68d1ee270def446c08193/vex_intro_hanu.mp4"
+    "name": "VEX",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/vex/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1c15fb81733a9f240d9dc348b31d673b82273747.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b85db40e1e7327d84800bceec99d65a49f8419cb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1c15fb81733a9f240d9dc348b31d673b82273747.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b85db40e1e7327d84800bceec99d65a49f8419cb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb7f5388a684085f1820997c2ef7515d39819ba4.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a9cb68724c10c5cbd9b0f72bb93c8be71d9cd6d8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/caa901cbc162c1f805a68876e08fdeabdb205f3e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/426a211c9d870ecc3dfa34583c1e3240ca55597c.mp4"
+    ]
   },
   {
     "id": "vi",
     "slug": "vi",
-    "name": "Vi",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/vi",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/3onZ4jZ46grNKaPwtxfDK7/f926e1dc10ff2d4bb0db425c28adee01/vi_intro_hanu.mp4"
+    "name": "VI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/vi/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/485b7b2c4d0979dc4885a061e24d061090972406.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/681e99f113f856ae6d3f3d87ece86d05a08a2dcb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/485b7b2c4d0979dc4885a061e24d061090972406.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/681e99f113f856ae6d3f3d87ece86d05a08a2dcb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/592f896a2536f1ae03515537d91dab58a3d18737.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f96f5d108f914d00ed606521134d2b2de71b36e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2d576905b7f32ddbb1246a60f562096aa8c43fab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1271c5c7020bff0d045bece0e4bff6e76c2de783.mp4"
+    ]
   },
   {
     "id": "viego",
     "slug": "viego",
-    "name": "Viego",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/viego",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/1TYYK4bUFufgXGtUKyXyks/4ad4544307f72c5dbff95f0893e78109/viego_hanu_bbwr.webm"
+    "name": "VIEGO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/viego/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c499c80da7a1d9dddf687c683938a50b780806f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/80cbc0d6a9ee109ecfa457207507f19e2d363145.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c499c80da7a1d9dddf687c683938a50b780806f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/80cbc0d6a9ee109ecfa457207507f19e2d363145.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2cb45e22d5398240105751bb1ea37933602ce5bf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1d56080318ff03bfbdefe30f0c71da6409861edd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d0c2b59218974488d043dab87ce926327d6a7417.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b7117ac88895b388a4d7a4a3184442623afe23c5.mp4"
+    ]
   },
   {
     "id": "viktor",
     "slug": "viktor",
-    "name": "Viktor",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/viktor",
-    "video3dUrl": ""
+    "name": "VIKTOR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/viktor/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0e738606c82d5c65912b83f2698ba5741e37287.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5224a6f3b7b5d91916efaa53ef2c5083947ff06.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0e738606c82d5c65912b83f2698ba5741e37287.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5224a6f3b7b5d91916efaa53ef2c5083947ff06.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ae301e30c19601707d7b40243de665bf518b260a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87a497755e9f42b8e9fff7d9af58289c1c59dc1a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/10a007b9868044ce01c51f66ea3e02fcbbd75f6d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/252063183d68f04f8e32d7276e843c1bdbb61707.mp4"
+    ]
   },
   {
     "id": "vladimir",
     "slug": "vladimir",
-    "name": "Vladimir",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/vladimir",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/2l11eqFPfkt6BKrTUJNtZU/677e4061f9a395099bcd73929110e23c/vla_inicio_hanu_0.mp4"
+    "name": "VLADIMIR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/vladimir/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8a4502eef098c90a0a45bb5104619fdce2efa13b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a7e9cfdda019fbf25f6b044d66d3afde50877a7e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8a4502eef098c90a0a45bb5104619fdce2efa13b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a7e9cfdda019fbf25f6b044d66d3afde50877a7e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6d2f1f7a4749186f05b9ed841bf00a18f514b849.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6db6cd6f6a1013c8a263eb49dbd7ca815910c554.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a0103d16909ca701252d176b966c15d73f9deeb.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8d8ee7b3b982de80c10e7d52246065a72f1be7ba.mp4"
+    ]
   },
   {
     "id": "volibear",
     "slug": "volibear",
-    "name": "Volibear",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/volibear",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/7dd1Ta2lXeqrDk8Hf5odf7/b2365c6b3be3128f4d8f2de9ca20ff27/volibear_home.mp4"
+    "name": "VOLIBEAR",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/volibear/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1dc0685f7e88adf369968860c0a588f60118038.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/322973ad77e66d2213edad4e8144fa327da1234f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1dc0685f7e88adf369968860c0a588f60118038.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/322973ad77e66d2213edad4e8144fa327da1234f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/37ebe5d6df15db623c28e0181e147e26f721dad0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3441e00e0df28a0e2e3caaaf6e1817256a078ce5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/842a11f40ea89504b2bf12f5bef5d4bff84b6449.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4f5e3eb5fa3169a552dca86006cc4d9419ab541c.mp4"
+    ]
   },
   {
     "id": "warwick",
     "slug": "warwick",
-    "name": "Warwick",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/warwick",
-    "video3dUrl": ""
+    "name": "WARWICK",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/warwick/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/be7ba4599e86ddbff839c6acf89d1661cd9f3e59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/072d4d380a863fbc7209beb8c5d796f74b3783f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/be7ba4599e86ddbff839c6acf89d1661cd9f3e59.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/072d4d380a863fbc7209beb8c5d796f74b3783f6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b2a59991f390660aa177c498fcb7fb5af47bad61.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8b43a3c761fe898a9be5814173cc299979ac654e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fbb9f06f9ded878dc97f87bada93dd8b18cbfdec.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/00c7f4ad91f96d80a9731bae3acb9156ef6c2d54.mp4"
+    ]
   },
   {
     "id": "monkeyking",
     "slug": "wukong",
     "name": "Wukong",
-    "lanes": [
-      "TOP",
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/wukong",
-    "video3dUrl": ""
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/wukong/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/df2c5ce262cfbc46b58ce5d5a90cce0b1c1f560b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e517d973ed9d659fa203d14999a4a17c806d2cf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/df2c5ce262cfbc46b58ce5d5a90cce0b1c1f560b.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e517d973ed9d659fa203d14999a4a17c806d2cf.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/63930144804ea9dc1d6995c6477e8215ba0519d7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bad77ba8b4c2c6d9022adc265e618269435f4bbd.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b0792acff3e83c0faab3c86ceeb4202521f590b0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c678c600a3cbba7f74a1c162a5305c9040b5f02.mp4"
+    ]
   },
   {
     "id": "xayah",
     "slug": "xayah",
-    "name": "Xayah",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/xayah",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5QhW3Ue4fggncL4xmaChfK/02372953e78e08d3449c1e132a698abb/xayah_intro_hanu.mp4"
+    "name": "XAYAH",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/xayah/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3423ea967b2151443121d4d95d218c7088e61666.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9af644548440d99e2ae3ae0ac7db3edb7e05866d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3423ea967b2151443121d4d95d218c7088e61666.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9af644548440d99e2ae3ae0ac7db3edb7e05866d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fbecdfd642b1c0853accab5a67320624ea727e8c.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ffd6f98501682d4432e763c99c217ea352b6d422.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/69086acc756aa36056ea3c0a0cbfc423ba9ba62d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/577a94d9bed61163939d3b8cf6fdb78371cfb1ec.mp4"
+    ]
   },
   {
     "id": "xinzhao",
     "slug": "xin-zhao",
-    "name": "Xin Zhao",
-    "lanes": [
-      "JUNGLE"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/xin-zhao",
-    "video3dUrl": ""
+    "name": "XIN ZHAO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/xin-zhao/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f1aef40b3119849099cadbb9e6db22e973f9007.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3b202aa4817f975dee52b2055970dc75d9888082.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f1aef40b3119849099cadbb9e6db22e973f9007.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3b202aa4817f975dee52b2055970dc75d9888082.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c27bd821338e30ddb12e67b5c701f04c3d52ace.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/358e3ced848d80c2910bfee38c8d58da30ac1d66.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d93f8f76bf468d0862dc2d38209c365524171363.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8ca66710e1a9ccd0b47c5471e276eaccb48a12ce.mp4"
+    ]
   },
   {
     "id": "yasuo",
     "slug": "yasuo",
-    "name": "Yasuo",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/yasuo",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/65QkkcOvwUoFyLecYPYb8a/a3cf780e446d3f39b0ad2abb6aabfa81/yasuo_intro_hanu.mp4"
+    "name": "YASUO",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/yasuo/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ccea463778b4fc15e9c3c0edb906cf4bb6a5700.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8d071bb03a8c9ee6b2d52577c598301596b87c08.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ccea463778b4fc15e9c3c0edb906cf4bb6a5700.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8d071bb03a8c9ee6b2d52577c598301596b87c08.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/eeca30117ba98bc1d219e83a661987545919c08a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/60e2d46aa6d61691bbd9523cc12dc4e570b14c10.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/72b4f911d8096337c126012c3b3cb0415d9c7c70.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/aaf5a7a202b16846dd601a3d56df5468f579a9fe.mp4"
+    ]
   },
   {
     "id": "yone",
     "slug": "yone",
-    "name": "Yone",
-    "lanes": [
-      "TOP",
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/yone",
-    "video3dUrl": ""
+    "name": "YONE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/yone/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8fcad7c9f795d652f950723673ca8923c130dada.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9419b1021f06e8eb08339819f2a2632e33c9e86a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8fcad7c9f795d652f950723673ca8923c130dada.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9419b1021f06e8eb08339819f2a2632e33c9e86a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/337f27a62aace45bdac063eceb76a8e9338fcd76.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b6c892c0b1326ba7380411bc73dbd3f1933628c0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ee9ed1d3862cd249f7da86e099219a478d29124f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b7819d357a15436c7baed5edab6855a9c99f0d21.mp4"
+    ]
   },
   {
     "id": "yunara",
     "slug": "yunara",
-    "name": "Yunara",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/yunara",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/5KFljQKut2GdEhvYxwOljb/cfd49d8f72a35031eefc46ab28daaf8d/yunara_home.mp4"
+    "name": "YUNARA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/yunara/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/562a3dea0ca992e694182ba117fd4695c4c3b6f8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ba5d545818597c69da76f2e09770080058fec4d1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/562a3dea0ca992e694182ba117fd4695c4c3b6f8.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ba5d545818597c69da76f2e09770080058fec4d1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9798115e42f1702e5ee8f2c8a565dbfe727014a3.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1fedea0c9d9afd233ade5019c8865f2021f18c2a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/755c07c04639ed7eb53c9bbfb5a581c1f441480f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/497d3fb0a1cf44ae53003fcaf1cd7bfd29f4978b.mp4"
+    ]
   },
   {
     "id": "yuumi",
     "slug": "yuumi",
-    "name": "Yuumi",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/yuumi",
-    "video3dUrl": ""
+    "name": "YUUMI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/yuumi/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bba45f42887990463bfd86b6303063ec4f568f5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a915ed1d0ef4be9e128f39c26a3ec8e52b392080.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bba45f42887990463bfd86b6303063ec4f568f5.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a915ed1d0ef4be9e128f39c26a3ec8e52b392080.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ef1f88ac6ef1131dff6a304f4267dac152113948.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/786fd6ce15a0b78a7d5e6ee6948d3ea2331e14ab.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8b7cd5ac568fc64f200a22099334d5b6eddb6b30.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a4a89479667af28031808d55564a54ce02b048cb.mp4"
+    ]
   },
   {
     "id": "zed",
     "slug": "zed",
-    "name": "Zed",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/zed",
-    "video3dUrl": ""
+    "name": "ZED",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/zed/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb19cbfec6715dc7f90bc8b7d41ae4c86f736b76.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/53cf3fef8b3180c80c4974f06423517c21e3ef8a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb19cbfec6715dc7f90bc8b7d41ae4c86f736b76.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/53cf3fef8b3180c80c4974f06423517c21e3ef8a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fddecd8811440653ba13a1625029470354fa2639.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8beca6841de2c6dcb69bddd4d5e020a060128b64.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8938a9e0c2c3774718c108edfaa87c9308a915a6.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/75e3bf105d7207aedc3c0f9ad63b04bdbe5e3ad1.mp4"
+    ]
   },
   {
     "id": "zeri",
     "slug": "zeri",
-    "name": "Zeri",
-    "lanes": [
-      "ADC"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/zeri",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/DYaQZ86If9YP3Sk6vTuVt/990b4b34b8a2b7c2f13a836bbc8af108/zeri_intro_hanu.mp4"
+    "name": "ZERI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/zeri/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bfbeef0ecfabd557206f659790a64c10962fda37.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6d78a549695038358fa978488fa6730741cbe780.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bfbeef0ecfabd557206f659790a64c10962fda37.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6d78a549695038358fa978488fa6730741cbe780.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/afefe4cd98e7ea73ff1fe91563023c25bf2c8e95.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0fa58d060b4dacf01e76a9b9da1174d11da618f0.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/511ceb7a908dfd7c73664613ce04a4635c07357a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3471fa08fc9dae7ab554421120100a860c034417.mp4"
+    ]
   },
   {
     "id": "ziggs",
     "slug": "ziggs",
-    "name": "Ziggs",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/ziggs",
-    "video3dUrl": "https://videos.ctfassets.net/ekkp7rrkr2gn/4Xzl9RaPeEbNYdDlOw5vKY/bf27d214ed8726ac85005112cdc0e2c9/zig_intro_hanu.mp4"
+    "name": "ZIGGS",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/ziggs/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/735b758cc5d0719870d2875edd79da680b8fc83a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8620dcc646889b508139d18450bab9c660851064.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/735b758cc5d0719870d2875edd79da680b8fc83a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8620dcc646889b508139d18450bab9c660851064.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e3a1eedc838b004f34f3d2bd3af90f3bca376f70.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a00e458bba997691b89edddd97c46b299d64e88a.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5b1d7bf5141d630f245938ed175e41ac4d7ed36d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9c951a8f83f7cf8d3271d3f41f8381ece66b3a79.mp4"
+    ]
   },
   {
     "id": "zilean",
     "slug": "zilean",
-    "name": "Zilean",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/zilean",
-    "video3dUrl": ""
+    "name": "ZILEAN",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/zilean/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a998d6446386d46509b53aeee0395ccb2d7ddece.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fd044e54b75e3e62582977159111622d5b0911a1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a998d6446386d46509b53aeee0395ccb2d7ddece.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fd044e54b75e3e62582977159111622d5b0911a1.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9dfd51853246312d8ca8b243fe21700930cc1f66.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7e1f925b4599f584e252bfa1eade90c572262722.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4d42793ccf93a8bdbfd1799b295d726265b33b90.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e2226146385cbbabfca2c49f9e1b65c88c26581e.mp4"
+    ]
   },
   {
     "id": "zoe",
     "slug": "zoe",
-    "name": "Zoe",
-    "lanes": [
-      "MID"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/zoe",
-    "video3dUrl": ""
+    "name": "ZOE",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/zoe/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27c2fc122622992d8b0a26ac9a7df728211688f7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0b242fd88079953a6268d1e9b89267717d8bdae2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27c2fc122622992d8b0a26ac9a7df728211688f7.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0b242fd88079953a6268d1e9b89267717d8bdae2.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/31db77b6b63021530c059f3a8be2c5c7d76b7417.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c75960ab722fab0cdeedeff635506c9103724ac.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a825fd13a6c194e04f42ed7c75da8b66cc785236.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/717a0889203d3644d97f96bfb8bd01e8c584d922.mp4"
+    ]
   },
   {
     "id": "zyra",
     "slug": "zyra",
-    "name": "Zyra",
-    "lanes": [
-      "SUPPORT"
-    ],
-    "guideUrl": "https://bestbuildwr.com/champions/zyra",
-    "video3dUrl": ""
+    "name": "ZYRA",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/zyra/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ea4fee3c181e0f06e0cc9b718bce30eb213c6498.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb2e90045eaf1bd96b04d0d1aa357fa3df3739df.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ea4fee3c181e0f06e0cc9b718bce30eb213c6498.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb2e90045eaf1bd96b04d0d1aa357fa3df3739df.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/88aef61882f9dd417ead037c41d2f3541093c75d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2077f36bb5b4ace8e81cd61d5fe3fc42b9b3569e.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/de382743fddb7204069191d35295f24250830e29.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/53ac3ecbbd17f3d1cac263896ddc5b9d9630137b.mp4"
+    ]
   }
 ]
