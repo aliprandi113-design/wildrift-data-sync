@@ -239,9 +239,6 @@ def run_items_scraper():
         items_list.append({
             "id": item_id,
             "name": display_name,
-        items_list.append({
-            "id": item_id,
-            "name": display_name,
             "category": category,
             "cost": cost,
             "iconId": icon_url,
