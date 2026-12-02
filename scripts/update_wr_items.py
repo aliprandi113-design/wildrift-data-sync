@@ -162,11 +162,10 @@ def run_items_scraper():
         )
         page = context.new_page()
 
-        print("Abriendo https://wr-meta.com/items/ con Chromium...")
-        page.goto("https://wr-meta.com/items/", wait_until="domcontentloaded", timeout=45000)
+        print("Abriendo https://wr-meta.com con Chromium...")
+        page.goto("https://wr-meta.com", wait_until="domcontentloaded", timeout=45000)
         page.wait_for_timeout(4000)
 
-        # Extraer cada ítem visible en WR-META con su imagen, nombre y descripción completa
         raw_cards = page.evaluate("""() => {
             const out = [];
             const imgs = document.querySelectorAll('img[alt*="Wild Rift"], img[src*="items"], .item img, [class*="item"] img');
@@ -197,14 +196,17 @@ def run_items_scraper():
                 continue
 
             cost, stats, description = parse_item_text(raw_name, card["text"])
-            if not description and sum(stats.values()) == 0:
-                continue
-
-            seen.add(key)
             icon_url = card["src"]
             if icon_url.startswith("/"):
                 icon_url = f"https://wr-meta.com{icon_url}"
 
+            # Filtrar iconos de filtros de estadisticas y componentes sin costo
+            if "/icons/stats/" in icon_url or cost == 0:
+                continue
+            if not description and sum(stats.values()) == 0:
+                continue
+
+            seen.add(key)
             category = infer_category(raw_name, card["text"].lower(), stats)
             item_id = re.sub(r"[^a-z0-9_]", "", key.replace(" ", "_"))
             display_name = NAME_TRANSLATIONS.get(raw_name, raw_name)
