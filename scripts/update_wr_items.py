@@ -1,9 +1,10 @@
 import json
 import re
 import cloudscraper
-from lupa import LuaRuntime
+from bs4 import BeautifulSoup
 
 OUTPUT_FILE = "items_wr.json"
+URL = "https://wildriftfire.com"
 
 NAME_TRANSLATIONS = {
     "Trinity Force": "Fuerza de la Trinidad",
@@ -94,147 +95,86 @@ NAME_TRANSLATIONS = {
     "Veil Enchant": "Encantamiento de Velo"
 }
 
-def fetch_wr_lua_table():
-    scraper = cloudscraper.create_scraper(browser={"browser": "chrome", "platform": "windows", "mobile": False})
-    raw_urls = [
-        "https://leagueoflegends.com",
-        "https://leagueoflegends.com",
-        "https://fandom.com"
-    ]
-    for url in raw_urls:
-        try:
-            r = scraper.get(url, timeout=20)
-            print(f"Probando {url} -> Status {r.status_code}, len={len(r.text)}")
-            if r.status_code == 200 and "return" in r.text and "{" in r.text:
-                return r.text
-        except Exception as e:
-            print(f"Error en {url}: {e}")
-    raise RuntimeError("No se pudo descargar la tabla Lua de Wild Rift desde ninguna fuente.")
-
-def clean_wikitext(text):
-    if not text:
-        return ""
-    text = re.sub(r'\{\{as\|([^|}]+)(?:\|[^}]*)?\}\}', r'\1', text)
-    text = re.sub(r'\{\{tt\|([^|}]+)\|[^}]*\}\}', r'\1', text)
-    text = re.sub(r'\{\{fd\|([^}]+)\}\}', r'\1', text)
-    text = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]+)\]\]', r'\1', text)
-    text = re.sub(r'<[^>]+>', '', text)
-    text = re.sub(r'\s+', ' ', text)
-    return text.strip()
-
-def map_category(name, menus, stats):
-    name_l = name.lower()
-    if "enchant" in name_l or "enchantment" in menus:
-        return "Encantamientos"
-    if any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads"]) or "boots" in menus:
-        return "Botas"
-    if "support" in menus:
-        return "Soporte"
-    if "defense" in menus or ((stats["armor"] > 0 or stats["mr"] > 0) and stats["ad"] == 0 and stats["ap"] == 0):
-        return "Defensa"
-    if "magic" in menus or stats["ap"] > 0:
-        return "Magia"
-    if "marksman" in menus or "attack speed" in menus:
-        return "Tirador"
-    if "assassin" in menus or "lethality" in menus:
-        return "Asesino"
-    return "Peleador"
-
-def build_ingame_description(data, raw_stats):
-    lines = []
-    extra_stats = []
-    if raw_stats.get("crit"):
-        extra_stats.append(f"+{raw_stats['crit']}% Probabilidad de Crítico")
-    if raw_stats.get("as"):
-        extra_stats.append(f"+{raw_stats['as']}% Velocidad de Ataque")
-    if raw_stats.get("armpen"):
-        extra_stats.append(f"+{raw_stats['armpen']} Penetración de Armadura")
-    if raw_stats.get("mpen"):
-        extra_stats.append(f"+{raw_stats['mpen']} Penetración Mágica")
-    if raw_stats.get("lifesteal"):
-        extra_stats.append(f"+{raw_stats['lifesteal']}% Robo de Vida")
-    if raw_stats.get("omnivamp"):
-        extra_stats.append(f"+{raw_stats['omnivamp']}% Omnivampirismo")
-    if raw_stats.get("ms"):
-        extra_stats.append(f"+{raw_stats['ms']} Velocidad de Movimiento")
-    if raw_stats.get("mana"):
-        extra_stats.append(f"+{raw_stats['mana']} Maná Máximo")
-
-    if extra_stats:
-        lines.append("Estadísticas Adicionales: " + " • ".join(extra_stats))
-
-    effects = dict(data["effects"]) if "effects" in data and data["effects"] else {}
-    for _, eff in effects.items():
-        if isinstance(eff, str):
-            lines.append(clean_wikitext(eff))
-        else:
-            eff_dict = dict(eff)
-            eff_name = clean_wikitext(str(eff_dict.get("name", "")))
-            eff_desc = clean_wikitext(str(eff_dict.get("desc", "")))
-            if eff_name and eff_desc:
-                lines.append(f"{eff_name}: {eff_desc}")
-            elif eff_desc:
-                lines.append(eff_desc)
-
-    return "\n".join(lines)
-
 def main():
-    lua_raw = fetch_wr_lua_table()
-    lua = LuaRuntime(unpack_returned_tuples=True)
-    lua_table = lua.execute(lua_raw)
+    scraper = cloudscraper.create_scraper()
+    html = scraper.get(URL, timeout=20).text
+    soup = BeautifulSoup(html, "html.parser")
 
     items_list = []
+    seen = set()
 
-    for item_name, data in lua_table.items():
-        if isinstance(data, str):
+    for block in soup.select("[data-name]"):
+        raw_name = block.get("data-name", "").strip()
+        if not raw_name or raw_name in seen:
             continue
-        tier = int(data["tier"]) if "tier" in data and data["tier"] else 0
-        removed = bool(data["removed"]) if "removed" in data else False
-        modes = dict(data["modes"]) if "modes" in data and data["modes"] else {}
-        
-        if removed or tier < 2:
+        seen.add(raw_name)
+
+        cost_str = re.sub(r"[^0-9]", "", block.get("data-cost", "0"))
+        cost = int(cost_str) if cost_str else 0
+
+        img = block.select_one("img")
+        icon_url = img.get("data-src") or img.get("src") or "" if img else ""
+        if icon_url.startswith("/"):
+            icon_url = f"https://wildriftfire.com{icon_url}"
+
+        text_lines = [line.strip() for line in block.get_text("\n").split("\n") if line.strip()]
+        stats = {"hp": 0.0, "ad": 0.0, "ap": 0.0, "armor": 0.0, "mr": 0.0, "abilityHaste": 0}
+        desc_lines = []
+
+        for line in text_lines:
+            if line.lower() == raw_name.lower() or line == str(cost):
+                continue
+            m_hp = re.search(r"\+(\d+)\s*Max Health", line, re.I)
+            m_ad = re.search(r"\+(\d+)\s*Attack Damage", line, re.I)
+            m_ap = re.search(r"\+(\d+)\s*Ability Power", line, re.I)
+            m_ar = re.search(r"\+(\d+)\s*Armor", line, re.I)
+            m_mr = re.search(r"\+(\d+)\s*Magic Resist", line, re.I)
+            m_ah = re.search(r"\+(\d+)\s*Ability Haste", line, re.I)
+            if m_hp: stats["hp"] = float(m_hp.group(1))
+            elif m_ad: stats["ad"] = float(m_ad.group(1))
+            elif m_ap: stats["ap"] = float(m_ap.group(1))
+            elif m_ar: stats["armor"] = float(m_ar.group(1))
+            elif m_mr: stats["mr"] = float(m_mr.group(1))
+            elif m_ah: stats["abilityHaste"] = int(m_ah.group(1))
+            else:
+                desc_lines.append(line)
+
+        cat_raw = block.get("data-category", "").lower()
+        name_l = raw_name.lower()
+        if "enchant" in name_l or "enchant" in cat_raw:
+            category = "Encantamientos"
+        elif any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads"]) or "boot" in cat_raw:
+            category = "Botas"
+        elif "support" in cat_raw:
+            category = "Soporte"
+        elif "defense" in cat_raw or ((stats["armor"] > 0 or stats["mr"] > 0) and stats["ad"] == 0 and stats["ap"] == 0):
+            category = "Defensa"
+        elif "magic" in cat_raw or stats["ap"] > 0:
+            category = "Magia"
+        elif "marksman" in cat_raw:
+            category = "Tirador"
+        elif "assassin" in cat_raw:
+            category = "Asesino"
+        else:
+            category = "Peleador"
+
+        if cost < 1000 and category != "Botas":
             continue
-        if modes and modes.get("classic") is False:
-            continue
 
-        raw_stats = dict(data["stats"]) if "stats" in data and data["stats"] else {}
-        stats = {
-            "hp": float(raw_stats.get("hp", 0.0)),
-            "ad": float(raw_stats.get("ad", 0.0)),
-            "ap": float(raw_stats.get("ap", 0.0)),
-            "armor": float(raw_stats.get("armor", 0.0)),
-            "mr": float(raw_stats.get("mr", 0.0)),
-            "abilityHaste": int(raw_stats.get("ah", 0))
-        }
-
-        menus = [str(m).lower() for m in data["menu"].values()] if "menu" in data and data["menu"] else []
-        category = map_category(item_name, menus, stats)
-
-        cost = int(data["buy"]) if "buy" in data and data["buy"] else 0
-        if category == "Botas" and cost < 1000:
-            continue
-
-        icon_filename = str(data["icon"]) if "icon" in data and data["icon"] else f"{item_name} item WR.png"
-        safe_icon = icon_filename.replace(" ", "_")
-        icon_url = f"https://leagueoflegends.com{safe_icon}"
-
-        item_id = re.sub(r'[^a-z0-9_]', '', item_name.lower().replace(" ", "_"))
-        display_name = NAME_TRANSLATIONS.get(item_name, item_name)
-        ap_mult = 0.30 if "rabadon" in item_id else 0.0
-
+        item_id = re.sub(r"[^a-z0-9_]", "", raw_name.lower().replace(" ", "_"))
         items_list.append({
             "id": item_id,
-            "name": display_name,
+            "name": NAME_TRANSLATIONS.get(raw_name, raw_name),
             "category": category,
             "cost": cost,
             "iconId": icon_url,
             "stats": stats,
-            "description": build_ingame_description(data, raw_stats),
-            "apMultiplier": ap_mult
+            "description": "\n".join(desc_lines),
+            "apMultiplier": 0.30 if "rabadon" in item_id else 0.0
         })
 
-    items_list.sort(key=lambda x: (x["category"], -x["cost"], x["name"]))
-
+    print(f"Total items extraidos: {len(items_list)}")
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(items_list, f, ensure_ascii=False, indent=2)
 
+main()
