@@ -4,7 +4,7 @@ import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-RIOT_BASE_URL = "https://leagueoflegends.com"
+RIOT_BASE_URL = "https://wildrift.leagueoflegends.com"
 RIOT_CHAMPIONS_URL = f"{RIOT_BASE_URL}/es-mx/champions/"
 
 def normalize_id(slug: str) -> str:
