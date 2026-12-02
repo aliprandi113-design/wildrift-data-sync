@@ -33,4 +33,9 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@://github.com"
           git add videos_wr.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de videos 3D" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualización automática de videos 3D"
+            git pull --rebase origin main
+            git push
+          fi
+
