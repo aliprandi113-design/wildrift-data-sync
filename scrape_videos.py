@@ -1,6 +1,6 @@
 import json
 import re
-import requests
+import urllib.request
 from bs4 import BeautifulSoup
 
 RIOT_BASE_URL = "https://leagueoflegends.com"
@@ -9,6 +9,11 @@ RIOT_CHAMPIONS_URL = f"{RIOT_BASE_URL}/es-mx/champions/"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
 }
+
+def fetch_html(url: str, timeout: int = 20) -> str:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return response.read().decode("utf-8")
 
 def normalize_id(slug: str) -> str:
     slug = slug.lower().strip()
@@ -35,7 +40,7 @@ def extract_masthead_video(html_text: str) -> str:
         except json.JSONDecodeError:
             pass
 
-    # 2. Respaldo directo sobre la etiqueta CharacterMasthead (sin tocar habilidades)
+    # 2. Respaldo directo sobre la etiqueta CharacterMasthead
     masthead = soup.find("section", attrs={"data-testid": "CharacterMasthead"})
     if masthead:
         source_tag = masthead.find("source", src=True)
@@ -48,10 +53,9 @@ def run_video_scraper():
     videos_db = {}
 
     print(f"Conectando con {RIOT_CHAMPIONS_URL}...")
-    resp = requests.get(RIOT_CHAMPIONS_URL, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    html_list = fetch_html(RIOT_CHAMPIONS_URL, timeout=20)
 
-    soup = BeautifulSoup(resp.text, "html.parser")
+    soup = BeautifulSoup(html_list, "html.parser")
     champs = {}
 
     for a in soup.find_all("a", href=True):
@@ -70,10 +74,8 @@ def run_video_scraper():
         url = f"{RIOT_CHAMPIONS_URL}{slug}/"
         
         try:
-            c_resp = requests.get(url, headers=HEADERS, timeout=15)
-            c_resp.raise_for_status()
-            
-            video_url = extract_masthead_video(c_resp.text)
+            c_html = fetch_html(url, timeout=15)
+            video_url = extract_masthead_video(c_html)
 
             if video_url:
                 videos_db[cid] = {
