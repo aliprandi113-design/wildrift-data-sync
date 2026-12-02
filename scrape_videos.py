@@ -14,6 +14,37 @@ def normalize_id(slug: str) -> str:
         return "nunu"
     return re.sub(r"[^a-z0-9]", "", slug)
 
+def extract_intro_video(page, html: str, net_urls: list) -> str:
+    # 1. Buscar en __NEXT_DATA__ cualquier URL que NO sea de champion-abilities
+    soup = BeautifulSoup(html, "html.parser")
+    next_script = soup.find("script", id="__NEXT_DATA__")
+    next_text = next_script.string if (next_script and next_script.string) else html
+
+    # Buscar URLs de video o assets multimedia de Riot (riotcdn, rgpub, contentstack, etc.)
+    all_media = re.findall(
+        r'https://[^"\'\\\s>]+(?:\.mp4|\.webm|\.m3u8|/videos?/[^"\'\\\s>]+)',
+        next_text + "\n" + "\n".join(net_urls),
+        re.IGNORECASE
+    )
+    unique_media = list(dict.fromkeys(all_media))
+
+    # Excluir explícitamente videos de habilidades (champion-abilities)
+    intro_candidates = [
+        u for u in unique_media
+        if "champion-abilities" not in u.lower()
+        and not re.search(r'ability_\d+_[pqwer]', u, re.IGNORECASE)
+    ]
+
+    if intro_candidates:
+        return intro_candidates[0]
+
+    # Fallback: si no hay intro, usar la Definitiva (_R1.mp4) en vez de la Pasiva
+    r_videos = [u for u in unique_media if "_r1.mp4" in u.lower()]
+    if r_videos:
+        return r_videos[0]
+
+    return unique_media[0] if unique_media else ""
+
 def run_video_scraper():
     videos_db = {}
 
@@ -47,38 +78,40 @@ def run_video_scraper():
             cid = normalize_id(slug)
             name = champs[slug]
             url = f"{RIOT_CHAMPIONS_URL}{slug}/"
-            captured_net_videos = []
+            net_urls = []
 
-            def handle_response(response):
+            def on_response(response):
                 r_url = response.url
-                ctype = response.headers.get("content-type", "")
-                if any(ext in r_url.lower() for ext in (".mp4", ".webm", ".m3u8")) or "video" in ctype.lower():
-                    if r_url.startswith("http") and r_url not in captured_net_videos:
-                        captured_net_videos.append(r_url)
+                ctype = response.headers.get("content-type", "").lower()
+                if (
+                    "video" in ctype
+                    or any(k in r_url.lower() for k in (".mp4", ".webm", ".m3u8", "riotcdn", "rgpub", "contentstack"))
+                ):
+                    if r_url.startswith("http") and r_url not in net_urls:
+                        net_urls.append(r_url)
 
-            page.on("response", handle_response)
+            page.on("response", on_response)
 
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(2500)
+                page.wait_for_timeout(3000)
                 html = page.content()
 
-                # Sumar también las URLs presentes en el HTML
-                html_videos = re.findall(r'https://[^"\'\\\s>]+\.(?:mp4|webm|m3u8)', html, re.IGNORECASE)
-                all_urls = list(dict.fromkeys(captured_net_videos + html_videos))
-
-                # Filtrar las de habilidades
-                hero_urls = [
-                    u for u in all_urls
-                    if "champion-abilities" not in u.lower()
-                    and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.(?:mp4|webm))', u, re.IGNORECASE)
-                ]
-
                 if slug == "aatrox":
-                    print(f"[DEBUG AATROX] Red: {captured_net_videos}")
-                    print(f"[DEBUG AATROX] HTML: {html_videos}")
+                    print("=== DIAGNOSTICO AATROX ===")
+                    for u in net_urls:
+                        if any(x in u.lower() for x in ("mp4", "webm", "m3u8", "video", "turntable", "intro", "aatrox")):
+                            print("  NET:", u)
+                    soup_dbg = BeautifulSoup(html, "html.parser")
+                    nd = soup_dbg.find("script", id="__NEXT_DATA__")
+                    if nd and nd.string:
+                        found_in_nd = re.findall(r'https://[^"\'\\]+', nd.string)
+                        for u in list(dict.fromkeys(found_in_nd)):
+                            if any(x in u.lower() for x in ("mp4", "webm", "m3u8", "video", "aatrox")):
+                                print("  NEXT_DATA:", u)
+                    print("==========================")
 
-                video_url = hero_urls[0] if hero_urls else (all_urls[0] if all_urls else "")
+                video_url = extract_intro_video(page, html, net_urls)
 
                 if video_url:
                     videos_db[cid] = {
@@ -93,7 +126,7 @@ def run_video_scraper():
             except Exception as e:
                 print(f"[Error] {cid}: {e}")
             finally:
-                page.remove_listener("response", handle_response)
+                page.remove_listener("response", on_response)
 
         browser.close()
 
