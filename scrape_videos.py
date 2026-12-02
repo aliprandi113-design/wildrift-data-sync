@@ -48,19 +48,31 @@ def run_video_scraper():
             url = f"{RIOT_CHAMPIONS_URL}{slug}/"
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1800)
+                page.wait_for_timeout(2000)
                 html = page.content()
 
-                # Extraer todos los .mp4 y descartar los de champion-abilities
-                mp4s = re.findall(r'https://[^"\'\\\s>]+\.mp4', html, re.IGNORECASE)
-                unique_mp4s = list(dict.fromkeys(mp4s))
-                hero_mp4s = [
-                    u for u in unique_mp4s
+                # 1. Buscar en las etiquetas <video> o <source> del DOM (incluyendo .webm y .mp4)
+                dom_videos = page.evaluate("""() => {
+                    const urls = [];
+                    document.querySelectorAll('video, video source').forEach(el => {
+                        const s = el.currentSrc || el.src || el.getAttribute('src');
+                        if (s && s.startsWith('http')) urls.push(s);
+                    });
+                    return urls;
+                }""")
+
+                # 2. Buscar también en el HTML/JSON cualquier .webm o .mp4
+                regex_videos = re.findall(r'https://[^"\'\\\s>]+\.(?:webm|mp4)', html, re.IGNORECASE)
+                all_urls = list(dict.fromkeys(dom_videos + regex_videos))
+
+                # 3. Descartar estrictamente cualquier video de habilidades
+                hero_videos = [
+                    u for u in all_urls
                     if "champion-abilities" not in u.lower()
-                    and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.mp4)', u, re.IGNORECASE)
+                    and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.(?:webm|mp4))', u, re.IGNORECASE)
                 ]
 
-                video_url = hero_mp4s[0] if hero_mp4s else (unique_mp4s[0] if unique_mp4s else "")
+                video_url = hero_videos[0] if hero_videos else ""
 
                 if video_url:
                     videos_db[cid] = {
@@ -71,7 +83,7 @@ def run_video_scraper():
                     }
                     print(f"[OK] {name} ({cid}) -> {video_url}")
                 else:
-                    print(f"[!] Sin video para {name} ({cid})")
+                    print(f"[!] Sin video de presentación para {name} ({cid})")
             except Exception as e:
                 print(f"[Error] {cid}: {e}")
 
