@@ -48,7 +48,6 @@ def load_champions_from_local() -> dict:
         try:
             with open("champions.json", "r", encoding="utf-8") as f:
                 data = json.load(f)
-                # Soporta tanto lista de objetos como diccionario
                 items = data.values() if isinstance(data, dict) else data
                 for item in items:
                     if isinstance(item, dict):
@@ -77,7 +76,6 @@ def run_video_scraper():
         )
         page = context.new_page()
 
-        # Intentamos obtener la lista desde la web primero
         champs = {}
         print(f"Conectando con {RIOT_CHAMPIONS_URL}...")
         try:
@@ -95,7 +93,6 @@ def run_video_scraper():
         except Exception as e:
             print(f"Error cargando índice web: {e}")
 
-        # Si la web bloqueó el índice o devolvió 0, usamos champions.json local
         if not champs:
             print("Usando respaldo local desde champions.json...")
             champs = load_champions_from_local()
@@ -105,12 +102,22 @@ def run_video_scraper():
         for slug in sorted(champs.keys()):
             cid = normalize_id(slug)
             name = champs[slug]
-            url = f"{RIOT_CHAMPIONS_URL}{slug}/"
+            url_es = f"{RIOT_BASE_URL}/es-mx/champions/{slug}/"
+            url_en = f"{RIOT_BASE_URL}/en-us/champions/{slug}/"
+            
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                # 1. Intentar primero en español (es-mx)
+                page.goto(url_es, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(1500)
-                
                 video_url = extract_masthead_video(page.content())
+                lang_used = "es-mx"
+
+                # 2. Respaldo automático en inglés (en-us) si es-mx no tiene video
+                if not video_url:
+                    page.goto(url_en, wait_until="domcontentloaded", timeout=25000)
+                    page.wait_for_timeout(1500)
+                    video_url = extract_masthead_video(page.content())
+                    lang_used = "en-us"
 
                 if video_url:
                     videos_db[cid] = {
@@ -119,9 +126,9 @@ def run_video_scraper():
                         "name": name,
                         "video3dUrl": video_url
                     }
-                    print(f"[OK] {name} ({cid}) -> {video_url}")
+                    print(f"[OK - {lang_used}] {name} ({cid}) -> {video_url}")
                 else:
-                    print(f"[!] Sin video de presentación para {name} ({cid})")
+                    print(f"[!] Sin video de presentación en es-mx ni en-us para {name} ({cid})")
             except Exception as e:
                 print(f"[Error] {cid}: {e}")
 
@@ -134,4 +141,4 @@ def run_video_scraper():
 
 if __name__ == "__main__":
     run_video_scraper()
-v
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
