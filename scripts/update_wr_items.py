@@ -239,3 +239,22 @@ def run_items_scraper():
         items_list.append({
             "id": item_id,
             "name": display_name,
+        items_list.append({
+            "id": item_id,
+            "name": display_name,
+            "category": category,
+            "cost": cost,
+            "iconId": icon_url,
+            "stats": stats,
+            "description": build_ingame_description(data, raw_stats),
+            "apMultiplier": ap_mult
+        })
+
+    items_list.sort(key=lambda x: (x["category"], -x["cost"], x["name"]))
+    print(f"Items finales guardados en {OUTPUT_FILE}: {len(items_list)}")
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(items_list, f, ensure_ascii=False, indent=2)
+
+if __name__ == "__main__":
+    run_items_scraper()
