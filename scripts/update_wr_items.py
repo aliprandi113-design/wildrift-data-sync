@@ -1,8 +1,13 @@
 import json
 import re
+import time
+import requests
+from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 OUTPUT_FILE = "items_wr.json"
+WIKI_URL = "https://wiki.leagueoflegends.com/en-us/WR:Wild_Rift"
+BASE_URL = "https://wiki.leagueoflegends.com/en-us/WR:Item"
 
 NAME_TRANSLATIONS = {
     "Trinity Force": "Fuerza de la Trinidad",
@@ -55,7 +60,8 @@ NAME_TRANSLATIONS = {
     "Archangel's Staff": "Báculo del Arcángel",
     "Seraph's Embrace": "Abrazo del Serafín",
     "Heartsteel": "Corazón de Acero",
-    "Amaranth's Twinguard": "Manto de la Duodécima Hora",
+    "Amaranth's Twinguard": "Guardia Gemela de Amaranto",
+    "Mantle of the Twelfth Hour": "Manto de la Duodécima Hora",
     "Sunfire Aegis": "Égida de Fuego Solar",
     "Thornmail": "Cota de Espinas",
     "Force of Nature": "Fuerza de la Naturaleza",
@@ -66,17 +72,17 @@ NAME_TRANSLATIONS = {
     "Warmog's Armor": "Armadura de Warmog",
     "Iceborn Gauntlet": "Guantelete de Hijo del Hielo",
     "Abyssal Mask": "Máscara Abisal",
-    "Dawnshroud": "Amanecer de Dawnshroud",
+    "Dawnshroud": "Sudario del Alba",
     "Harmonic Echo": "Eco Armónico",
     "Ardent Censer": "Pebetero Ardiente",
-    "Staff of Flowing Water": "Báculo de Aguas Fluidas",
+    "Staff of Flowing Waters": "Báculo de Aguas Fluidas",
     "Protector's Vow": "Promesa del Protector",
     "Zeke's Convergence": "Convergencia de Zeke",
     "Imperial Mandate": "Mandato Imperial",
     "Yordle Trap": "Trampa Yordle",
     "Ixtali Seedjar": "Semillero de Ixtal",
     "Radiant Virtue": "Virtud Radiante",
-    "Kaenic Rookern": "Kaenic Rookern",
+    "Kaenic Rookern": "Rookern Kaénico",
     "Boots of Mana": "Botas de Maná",
     "Boots of Dynamism": "Botas de Dinamismo",
     "Plated Steelcaps": "Punteras de Acero Revestidas",
@@ -84,14 +90,11 @@ NAME_TRANSLATIONS = {
     "Berserker's Greaves": "Grebas de Berserker",
     "Ionian Boots of Lucidity": "Botas Jonias de la Lucidez",
     "Gluttonous Greaves": "Grebas Glotonas",
-    "Boots of Furor": "Botas de Furia",
-    "Boots of Onslaught": "Botas de Embestida",
     "Stasis Enchant": "Encantamiento de Estasis",
     "Protobelt Enchant": "Encantamiento de Protocinturón",
-    "Gargoyle Enchant": "Encantamiento de Gárgola",
-    "Quicksilver Enchant": "Encantamiento de Fajín",
-    "Locket Enchant": "Encantamiento de Relicario",
-    "Glorious Enchant": "Encantamiento Glorioso",
+    "Gargoyle Stoneplate": "Encantamiento de Gárgola",
+    "Quicksilver Sash": "Encantamiento de Fajín",
+    "Locket of the Iron Solari": "Encantamiento de Relicario",
     "Meteor Enchant": "Encantamiento de Meteoro",
     "Magnetron Enchant": "Encantamiento de Magnetrón",
     "Veil Enchant": "Encantamiento de Velo",
@@ -99,12 +102,12 @@ NAME_TRANSLATIONS = {
     "Dream Maker": "Creador de Sueños"
 }
 
-def infer_category(raw_name, section_name, text_l, stats):
+def infer_category(raw_name, tier_name, text_l, stats):
     name_l = raw_name.lower()
-    sec_l = section_name.lower()
-    if "enchant" in name_l or "enchant" in sec_l or "dream maker" in name_l:
+    tier_l = tier_name.lower()
+    if "enchant" in name_l or "enchant" in tier_l or "dream maker" in name_l:
         return "Encantamientos"
-    if "boot" in sec_l or any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads"]):
+    if "boot" in tier_l or any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads", "crushers", "shoes", "advance", "lucidity"]):
         return "Botas"
     if any(k in text_l for k in ["ally", "allies", "shield power", "heal power", "support"]):
         return "Soporte"
@@ -118,43 +121,93 @@ def infer_category(raw_name, section_name, text_l, stats):
         return "Asesino"
     return "Peleador"
 
-def parse_tooltip(raw_name, tooltip_text):
-    lines = [l.strip() for l in tooltip_text.split("\n") if l.strip()]
-    stats = {"hp": 0.0, "ad": 0.0, "ap": 0.0, "armor": 0.0, "mr": 0.0, "abilityHaste": 0}
-    desc_lines = []
+def parse_item_page(url, raw_name, tier_name, icon_url):
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+    }
+    resp = requests.get(url, headers=headers, timeout=15)
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    infobox = soup.select_one(".infobox, .portable-infobox")
+    stats = {
+        "hp": 0.0,
+        "mana": 0.0,
+        "ad": 0.0,
+        "ap": 0.0,
+        "armor": 0.0,
+        "mr": 0.0,
+        "abilityHaste": 0,
+        "attackSpeed": 0.0,
+        "critChance": 0.0,
+        "moveSpeed": 0.0
+    }
     cost = 0
+    desc_lines = []
+    recipe = []
 
-    for line in lines:
-        if line.lower() == raw_name.lower():
-            continue
-        m_cost = re.search(r"\b(\d{3,4})\b", line)
-        if m_cost and cost == 0 and "+" not in line and "%" not in line and len(line) <= 15:
-            cost = int(m_cost.group(1))
-            continue
+    if infobox:
+        # 1. Extraer Estadísticas (Stats)
+        for row in infobox.select(".pi-data, tr"):
+            text = row.get_text(" ", strip=True)
+            
+            # Costo
+            if "Cost" in text or "Gold" in text:
+                m_cost = re.search(r"\b(\d{3,4})\b", text)
+                if m_cost and cost == 0:
+                    cost = int(m_cost.group(1))
 
-        m_hp = re.search(r"\+(\d+)\s*(?:Max\s*)?Health", line, re.I)
-        m_ad = re.search(r"\+(\d+)\s*Attack\s*Damage", line, re.I)
-        m_ap = re.search(r"\+(\d+)\s*Ability\s*Power", line, re.I)
-        m_ar = re.search(r"\+(\d+)\s*Armor\b", line, re.I)
-        m_mr = re.search(r"\+(\d+)\s*Magic\s*Resist", line, re.I)
-        m_ah = re.search(r"\+(\d+)\s*Ability\s*Haste", line, re.I)
+            # Stats numéricos
+            m_hp = re.search(r"\+(\d+)\s*(?:Max\s*)?Health", text, re.I)
+            m_mana = re.search(r"\+(\d+)\s*(?:Max\s*)?Mana", text, re.I)
+            m_ad = re.search(r"\+(\d+)\s*Attack\s*Damage", text, re.I)
+            m_ap = re.search(r"\+(\d+)\s*Ability\s*Power", text, re.I)
+            m_ar = re.search(r"\+(\d+)\s*Armor\b", text, re.I)
+            m_mr = re.search(r"\+(\d+)\s*Magic\s*Resist", text, re.I)
+            m_ah = re.search(r"\+(\d+)\s*Ability\s*Haste", text, re.I)
+            m_as = re.search(r"\+(\d+(?:\.\d+)?)%\s*Attack\s*Speed", text, re.I)
+            m_crit = re.search(r"\+(\d+(?:\.\d+)?)%\s*Critical", text, re.I)
+            m_ms = re.search(r"\+(\d+(?:\.\d+)?)%?\s*Move(?:ment)?\s*Speed", text, re.I)
 
-        if m_hp:
-            stats["hp"] = float(m_hp.group(1))
-        elif m_ad:
-            stats["ad"] = float(m_ad.group(1))
-        elif m_ap:
-            stats["ap"] = float(m_ap.group(1))
-        elif m_ar:
-            stats["armor"] = float(m_ar.group(1))
-        elif m_mr:
-            stats["mr"] = float(m_mr.group(1))
-        elif m_ah:
-            stats["abilityHaste"] = int(m_ah.group(1))
-        else:
-            desc_lines.append(line)
+            if m_hp: stats["hp"] = float(m_hp.group(1))
+            if m_mana: stats["mana"] = float(m_mana.group(1))
+            if m_ad: stats["ad"] = float(m_ad.group(1))
+            if m_ap: stats["ap"] = float(m_ap.group(1))
+            if m_ar: stats["armor"] = float(m_ar.group(1))
+            if m_mr: stats["mr"] = float(m_mr.group(1))
+            if m_ah: stats["abilityHaste"] = int(m_ah.group(1))
+            if m_as: stats["attackSpeed"] = float(m_as.group(1))
+            if m_crit: stats["critChance"] = float(m_crit.group(1))
+            if m_ms: stats["moveSpeed"] = float(m_ms.group(1))
 
-    return cost, stats, "\n".join(desc_lines)
+            # Pasivas / Activas (solo texto de juego dentro de la infobox)
+            if any(k in text for k in ["PASSIVE", "ACTIVE", "UNIQUE", "Passive", "Active", "Unique"]):
+                # Limpiar espacios dobles y evitar duplicados
+                clean_effect = re.sub(r"\s+", " ", text).strip()
+                if clean_effect not in desc_lines and len(clean_effect) > 10:
+                    desc_lines.append(clean_effect)
+
+        # 2. Extraer Receta (Builds from)
+        for a in infobox.select('a[href*="/en-us/WR:"]'):
+            item_title = a.get("title", "").replace("WR:", "").strip()
+            if item_title and item_title != raw_name and item_title not in recipe:
+                if "Item" not in item_title and "Gold" not in item_title:
+                    recipe.append(item_title)
+
+    full_desc = "\n".join(desc_lines)
+    category = infer_category(raw_name, tier_name, full_desc.lower(), stats)
+
+    return {
+        "id": re.sub(r"[^a-z0-9]+", "_", raw_name.lower()).strip("_"),
+        "name": NAME_TRANSLATIONS.get(raw_name, raw_name),
+        "name_en": raw_name,
+        "tier": tier_name,
+        "category": category,
+        "cost": cost,
+        "icon": icon_url,
+        "stats": stats,
+        "description": full_desc,
+        "recipe": recipe
+    }
 
 def run_items_scraper():
     items_list = []
@@ -166,100 +219,71 @@ def run_items_scraper():
         )
         page = context.new_page()
 
-        print("Abriendo https://leagueoflegends.com con Chromium...")
-        page.goto("https://leagueoflegends.com", wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_timeout(4000)
+        print(f"Abriendo {WIKI_URL}...")
+        page.goto(WIKI_URL, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(3000)
 
-        # Extraer secciones Upgraded items, Boots y Enchantments desde la pagina oficial de Wild Rift
+        # Extraer todos los enlaces e iconos organizados por sección (Basic, Mid tier, Upgraded, Boots)
         raw_entries = page.evaluate("""() => {
             const results = [];
-            let currentSection = '';
-            const walker = document.querySelectorAll('h2, h3, .item-icon, [data-item], a[href*="/en-us/WR:"]');
-            walker.forEach(el => {
-                if (el.tagName === 'H2' || el.tagName === 'H3') {
-                    currentSection = el.innerText.trim();
-                    return;
-                }
-                const secL = currentSection.toLowerCase();
-                if (!secL.includes('upgraded') && !secL.includes('boot') && !secL.includes('enchant')) return;
-                if (secL.includes('removed') || secL.includes('special') || secL.includes('trinket')) return;
+            const seen = new Set();
+            let currentTier = '';
+            let stopReading = false;
 
-                const img = el.tagName === 'IMG' ? el : el.querySelector('img');
-                if (!img) return;
-                const rawName = (el.getAttribute('data-item') || el.getAttribute('title') || img.getAttribute('alt') || '').replace(/ item WR\\.png/gi, '').trim();
-                if (!rawName || rawName.length < 3) return;
-                const src = img.getAttribute('data-src') || img.getAttribute('src') || '';
-                const href = el.getAttribute('href') || el.closest('a')?.getAttribute('href') || '';
-                results.push({ name: rawName, section: currentSection, src, href });
-            });
-            return results;
-        }""")
-
-        print(f"Items encontrados en secciones activas de WR:Item: {len(raw_entries)}")
-
-        seen = set()
-        for entry in raw_entries:
-            raw_name = entry["name"]
-            key = raw_name.lower()
-            if key in seen or "boots of speed" in key:
-                continue
-            seen.add(key)
-
-            icon_url = entry["src"]
-            if icon_url.startswith("/"):
-                icon_url = f"https://leagueoflegends.com{icon_url}"
-            # Quitar /thumb/ para obtener el icono full HD cuadrado del juego
-            if "/thumb/" in icon_url:
-                icon_url = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", icon_url)
-
-            # Consultar tooltip de la pagina individual del item si tiene enlace WR:
-            cost = 1400 if "boot" in entry["section"].lower() else 3000
-            stats = {"hp": 0.0, "ad": 0.0, "ap": 0.0, "armor": 0.0, "mr": 0.0, "abilityHaste": 0}
-            description = ""
-
-            if entry["href"]:
-                item_url = entry["href"] if entry["href"].startswith("http") else f"https://leagueoflegends.com{entry['href']}"
-                try:
-                    page.goto(item_url, wait_until="domcontentloaded", timeout=20000)
-                    page.wait_for_timeout(800)
-                    infobox = page.evaluate("""() => {
-const box = document.querySelector('.infobox, .pi-europa, aside');
-return box ? box.innerText : '';
+            const elements = document.querySelectorAll('#mw-content-text h2, #mw-content-text h3, #mw-content-text dt, #mw-content-text a[href*="/en-us/WR:"]');
+            elements.forEach(el => {
+if (stopReading) return;
+const tag = el.tagName;
+if (tag === 'H2' || tag === 'H3' || tag === 'DT') {
+const title = el.innerText.trim();
+const titleL = title.toLowerCase();
+// Detener cuando llegamos a modos especiales, eliminados o referencias
+if (titleL.includes('special game mode') || titleL.includes('removed items') || titleL.includes('exclusive items') || titleL.includes('references')) {
+if (results.length > 20) stopReading = true;
+return;
+}
+if (titleL.includes('basic items')) currentTier = 'Básico';
+else if (titleL.includes('mid tier items')) currentTier = 'Intermedio';
+else if (titleL.includes('upgraded items')) currentTier = 'Mejorado';
+else if (titleL.includes('boots')) currentTier = 'Botas';
+else if (titleL.includes('trinkets')) currentTier = 'Centinelas';
+return;
+}
+if (!currentTier) return;
+const href = el.getAttribute('href');
+const img = el.querySelector('img');
+if (!href || !img) return;
+// Limpiar nombre desde la URL (/en-us/WR:Trinity_Force -> Trinity Force)
+const rawName = decodeURIComponent(href.split('/en-us/WR:')[1] || '').replace(/_/g, ' ').trim();
+if (!rawName || seen.has(rawName) || rawName === 'Item') return;
+seen.add(rawName);
+let iconSrc = img.getAttribute('src') || '';
+if (iconSrc.startsWith('/')) {
+iconSrc = 'https://wiki.leagueoflegends.com' + iconSrc;
+}
+// Obtener imagen en resolución completa quitando /thumb/ y /40px-...
+iconSrc = iconSrc.replace('/thumb/', '/').replace(/\/\d+px-[^\/]+$/, '');
+results.push({
+name: rawName,
+tier: currentTier,
+url: 'https://wiki.leagueoflegends.com' + href,
+icon: iconSrc
+});
+});
+return results;
 }""")
-                try:
-                    page.goto(item_url, wait_until="domcontentloaded", timeout=20000)
-                    page.wait_for_timeout(800)
-                    infobox = page.evaluate("""() => {
-                        const box = document.querySelector('.infobox, .pi-europa, aside');
-                        return box ? box.innerText : '';
-                    }""")
-                    if infobox:
-                        c, st, desc = parse_tooltip(raw_name, infobox)
-                        if c > 0:
-                            cost = c
-                        stats = st
-                        description = desc
-                except Exception:
-                    pass
-
-category = infer_category(raw_name, entry["section"], description.lower(), stats)
-item_id = re.sub(r"[^a-z0-9_]", "", key.replace(" ", "_"))
-display_name = NAME_TRANSLATIONS.get(raw_name, raw_name)
-ap_mult = 0.30 if "rabadon" in item_id else 0.0
-items_list.append({
-"id": item_id,
-"name": display_name,
-"category": category,
-"cost": cost,
-"iconId": icon_url,
-"stats": stats,
-"description": description,
-"apMultiplier": ap_mult
-})
 browser.close()
-items_list.sort(key=lambda x: (x["category"], -x["cost"], x["name"]))
-print(f"Total items finales guardados en {OUTPUT_FILE}: {len(items_list)}")
+print(f"Se encontraron {len(raw_entries)} ítems activos. Extrayendo detalles técnicos...")
+for idx, entry in enumerate(raw_entries, 1):
+try:
+print(f"[{idx}/{len(raw_entries)}] Procesando: {entry['name']} ({entry['tier']})")
+item_data = parse_item_page(entry["url"], entry["name"], entry["tier"], entry["icon"])
+items_list.append(item_data)
+time.sleep(0.2) # Pausa breve para no saturar el servidor de la Wiki
+except Exception as e:
+print(f"Error procesando {entry['name']}: {e}")
 with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
 json.dump(items_list, f, ensure_ascii=False, indent=2)
+print(f"¡Listo! Se guardaron {len(items_list)} ítems en {OUTPUT_FILE}.")
 if name == "main":
 run_items_scraper()
