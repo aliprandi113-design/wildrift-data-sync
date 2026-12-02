@@ -84,6 +84,8 @@ NAME_TRANSLATIONS = {
     "Berserker's Greaves": "Grebas de Berserker",
     "Ionian Boots of Lucidity": "Botas Jonias de la Lucidez",
     "Gluttonous Greaves": "Grebas Glotonas",
+    "Boots of Furor": "Botas de Furia",
+    "Boots of Onslaught": "Botas de Embestida",
     "Stasis Enchant": "Encantamiento de Estasis",
     "Protobelt Enchant": "Encantamiento de Protocinturón",
     "Gargoyle Enchant": "Encantamiento de Gárgola",
@@ -93,14 +95,16 @@ NAME_TRANSLATIONS = {
     "Meteor Enchant": "Encantamiento de Meteoro",
     "Magnetron Enchant": "Encantamiento de Magnetrón",
     "Veil Enchant": "Encantamiento de Velo",
+    "Repulsor Enchant": "Encantamiento Repulsor",
     "Dream Maker": "Creador de Sueños"
 }
 
-def infer_category(raw_name, text_l, stats):
+def infer_category(raw_name, section_name, text_l, stats):
     name_l = raw_name.lower()
-    if "enchant" in name_l or "dream maker" in name_l:
+    sec_l = section_name.lower()
+    if "enchant" in name_l or "enchant" in sec_l or "dream maker" in name_l:
         return "Encantamientos"
-    if any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads"]):
+    if "boot" in sec_l or any(k in name_l for k in ["boots", "greaves", "steelcaps", "treads"]):
         return "Botas"
     if any(k in text_l for k in ["ally", "allies", "shield power", "heal power", "support"]):
         return "Soporte"
@@ -114,8 +118,8 @@ def infer_category(raw_name, text_l, stats):
         return "Asesino"
     return "Peleador"
 
-def parse_item_text(raw_name, full_text):
-    lines = [l.strip() for l in full_text.split("\n") if l.strip()]
+def parse_tooltip(raw_name, tooltip_text):
+    lines = [l.strip() for l in tooltip_text.split("\n") if l.strip()]
     stats = {"hp": 0.0, "ad": 0.0, "ap": 0.0, "armor": 0.0, "mr": 0.0, "abilityHaste": 0}
     desc_lines = []
     cost = 0
@@ -123,8 +127,8 @@ def parse_item_text(raw_name, full_text):
     for line in lines:
         if line.lower() == raw_name.lower():
             continue
-        m_cost = re.match(r"^(?:Gold|Cost)?[:\s]*(\d{3,4})$", line, re.I)
-        if m_cost and cost == 0:
+        m_cost = re.search(r"\b(\d{3,4})\b", line)
+        if m_cost and cost == 0 and "+" not in line and "%" not in line and len(line) <= 15:
             cost = int(m_cost.group(1))
             continue
 
@@ -162,74 +166,92 @@ def run_items_scraper():
         )
         page = context.new_page()
 
-        print("Abriendo https://wr-meta.com con Chromium...")
-        page.goto("https://wr-meta.com", wait_until="domcontentloaded", timeout=45000)
+        print("Abriendo https://leagueoflegends.com con Chromium...")
+        page.goto("https://leagueoflegends.com", wait_until="domcontentloaded", timeout=45000)
         page.wait_for_timeout(4000)
 
-        raw_cards = page.evaluate("""() => {
-            const out = [];
-            const imgs = document.querySelectorAll('img[alt*="Wild Rift"], img[src*="items"], .item img, [class*="item"] img');
-            imgs.forEach(img => {
-                const container = img.closest('div, li, tr, article, section') || img.parentElement;
-                if (!container) return;
-                let name = (img.getAttribute('alt') || '').replace(/Wild Rift/gi, '').replace(/Item/gi, '').trim();
-                const heading = container.querySelector('h2, h3, h4, strong, b, [class*="title"], [class*="name"]');
-                if (heading && heading.innerText.trim().length > 2) {
-                    name = heading.innerText.trim();
+        # Extraer secciones Upgraded items, Boots y Enchantments desde la pagina oficial de Wild Rift
+        raw_entries = page.evaluate("""() => {
+            const results = [];
+            let currentSection = '';
+            const walker = document.querySelectorAll('h2, h3, .item-icon, [data-item], a[href*="/en-us/WR:"]');
+            walker.forEach(el => {
+                if (el.tagName === 'H2' || el.tagName === 'H3') {
+                    currentSection = el.innerText.trim();
+                    return;
                 }
-                const text = container.innerText || '';
+                const secL = currentSection.toLowerCase();
+                if (!secL.includes('upgraded') && !secL.includes('boot') && !secL.includes('enchant')) return;
+                if (secL.includes('removed') || secL.includes('special') || secL.includes('trinket')) return;
+
+                const img = el.tagName === 'IMG' ? el : el.querySelector('img');
+                if (!img) return;
+                const rawName = (el.getAttribute('data-item') || el.getAttribute('title') || img.getAttribute('alt') || '').replace(/ item WR\\.png/gi, '').trim();
+                if (!rawName || rawName.length < 3) return;
                 const src = img.getAttribute('data-src') || img.getAttribute('src') || '';
-                if (name && text.length > 15 && text.length < 1500) {
-                    out.push({ name, text, src });
-                }
+                const href = el.getAttribute('href') || el.closest('a')?.getAttribute('href') || '';
+                results.push({ name: rawName, section: currentSection, src, href });
             });
-            return out;
+            return results;
         }""")
 
-        print(f"Tarjetas detectadas en WR-META: {len(raw_cards)}")
+        print(f"Items encontrados en secciones activas de WR:Item: {len(raw_entries)}")
 
         seen = set()
-        for card in raw_cards:
-            raw_name = card["name"].split("\n")[0].strip()
+        for entry in raw_entries:
+            raw_name = entry["name"]
             key = raw_name.lower()
-            if not raw_name or key in seen or len(raw_name) > 45:
+            if key in seen or "boots of speed" in key:
                 continue
-
-            cost, stats, description = parse_item_text(raw_name, card["text"])
-            icon_url = card["src"]
-            if icon_url.startswith("/"):
-                icon_url = f"https://wr-meta.com{icon_url}"
-
-            # Filtrar iconos de filtros de estadisticas y componentes sin costo
-            if "/icons/stats/" in icon_url or cost == 0:
-                continue
-            if not description and sum(stats.values()) == 0:
-                continue
-
             seen.add(key)
-            category = infer_category(raw_name, card["text"].lower(), stats)
-            item_id = re.sub(r"[^a-z0-9_]", "", key.replace(" ", "_"))
-            display_name = NAME_TRANSLATIONS.get(raw_name, raw_name)
-            ap_mult = 0.30 if "rabadon" in item_id else 0.0
 
-            items_list.append({
-                "id": item_id,
-                "name": display_name,
-                "category": category,
-                "cost": cost,
-                "iconId": icon_url,
-                "stats": stats,
-                "description": description,
-                "apMultiplier": ap_mult
-            })
+            icon_url = entry["src"]
+            if icon_url.startswith("/"):
+                icon_url = f"https://leagueoflegends.com{icon_url}"
+            # Quitar /thumb/ para obtener el icono full HD cuadrado del juego
+            if "/thumb/" in icon_url:
+                icon_url = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", icon_url)
 
-        browser.close()
+            # Consultar tooltip de la pagina individual del item si tiene enlace WR:
+            cost = 1400 if "boot" in entry["section"].lower() else 3000
+            stats = {"hp": 0.0, "ad": 0.0, "ap": 0.0, "armor": 0.0, "mr": 0.0, "abilityHaste": 0}
+            description = ""
 
-    items_list.sort(key=lambda x: (x["category"], -x["cost"], x["name"]))
-    print(f"Items finales guardados en {OUTPUT_FILE}: {len(items_list)}")
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(items_list, f, ensure_ascii=False, indent=2)
-
-if __name__ == "__main__":
-    run_items_scraper()
+            if entry["href"]:
+                item_url = entry["href"] if entry["href"].startswith("http") else f"https://leagueoflegends.com{entry['href']}"
+                try:
+                    page.goto(item_url, wait_until="domcontentloaded", timeout=20000)
+                    page.wait_for_timeout(800)
+                    infobox = page.evaluate("""() => {
+const box = document.querySelector('.infobox, .pi-europa, aside');
+return box ? box.innerText : '';
+}""")
+if infobox:
+c, st, desc = parse_tooltip(raw_name, infobox)
+if c > 0:
+cost = c
+stats = st
+description = desc
+except Exception:
+pass
+category = infer_category(raw_name, entry["section"], description.lower(), stats)
+item_id = re.sub(r"[^a-z0-9_]", "", key.replace(" ", "_"))
+display_name = NAME_TRANSLATIONS.get(raw_name, raw_name)
+ap_mult = 0.30 if "rabadon" in item_id else 0.0
+items_list.append({
+"id": item_id,
+"name": display_name,
+"category": category,
+"cost": cost,
+"iconId": icon_url,
+"stats": stats,
+"description": description,
+"apMultiplier": ap_mult
+})
+browser.close()
+items_list.sort(key=lambda x: (x["category"], -x["cost"], x["name"]))
+print(f"Total items finales guardados en {OUTPUT_FILE}: {len(items_list)}")
+with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+json.dump(items_list, f, ensure_ascii=False, indent=2)
+if name == "main":
+run_items_scraper()
