@@ -21,7 +21,8 @@ def run_video_scraper():
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            locale="es-MX"
+            locale="es-MX",
+            viewport={"width": 1440, "height": 900}
         )
         page = context.new_page()
 
@@ -46,33 +47,38 @@ def run_video_scraper():
             cid = normalize_id(slug)
             name = champs[slug]
             url = f"{RIOT_CHAMPIONS_URL}{slug}/"
+            captured_net_videos = []
+
+            def handle_response(response):
+                r_url = response.url
+                ctype = response.headers.get("content-type", "")
+                if any(ext in r_url.lower() for ext in (".mp4", ".webm", ".m3u8")) or "video" in ctype.lower():
+                    if r_url.startswith("http") and r_url not in captured_net_videos:
+                        captured_net_videos.append(r_url)
+
+            page.on("response", handle_response)
+
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(2000)
+                page.wait_for_timeout(2500)
                 html = page.content()
 
-                # 1. Buscar en las etiquetas <video> o <source> del DOM (incluyendo .webm y .mp4)
-                dom_videos = page.evaluate("""() => {
-                    const urls = [];
-                    document.querySelectorAll('video, video source').forEach(el => {
-                        const s = el.currentSrc || el.src || el.getAttribute('src');
-                        if (s && s.startsWith('http')) urls.push(s);
-                    });
-                    return urls;
-                }""")
+                # Sumar también las URLs presentes en el HTML
+                html_videos = re.findall(r'https://[^"\'\\\s>]+\.(?:mp4|webm|m3u8)', html, re.IGNORECASE)
+                all_urls = list(dict.fromkeys(captured_net_videos + html_videos))
 
-                # 2. Buscar también en el HTML/JSON cualquier .webm o .mp4
-                regex_videos = re.findall(r'https://[^"\'\\\s>]+\.(?:webm|mp4)', html, re.IGNORECASE)
-                all_urls = list(dict.fromkeys(dom_videos + regex_videos))
-
-                # 3. Descartar estrictamente cualquier video de habilidades
-                hero_videos = [
+                # Filtrar las de habilidades
+                hero_urls = [
                     u for u in all_urls
                     if "champion-abilities" not in u.lower()
-                    and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.(?:webm|mp4))', u, re.IGNORECASE)
+                    and not re.search(r'(ability|skill|passive|[_-][pqwer]\d?\.(?:mp4|webm))', u, re.IGNORECASE)
                 ]
 
-                video_url = hero_videos[0] if hero_videos else ""
+                if slug == "aatrox":
+                    print(f"[DEBUG AATROX] Red: {captured_net_videos}")
+                    print(f"[DEBUG AATROX] HTML: {html_videos}")
+
+                video_url = hero_urls[0] if hero_urls else (all_urls[0] if all_urls else "")
 
                 if video_url:
                     videos_db[cid] = {
@@ -83,9 +89,11 @@ def run_video_scraper():
                     }
                     print(f"[OK] {name} ({cid}) -> {video_url}")
                 else:
-                    print(f"[!] Sin video de presentación para {name} ({cid})")
+                    print(f"[!] Sin video para {name} ({cid})")
             except Exception as e:
                 print(f"[Error] {cid}: {e}")
+            finally:
+                page.remove_listener("response", handle_response)
 
         browser.close()
 
