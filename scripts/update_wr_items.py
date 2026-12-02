@@ -1,10 +1,8 @@
 import json
-import os
 import re
-import requests
+import cloudscraper
 from lupa import LuaRuntime
 
-WIKI_API = "https://leagueoflegends.com"
 OUTPUT_FILE = "items_wr.json"
 
 NAME_TRANSLATIONS = {
@@ -97,19 +95,21 @@ NAME_TRANSLATIONS = {
 }
 
 def fetch_wr_lua_table():
-    params = {
-        "action": "query",
-        "prop": "revisions",
-        "titles": "Module:WRItemData/data",
-        "rvprop": "content",
-        "rvslots": "main",
-        "format": "json"
-    }
-    headers = {"User-Agent": "WildRiftDataSyncBot/1.0"}
-    res = requests.get(WIKI_API, params=params, headers=headers).json()
-    pages = res["query"]["pages"]
-    page_id = next(iter(pages))
-    return pages[page_id]["revisions"][0]["slots"]["main"]["*"]
+    scraper = cloudscraper.create_scraper(browser={"browser": "chrome", "platform": "windows", "mobile": False})
+    raw_urls = [
+        "https://leagueoflegends.com",
+        "https://leagueoflegends.com",
+        "https://fandom.com"
+    ]
+    for url in raw_urls:
+        try:
+            r = scraper.get(url, timeout=20)
+            print(f"Probando {url} -> Status {r.status_code}, len={len(r.text)}")
+            if r.status_code == 200 and "return" in r.text and "{" in r.text:
+                return r.text
+        except Exception as e:
+            print(f"Error en {url}: {e}")
+    raise RuntimeError("No se pudo descargar la tabla Lua de Wild Rift desde ninguna fuente.")
 
 def clean_wikitext(text):
     if not text:
@@ -122,7 +122,7 @@ def clean_wikitext(text):
     text = re.sub(r'\s+', ' ', text)
     return text.strip()
 
-def map_category(name, tier, menus, stats):
+def map_category(name, menus, stats):
     name_l = name.lower()
     if "enchant" in name_l or "enchantment" in menus:
         return "Encantamientos"
@@ -163,7 +163,7 @@ def build_ingame_description(data, raw_stats):
     if extra_stats:
         lines.append("Estadísticas Adicionales: " + " • ".join(extra_stats))
 
-    effects = dict(data["effects"]) if data["effects"] else {}
+    effects = dict(data["effects"]) if "effects" in data and data["effects"] else {}
     for _, eff in effects.items():
         if isinstance(eff, str):
             lines.append(clean_wikitext(eff))
@@ -186,6 +186,8 @@ def main():
     items_list = []
 
     for item_name, data in lua_table.items():
+        if isinstance(data, str):
+            continue
         tier = int(data["tier"]) if "tier" in data and data["tier"] else 0
         removed = bool(data["removed"]) if "removed" in data else False
         modes = dict(data["modes"]) if "modes" in data and data["modes"] else {}
@@ -206,7 +208,7 @@ def main():
         }
 
         menus = [str(m).lower() for m in data["menu"].values()] if "menu" in data and data["menu"] else []
-        category = map_category(item_name, tier, menus, stats)
+        category = map_category(item_name, menus, stats)
 
         cost = int(data["buy"]) if "buy" in data and data["buy"] else 0
         if category == "Botas" and cost < 1000:
@@ -236,7 +238,3 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(items_list, f, ensure_ascii=False, indent=2)
 
-    print(f"Sincronizados {len(items_list)} ítems de Wild Rift en {OUTPUT_FILE}")
-
-if __name__ == "__main__":
-    main()
