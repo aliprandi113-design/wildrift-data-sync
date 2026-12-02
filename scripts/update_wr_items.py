@@ -226,14 +226,22 @@ def run_items_scraper():
 const box = document.querySelector('.infobox, .pi-europa, aside');
 return box ? box.innerText : '';
 }""")
-if infobox:
-c, st, desc = parse_tooltip(raw_name, infobox)
-if c > 0:
-cost = c
-stats = st
-description = desc
-except Exception:
-pass
+                try:
+                    page.goto(item_url, wait_until="domcontentloaded", timeout=20000)
+                    page.wait_for_timeout(800)
+                    infobox = page.evaluate("""() => {
+                        const box = document.querySelector('.infobox, .pi-europa, aside');
+                        return box ? box.innerText : '';
+                    }""")
+                    if infobox:
+                        c, st, desc = parse_tooltip(raw_name, infobox)
+                        if c > 0:
+                            cost = c
+                        stats = st
+                        description = desc
+                except Exception:
+                    pass
+
 category = infer_category(raw_name, entry["section"], description.lower(), stats)
 item_id = re.sub(r"[^a-z0-9_]", "", key.replace(" ", "_"))
 display_name = NAME_TRANSLATIONS.get(raw_name, raw_name)
