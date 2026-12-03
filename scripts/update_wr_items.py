@@ -191,9 +191,12 @@ def main():
             except Exception as e:
                 print(f"[Error] Saltando {title}: {e}")
 
-        browser.close()
+            browser.close()
+
+    items_output.sort(key=lambda x: (x["cost"], x["name"]))
 
     with open("items_wr.json", "w", encoding="utf-8") as f:
+
         json.dump(items_output, f, ensure_ascii=False, indent=2)
 
     print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
