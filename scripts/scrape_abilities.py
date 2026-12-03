@@ -119,46 +119,59 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
                     icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
                     break
 
-        # 2. Nombre limpio de la habilidad
+        # Trabajamos sobre una copia limpia del bloque para extraer textos sin ensuciar
+        block_copy = BeautifulSoup(str(block), "html.parser")
+
+        # Eliminar tablas/cajas técnicas inferiores ("Info", "NOTICE TO API USERS", "Tips & Tricks")
+        for trash in block_copy.find_all(["div", "table"], class_=re.compile(r"skill_info|ability-info|navbox|tabber|mw-collapsible")):
+            trash.decompose()
+
+        # 2. Extraer el nombre de la habilidad desde el encabezado
         ability_name_en = ""
-        header_el = block.find(["div", "span"], class_=re.compile(r"skill_header"))
+        header_el = block_copy.find(["div", "span"], class_=re.compile(r"skill_header"))
         if header_el:
-            header_copy = BeautifulSoup(str(header_el), "html.parser")
-            for stat_box in header_copy.find_all(["div", "span"], class_=re.compile(r"skill_stats|ability-info")):
-                stat_box.decompose()
-            raw_title = header_copy.get_text(" ", strip=True)
-            ability_name_en = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|CAST TIME:", raw_title)[0].replace("✎", "").strip()
+            # El nombre suele estar en el primer span/div o antes de COOLDOWN / CAST TIME / RANGE
+            raw_h = header_el.get_text(" | ", strip=True)
+            parts = [p.strip() for p in raw_h.split("|") if p.strip() and p.strip() != "✎"]
+            if parts:
+                ability_name_en = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|CAST TIME:", parts[0])[0].strip()
+            header_el.decompose() # Quitamos la cabecera para que no se repita en la descripción
 
-        if not ability_name_en:
-            first_line = block.get_text("\n", strip=True).split("\n")[0]
-            ability_name_en = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", first_line)[0].replace("✎", "").strip()
-
-        # 3. Enfriamiento y escalado
-        full_text = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
-        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9]+(?:\s*/\s*[0-9]+|\s*–\s*[0-9]+)?(?:\s*\([^)]+\))?)", full_text)
+        # 3. Enfriamiento y escalado desde el texto original del bloque
+        full_raw = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
+        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9]+(?:\s*/\s*[0-9]+|\s*–\s*[0-9]+)?(?:\s*\([^)]+\))?)", full_raw)
         cooldown = cd_match.group(1).strip() if cd_match else ""
 
-        scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", full_text, re.I)
+        scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", full_raw, re.I)
         scaling_str = " • ".join(dict.fromkeys(s.strip() for s in scalings[:2]))
 
-        # 4. Descripción limpia en inglés -> traducida a español
-        clean_lines = []
-        for p in block.find_all("p"):
-            if p.find_parent(class_=re.compile(r"skill_info|tabber|navbox|mw-collapsible")):
-                continue
-            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-            txt = re.sub(r"\s+([,.])", r"\1", txt)
-            txt = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", txt)
-            if (
-                len(txt) > 12
-                and txt != ability_name_en
-                and txt != cooldown
-                and not txt.startswith(("NOTICE TO API USERS", "Targeting input", "Affects", "Damage classification", "Counters"))
-            ):
-                if txt not in clean_lines:
-                    clean_lines.append(txt)
+        # 4. Extraer descripción limpia del cuerpo restante del bloque
+        raw_body = block_copy.get_text("\n", strip=True)
+        # Cortar si llega a secciones técnicas de la Wiki
+        raw_body = re.split(r"\b(?:Info|Targeting input|NOTICE TO API USERS|Tips & Tricks)\b", raw_body)[0]
 
-        desc_en = "\n".join(clean_lines)
+        clean_lines = []
+        for line in raw_body.split("\n"):
+            line = re.sub(r"\s+", " ", line).strip()
+            line = re.sub(r"\s+([,.])", r"\1", line)
+            line = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", line)
+            if (
+                len(line) > 3
+                and line != "✎"
+                and line != ability_name_en
+                and not line.startswith(("COOLDOWN:", "STATIC COOLDOWN:", "CAST TIME:", "RANGE:", "WIDTH:", "SPEED:", "EFFECT RADIUS:", "COST:"))
+            ):
+                # Evitar repetir el nombre si quedó suelto arriba
+                if not ability_name_en and len(line) < 40 and not line.endswith("."):
+                    ability_name_en = line
+                    continue
+                clean_lines.append(line)
+
+        # Unir fragmentos sueltos provocados por iconos inline (ej. "deals" + "50 bonus range")
+        desc_en = " ".join(clean_lines)
+        desc_en = re.sub(r"\s+([,.:;)])", r"\1", desc_en)
+        desc_en = re.sub(r"(\()\s+", r"\1", desc_en)
+
         name_es = translate_to_es(ability_name_en) if ability_name_en else f"Habilidad {slot}"
         desc_es = translate_to_es(desc_en)
 
@@ -177,6 +190,7 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
         })
 
     return abilities
+
 
 def run_abilities_scraper():
     champs = load_champions_list()
