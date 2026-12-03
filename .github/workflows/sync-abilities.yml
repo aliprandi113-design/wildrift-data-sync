@@ -22,7 +22,9 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install beautifulsoup4
+        run: |
+          pip install beautifulsoup4 playwright
+          playwright install chromium
 
       - name: Run abilities scraper
         run: python scripts/scrape_abilities.py
