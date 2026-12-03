@@ -1,1 +1,2076 @@
-[]
+[
+  {
+    "id": "abyssal_mask",
+    "name": "Abyssal Mask",
+    "category": "Defensa",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Abyssal_Mask_WR_item.png/80px-Abyssal_Mask_WR_item.png?52589",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "description": "Abyssal Mask ✎ Stats +10 ability haste +45 magic resistance +350 health Passive Unique – Unmake : Magic damage against enemy champions within 650 units of you is increased by 12% . Limitations Limited to 1 Abyssal Mask .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "amaranth27s_twinguard",
+    "name": "Amaranth%27s Twinguard",
+    "category": "Defensa",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Amaranth%27s_Twinguard_WR_item.png/80px-Amaranth%27s_Twinguard_WR_item.png?b04b8",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 50.0,
+      "mr": 50.0,
+      "abilityHaste": 0
+    },
+    "description": "Amaranth's Twinguard ✎ Stats +50 armor +50 magic resistance +300 health Passive Unique – Endurance : Gain a stack of endurance for each second in combat with enemy champions, stacking up to 5 times. At maximum stacks, yo",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "archangel27s_staff",
+    "name": "Archangel%27s Staff",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Archangel%27s_Staff_WR_item.png/80px-Archangel%27s_Staff_WR_item.png?02e39",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 60.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Archangel's Staff ✎ Stats +60 ability power +25 ability haste +500 mana Passive Unique – Awe : Grants bonus ability power equal to 1% maximum mana . Refunds 25% of mana spent . Unique – Mana Charge : Generates a charge e",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "ardent_censer",
+    "name": "Ardent Censer",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Ardent_Censer_WR_item.png/80px-Ardent_Censer_WR_item.png?1216d",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 50.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Ardent Censer ✎ Stats +50 ability power +8% heal and shield power +50% base mana regeneration +4% movement speed Passive Unique – Censer : when you heal or shield an allied champion other than yourself, for the next 6 se",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "banshee27s_veil",
+    "name": "Banshee%27s Veil",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Banshee%27s_Veil_WR_item.png/80px-Banshee%27s_Veil_WR_item.png?4cf8b",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 105.0,
+      "armor": 0.0,
+      "mr": 40.0,
+      "abilityHaste": 0
+    },
+    "description": "Banshee's Veil ✎ Stats +105 ability power +40 magic resistance Passive Unique – Annul : Grants a spell shield that blocks the next enemy champion ability (30 second cooldown). Limitations Limited to 1 Annul item. Recipe ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "black_cleaver",
+    "name": "Black Cleaver",
+    "category": "Peleador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Cleaver_WR_item.png/80px-Black_Cleaver_WR_item.png?c29a6",
+    "stats": {
+      "hp": 400.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Black Cleaver ✎ Stats +40 attack damage +20 ability haste +400 health Passive Unique – Sunder : Dealing physical damage to an enemy champion inflicts 6% armor reduction for 6 seconds, refreshing on subsequent hits and st",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "black_mist_scythe",
+    "name": "Black Mist Scythe",
+    "category": "Peleador",
+    "cost": 500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Mist_Scythe_WR_item.png/80px-Black_Mist_Scythe_WR_item.png?f971f",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Black Mist Scythe ✎ Stats +10 ability haste Passive Unique – Sentry : You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . Unique – Versatile : Gain 14 bonus attack",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "blackfire_torch",
+    "name": "Blackfire Torch",
+    "category": "Magia",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Blackfire_Torch_WR_item.png/80px-Blackfire_Torch_WR_item.png?69bb7",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Blackfire Torch ✎ Stats +80 ability power +20 ability haste +500 mana Passive Unique – Baleful Blaze : Dealing ability damage burns enemies, causing them to take 「 10 (+1% AP) bonus magic damage every 0. 5 seconds over 3",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "blade_of_the_ruined_king",
+    "name": "Blade of the Ruined King",
+    "category": "Tirador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Blade_of_the_Ruined_King_WR_item.png/80px-Blade_of_the_Ruined_King_WR_item.png?ff2ce",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Blade of the Ruined King ✎ Stats +40 attack damage +12% life steal +30% attack speed Passive Unique – Ruined Strikes : Basic attacks deal bonus physical damage on-hit equal to ( 8% / 6% ) target's current health , with a",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "bloodletter27s_curse",
+    "name": "Bloodletter%27s Curse",
+    "category": "Magia",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodletter%27s_Curse_WR_item.png/80px-Bloodletter%27s_Curse_WR_item.png?b0bc2",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 65.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Bloodletter's Curse ✎ Stats +65 ability power +15 ability haste +350 health Passive Unique – Vile Decay : Dealing magic damage to an enemy champion with abilities applies a stack of Vile Decay to them for 6 seconds, stac",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "bloodthirster",
+    "name": "Bloodthirster",
+    "category": "Tirador",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodthirster_WR_item.png/80px-Bloodthirster_WR_item.png?e981e",
+    "stats": {
+      "hp": 0.0,
+      "ad": 75.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Bloodthirster ✎ Stats +75 attack damage +15% life steal Passive Unique – Ichorshield : Convert excess healing from your lifesteal to a shield that absorbs up to 165 – 345 (based on level) damage Limitations Limited to 1 ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "bulwark_of_the_mountain",
+    "name": "Bulwark of the Mountain",
+    "category": "Peleador",
+    "cost": 500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bulwark_of_the_Mountain_WR_item.png/80px-Bulwark_of_the_Mountain_WR_item.png?db2c2",
+    "stats": {
+      "hp": 175.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Bulwark of the Mountain ✎ Stats +10 ability haste +175 health Passive Unique – Sentry : You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . Unique – Soulcast : Gen",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "chempunk_chainsword",
+    "name": "Chempunk Chainsword",
+    "category": "Peleador",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chempunk_Chainsword_WR_item.png/80px-Chempunk_Chainsword_WR_item.png?8a5cb",
+    "stats": {
+      "hp": 400.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Chempunk Chainsword ✎ Stats +45 attack damage +15 ability haste +400 health Passive Unique – Punishment : Dealing physical damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds. Limitations Limited to 1 Ch",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "cosmic_drive",
+    "name": "Cosmic Drive",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Cosmic_Drive_WR_item.png/80px-Cosmic_Drive_WR_item.png?ea56e",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 70.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Cosmic Drive ✎ Stats +70 ability power +25 ability haste +300 health +4% movement speed Passive Unique – Spelldance : Dealing magic or true damage to champions grants 30 bonus move speed for 4 seconds. Limitations Limite",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "cryptbloom",
+    "name": "Cryptbloom",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Cryptbloom_WR_item.png/80px-Cryptbloom_WR_item.png?9b410",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 75.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Cryptbloom ✎ Stats +75 ability power +20 ability haste +30% magic penetration Passive Unique – Life from Death : When a champion that you damaged within 3 seconds dies, a nova spread from their corpse that restores 100 (",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "dawnshroud",
+    "name": "Dawnshroud",
+    "category": "Defensa",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dawnshroud_WR_item.png/80px-Dawnshroud_WR_item.png?0cdd7",
+    "stats": {
+      "hp": 250.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 50.0,
+      "mr": 30.0,
+      "abilityHaste": 0
+    },
+    "description": "Dawnshroud ✎ Stats +50 armor +30 magic resistance +250 health Passive Unique – Dawnbringer : If you are within 400 units of an enemy champion when you immobilize an enemy champion or are immobilized by enemy champions, y",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "dead_man27s_plate",
+    "name": "Dead Man%27s Plate",
+    "category": "Defensa",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dead_Man%27s_Plate_WR_item.png/80px-Dead_Man%27s_Plate_WR_item.png?6bc6e",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 70.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Dead Man's Plate ✎ Stats +70 armor +350 health +4% movement speed Passive Unique – Momentum : Your movement generates stacks of Momentum , which is all expended by basic attacks and decays while movement is impaired . Ea",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "death27s_dance",
+    "name": "Death%27s Dance",
+    "category": "Peleador",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Death%27s_Dance_WR_item.png/80px-Death%27s_Dance_WR_item.png?e80bb",
+    "stats": {
+      "hp": 0.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Death's Dance ✎ Stats +50 attack damage +15 ability haste +45 armor Passive Unique – Cauterize : ( 30% / 12% ) of physical and magic damage taken from champions is instead dealt as true damage over 3 seconds, dealing a p",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "diadem_of_songs",
+    "name": "Diadem of Songs",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Diadem_of_Songs_WR_item.png/80px-Diadem_of_Songs_WR_item.png?ea170",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Diadem of Songs ✎ Stats +6% heal and shield power +200 health +1200 mana +50% base mana regeneration Passive Unique – Harmony : Grants heal and shield power equal to 0. 25 % maximum mana .  Refunds 25% of mana spent . Un",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "divine_sunderer",
+    "name": "Divine Sunderer",
+    "category": "Peleador",
+    "cost": 3330,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Divine_Sunderer_WR_item.png/80px-Divine_Sunderer_WR_item.png?668b1",
+    "stats": {
+      "hp": 425.0,
+      "ad": 25.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Divine Sunderer ✎ Stats +25 attack damage +25 ability haste +425 health Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to ( 10% / 7",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "dusk_and_dawn",
+    "name": "Dusk and Dawn",
+    "category": "Peleador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dusk_and_Dawn_WR_item.png/80px-Dusk_and_Dawn_WR_item.png?ee955",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 60.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Dusk and Dawn ✎ Stats +60 ability power +20 ability haste +20% attack speed +300 health Passive Unique – Spellblade : After using an ability , your next basic attack within 10 seconds deals 75% base AD (+ 10% AP) bonus m",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "duskblade_of_draktharr",
+    "name": "Duskblade of Draktharr",
+    "category": "Asesino",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Duskblade_of_Draktharr_WR_item.png/80px-Duskblade_of_Draktharr_WR_item.png?07ca6",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 18.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Duskblade of Draktharr ✎ Stats +55 attack damage +10 ability haste +18 armor penetration Passive Unique – Nightstalker : Your next basic attack against an enemy champion deals 60 – 160 (based on level) bonus physical dam",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "echoes_of_helia",
+    "name": "Echoes of Helia",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Echoes_of_Helia_WR_item.png/80px-Echoes_of_Helia_WR_item.png?8c4e1",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 40.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Echoes of Helia ✎ Stats +40 ability power +20 ability haste +200 health +50% base mana regeneration Passive Unique – Soul Siphon : Gain 30% of pre-mitigation damage dealt to champions as Soul Charges , up to 80 – 250 (ba",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "category": "Peleador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Eclipse_WR_item.png/80px-Eclipse_WR_item.png?46936",
+    "stats": {
+      "hp": 0.0,
+      "ad": 60.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Eclipse ✎ Stats +60 attack damage +20 ability haste Passive Unique – Ever Rising Moon : Hitting an enemy champion will inflict a stack for 1. 8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "edge_of_night",
+    "name": "Edge of Night",
+    "category": "Asesino",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Edge_of_Night_WR_item.png/80px-Edge_of_Night_WR_item.png?9e2d6",
+    "stats": {
+      "hp": 250.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 12.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Edge of Night ✎ Stats +50 attack damage +12 armor penetration +250 health Passive Unique – Annul : Grants a spell shield that blocks the next enemy ability. Limitations Limited to 1 Annul item. Recipe + + + 300 Cost 3000",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "essence_reaver",
+    "name": "Essence Reaver",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Essence_Reaver_WR_item.png/80px-Essence_Reaver_WR_item.png?47080",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Essence Reaver ✎ Stats +55 attack damage +20 ability haste +25% critical strike chance Passive Unique – Spellblade : Using an ability causes your next attack to deal 135% base AD (+ 0 – 80 based on critical strike chance",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "experimental_hexplate",
+    "name": "Experimental Hexplate",
+    "category": "Peleador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Experimental_Hexplate_WR_item.png/80px-Experimental_Hexplate_WR_item.png?a3f22",
+    "stats": {
+      "hp": 400.0,
+      "ad": 35.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Experimental Hexplate ✎ Stats +35 attack damage +20% attack speed +400 health Passive Unique – Hexcharged : +20 ultimate haste . Unique – Overdrive : Upon casting your ultimate ability, enter Overdrive to gain 40% bonus ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "fiendhunter_bolts",
+    "name": "Fiendhunter Bolts",
+    "category": "Tirador",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Fiendhunter_Bolts_WR_item.png/80px-Fiendhunter_Bolts_WR_item.png?b6c08",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Fiendhunter Bolts ✎ Stats +45% attack speed +25% critical strike chance +4% movement speed Passive Unique – Night Vigil : +20 ultimate haste . Unique – Opening Barrage : After casting your ultimate ability, your next 3 b",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "fimbulwinter",
+    "name": "Fimbulwinter",
+    "category": "Defensa",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Fimbulwinter_WR_item.png/80px-Fimbulwinter_WR_item.png?f24e6",
+    "stats": {
+      "hp": 500.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Fimbulwinter ✎ Stats +15 ability haste +500 health +1200 mana Passive Unique – Awe : Grants bonus health equal to 10% maximum mana . Refunds 15% of mana spent . Unique – Frozen Colossus : When you Immobilize or slow an e",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "force_of_nature",
+    "name": "Force of Nature",
+    "category": "Defensa",
+    "cost": 2750,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Force_of_Nature_WR_item.png/80px-Force_of_Nature_WR_item.png?dffec",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 60.0,
+      "abilityHaste": 0
+    },
+    "description": "Force of Nature ✎ Stats +60 magic resistance +400 health +4% movement speed Passive Unique – Absorb : Taking ability damage will generate a stack of Steadfast lasting 7 seconds, which stacks up to 4 times. Subsequent hit",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "frozen_heart",
+    "name": "Frozen Heart",
+    "category": "Defensa",
+    "cost": 2550,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Frozen_Heart_WR_item.png/80px-Frozen_Heart_WR_item.png?aa002",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 80.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Frozen Heart ✎ Stats +25 ability haste +80 armor +200 mana Passive Unique – Winter's Caress : Reduce attack speed of enemy champions within 650 units by 25% . Limitations Limited to 1 Frozen Heart . Recipe + + 500 Cost 2",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "galeforce",
+    "name": "Galeforce",
+    "category": "Tirador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Galeforce_WR_item.png/80px-Galeforce_WR_item.png?cc757",
+    "stats": {
+      "hp": 0.0,
+      "ad": 60.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "gargoyle_stoneplate",
+    "name": "Gargoyle Stoneplate",
+    "category": "Defensa",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gargoyle_Stoneplate_WR_item.png/80px-Gargoyle_Stoneplate_WR_item.png?699e2",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "goredrinker",
+    "name": "Goredrinker",
+    "category": "Peleador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Goredrinker_WR_item.png/80px-Goredrinker_WR_item.png?c3fbf",
+    "stats": {
+      "hp": 400.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "guardian_angel",
+    "name": "Guardian Angel",
+    "category": "Peleador",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guardian_Angel_WR_item.png/80px-Guardian_Angel_WR_item.png?5a3eb",
+    "stats": {
+      "hp": 0.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Guardian Angel ✎ Stats +45 attack damage +40 armor Passive Unique – Resurrect : Upon taking lethal damage, you enter resurrection for 4 seconds, undergoing stasis (180 second cooldown). Afterwards, you heal for 50% base ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "guinsoo27s_rageblade",
+    "name": "Guinsoo%27s Rageblade",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guinsoo%27s_Rageblade_WR_item.png/80px-Guinsoo%27s_Rageblade_WR_item.png?b3653",
+    "stats": {
+      "hp": 0.0,
+      "ad": 35.0,
+      "ap": 30.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Guinsoo's Rageblade ✎ Stats +35 attack damage +30 ability power +30% attack speed Passive Unique – Wrath : Basic attacks deal 30 bonus magic damage on-hit . Unique – Seething Strike : Basic attacks grant 8% bonus attack ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "harmonic_echo",
+    "name": "Harmonic Echo",
+    "category": "Soporte",
+    "cost": 2500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Harmonic_Echo_WR_item.png/80px-Harmonic_Echo_WR_item.png?15a7b",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 40.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Harmonic Echo ✎ Stats +40 ability power +20 ability haste +200 health +50% base mana regeneration Passive Unique – Harmonic Echo : Healing or shielding an allied champion chains the effect to the other nearest and most w",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "heartsteel",
+    "name": "Heartsteel",
+    "category": "Defensa",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Heartsteel_WR_item.png/80px-Heartsteel_WR_item.png?37a72",
+    "stats": {
+      "hp": 700.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Heartsteel ✎ Stats +25 ability haste +700 health +150% base health regeneration Passive Unique – Colossal Consumption : Enemy champions within 700 units will generate stacks over 2. 5 seconds, stacking up to 6 times. You",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hexoptics_c44",
+    "name": "Hexoptics C44",
+    "category": "Tirador",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hexoptics_C44_WR_item.png/80px-Hexoptics_C44_WR_item.png?7d7fc",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Hexoptics C44 ✎ Stats +55 attack damage +25% critical strike chance Passive Unique – Magnification : Deal 0% – 10% (based on distance to target) increased basic damage . The distance is calculated from the edge of your c",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hextech_rocketbelt",
+    "name": "Hextech Rocketbelt",
+    "category": "Magia",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hextech_Rocketbelt_WR_item.png/80px-Hextech_Rocketbelt_WR_item.png?710e8",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 70.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hollow_radiance",
+    "name": "Hollow Radiance",
+    "category": "Defensa",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hollow_Radiance_WR_item.png/80px-Hollow_Radiance_WR_item.png?b9020",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 40.0,
+      "abilityHaste": 15
+    },
+    "description": "Hollow Radiance ✎ Stats +15 ability haste +40 magic resistance +400 health Passive Unique – Immolate : While in combat, deal 20 – 30 (based on level) (+ 1% bonus health) magic damage every second to nearby enemies, incre",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "horizon_focus",
+    "name": "Horizon Focus",
+    "category": "Magia",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Horizon_Focus_WR_item.png/80px-Horizon_Focus_WR_item.png?8d61d",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Horizon Focus ✎ Stats +80 ability power +25 ability haste Passive Unique – Hypershot : Your ability damage against champions will inflict them with Hypershot if it was cast from at least 600 units away. The target is rev",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hullbreaker",
+    "name": "Hullbreaker",
+    "category": "Peleador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hullbreaker_WR_item.png/80px-Hullbreaker_WR_item.png?c0db0",
+    "stats": {
+      "hp": 400.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Hullbreaker ✎ Stats +50 attack damage +400 health +5% movement speed Passive Unique – Skipper : Basic attacks against a certain target will generate a stack up to 4 times, upon which they are all consumed to deal bonus p",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "iceborn_gauntlet",
+    "name": "Iceborn Gauntlet",
+    "category": "Defensa",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Iceborn_Gauntlet_WR_item.png/80px-Iceborn_Gauntlet_WR_item.png?8d860",
+    "stats": {
+      "hp": 250.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 50.0,
+      "mr": 0.0,
+      "abilityHaste": 30
+    },
+    "description": "Iceborn Gauntlet ✎ Stats +30 ability haste +50 armor +250 health +250 mana Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to 100% b",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "immortal_shieldbow",
+    "name": "Immortal Shieldbow",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Immortal_Shieldbow_WR_item.png/80px-Immortal_Shieldbow_WR_item.png?2c8fe",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Immortal Shieldbow ✎ Stats +55 attack damage +25% critical strike chance Passive Unique – Lifeline : If you take damage that would reduce you below 35% maximum health , you first gain a shield for ( 350 – 650 / 300 – 550",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "imperial_mandate",
+    "name": "Imperial Mandate",
+    "category": "Soporte",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Imperial_Mandate_WR_item.png/80px-Imperial_Mandate_WR_item.png?81e99",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 60.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Imperial Mandate ✎ Stats +60 ability power +15 ability haste +50% base mana regeneration Passive Unique – Control : your crowd control abilities gain 20 ability haste . Unique – Command : Abilities that immobilize an ene",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "infinity_edge",
+    "name": "Infinity Edge",
+    "category": "Tirador",
+    "cost": 3400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Infinity_Edge_WR_item.png/80px-Infinity_Edge_WR_item.png?63913",
+    "stats": {
+      "hp": 0.0,
+      "ad": 75.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Infinity Edge ✎ Stats +75 attack damage +25% critical strike chance Passive Unique – Infinity : +30% critical strike damage . Limitations Limited to 1 Infinity Edge . Recipe + + + 600 Cost 3400 Sell 2380 ID 2245 Menu Phy",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "infinity_orb",
+    "name": "Infinity Orb",
+    "category": "Magia",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Infinity_Orb_WR_item.png/80px-Infinity_Orb_WR_item.png?446a7",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 110.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Infinity Orb ✎ Stats +110 ability power +15 magic penetration Passive Unique – Inevitable Demise : Abilities and empowered attacks will critically strike for 20% bonus damage against enemies below 40% health . Limitation",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "kaenic_rookern",
+    "name": "Kaenic Rookern",
+    "category": "Defensa",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Kaenic_Rookern_WR_item.png/80px-Kaenic_Rookern_WR_item.png?363b0",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 75.0,
+      "abilityHaste": 0
+    },
+    "description": "Kaenic Rookern ✎ Stats +75 magic resistance +350 health +100% base health regeneration Passive Unique – Magebane : After 12 seconds without taking magic damage , you gain a magic damage shield equal to 70 – 180 (based on",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "knight27s_vow",
+    "name": "Knight%27s Vow",
+    "category": "Soporte",
+    "cost": 2450,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Knight%27s_Vow_WR_item.png/80px-Knight%27s_Vow_WR_item.png?62ca3",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Knight's Vow ✎ Stats +10 ability haste +40 armor +200 health +100% base health regeneration Passive Unique – Pledge : Upon purchase, you can elect an ally champion deemed Worthy , forming a tether between you and them. C",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "kraken_slayer",
+    "name": "Kraken Slayer",
+    "category": "Tirador",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Kraken_Slayer_WR_item.png/80px-Kraken_Slayer_WR_item.png?a62bd",
+    "stats": {
+      "hp": 0.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Kraken Slayer ✎ Stats +45 attack damage +35% attack speed +4% movement speed Passive Unique – Bring it Down : Basic attacks on-hit grant a stack for 3 seconds, stacking up to 3 times upon which they are consumed to deal ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "liandry27s_torment",
+    "name": "Liandry%27s Torment",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Liandry%27s_Torment_WR_item.png/80px-Liandry%27s_Torment_WR_item.png?54a6e",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 60.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Liandry's Torment ✎ Stats +60 ability power +300 health Passive Unique – Torment : Ability damage and empowered attacks inflict a burn dealing magic damage equal to 2% of target's maximum health over 3 seconds. Unique – ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "lich_bane",
+    "name": "Lich Bane",
+    "category": "Magia",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Lich_Bane_WR_item.png/80px-Lich_Bane_WR_item.png?ce0ba",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 100.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Lich Bane ✎ Stats +100 ability power +10 ability haste +6% movement speed Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus magic damage on-hit equal to 75% base A",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "locket_of_the_iron_solari",
+    "name": "Locket of the Iron Solari",
+    "category": "Defensa",
+    "cost": 2500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Locket_of_the_Iron_Solari_WR_item.png/80px-Locket_of_the_Iron_Solari_WR_item.png?3e77a",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 30.0,
+      "mr": 30.0,
+      "abilityHaste": 10
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "lord_dominik27s_regards",
+    "name": "Lord Dominik%27s Regards",
+    "category": "Tirador",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Lord_Dominik%27s_Regards_WR_item.png/80px-Lord_Dominik%27s_Regards_WR_item.png?2eee3",
+    "stats": {
+      "hp": 0.0,
+      "ad": 35.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Lord Dominik's Regards ✎ Stats +35 attack damage +35% armor penetration +25% critical strike chance Passive Unique – Giant Slayer : Deal 0% – 12% (based on target's bonus health) increased damage against enemy champions.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "luden27s_echo",
+    "name": "Luden%27s Echo",
+    "category": "Magia",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Luden%27s_Echo_WR_item.png/80px-Luden%27s_Echo_WR_item.png?d1aec",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 100.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Luden's Echo ✎ Stats +100 ability power +10 ability haste +500 mana Passive Unique – Echo : your next damaging ability or empowered attacks deal 80 (+ 9% AP) magic damage to the primary target and up to 4 surrounding ene",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "malignance",
+    "name": "Malignance",
+    "category": "Magia",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Malignance_WR_item.png/80px-Malignance_WR_item.png?12eb5",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 90.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Malignance ✎ Stats +90 ability power +15 ability haste +500 mana Passive Unique – Scorn : +20 ultimate haste . Unique – Hatefog : Your ultimate ability damage against champions will scorch the ground beneath them for 3 s",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "manamune",
+    "name": "Manamune",
+    "category": "Tirador",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Manamune_WR_item.png/80px-Manamune_WR_item.png?cb644",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Manamune ✎ Stats +40 attack damage +15 ability haste +500 mana Passive Unique – Awe : Grants bonus attack damage equal to 1. 5 % maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mantle_of_the_twelfth_hour",
+    "name": "Mantle of the Twelfth Hour",
+    "category": "Defensa",
+    "cost": 2550,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mantle_of_the_Twelfth_Hour_WR_item.png/80px-Mantle_of_the_Twelfth_Hour_WR_item.png?23017",
+    "stats": {
+      "hp": 600.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Mantle of the Twelfth Hour ✎ Stats +20 ability haste +600 health Passive Unique – Lifeline : Upon taking damage that would reduce you below 30% maximum health , you gain base health equal to 200 – 300 (based on level) bo",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "maw_of_malmortius",
+    "name": "Maw of Malmortius",
+    "category": "Peleador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Maw_of_Malmortius_WR_item.png/80px-Maw_of_Malmortius_WR_item.png?71700",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "description": "Maw of Malmortius ✎ Stats +55 attack damage +10 ability haste +45 magic resistance Passive Unique – Lifeline : If you would take magic damage that would reduce you below 35% health , you first gain a shield that absorbs ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mercurial_scimitar",
+    "name": "Mercurial Scimitar",
+    "category": "Defensa",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercurial_Scimitar_WR_item.png/80px-Mercurial_Scimitar_WR_item.png?b8ded",
+    "stats": {
+      "hp": 0.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 30.0,
+      "abilityHaste": 0
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mikael27s_blessing",
+    "name": "Mikael%27s Blessing",
+    "category": "Soporte",
+    "cost": 2500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mikael%27s_Blessing_WR_item.png/80px-Mikael%27s_Blessing_WR_item.png?29e14",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "morellonomicon",
+    "name": "Morellonomicon",
+    "category": "Magia",
+    "cost": 2550,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Morellonomicon_WR_item.png/80px-Morellonomicon_WR_item.png?50903",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 75.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Morellonomicon ✎ Stats +75 ability power +15 ability haste +300 health Passive Unique – Affliction : Dealing magic damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds. Limitations Limited to 1 Morellonom",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mortal_reminder",
+    "name": "Mortal Reminder",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mortal_Reminder_WR_item.png/80px-Mortal_Reminder_WR_item.png?c041e",
+    "stats": {
+      "hp": 0.0,
+      "ad": 35.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Mortal Reminder ✎ Stats +35 attack damage +30% armor penetration +25% critical strike chance Passive Unique – Sepsis : Dealing physical damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds. Limitations Li",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "muramana",
+    "name": "Muramana",
+    "category": "Tirador",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Muramana_WR_item.png/80px-Muramana_WR_item.png?fb846",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Muramana ✎ Stats +40 attack damage +15 ability haste +1200 mana Passive Unique – Awe : Grants bonus attack damage equal to 2% maximum mana . Refunds 15% of mana spent . Unique – Shock : Your basic attacks against champio",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "nashor27s_tooth",
+    "name": "Nashor%27s Tooth",
+    "category": "Magia",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Nashor%27s_Tooth_WR_item.png/80px-Nashor%27s_Tooth_WR_item.png?5e95d",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Nashor's Tooth ✎ Stats +80 ability power +15 ability haste +50% attack speed Passive Unique – Gnaw : Basic attacks against champions deal 15 (+ 20% AP) bonus magic damage . Limitations Limited to 1 Nashor's Tooth . Recip",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "navori_quickblades",
+    "name": "Navori Quickblades",
+    "category": "Tirador",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Navori_Quickblades_WR_item.png/80px-Navori_Quickblades_WR_item.png?14bba",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Navori Quickblades ✎ Stats +40% attack speed +25% critical strike chance +4% movement speed Passive Unique – Deft Strikes : Basic attacks on-attack reduce the remaining cooldowns your basic abilities by 15%. Limitations ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "oceanid27s_trident",
+    "name": "Oceanid%27s Trident",
+    "category": "Magia",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Oceanid%27s_Trident_WR_item.png/80px-Oceanid%27s_Trident_WR_item.png?3cb1f",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Oceanid's Trident ✎ Stats +80 ability power +10 ability haste +200 health Passive Unique – Lethal Weapon : Dealing ability damage to an enemy champion afflicts them for 3 seconds, reducing their active shields strength a",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "overlord27s_bloodmail",
+    "name": "Overlord%27s Bloodmail",
+    "category": "Peleador",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Overlord%27s_Bloodmail_WR_item.png/80px-Overlord%27s_Bloodmail_WR_item.png?6f151",
+    "stats": {
+      "hp": 450.0,
+      "ad": 30.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Overlord's Bloodmail ✎ Stats +30 attack damage +450 health Passive Unique – Tyranny : Gain bonus attack damage equal to 2. 5 % bonus health . Unique – Retribution : Gain bonus attack damage equal to 0% – 9% (based on mis",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "phantom_dancer",
+    "name": "Phantom Dancer",
+    "category": "Tirador",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Phantom_Dancer_WR_item.png/80px-Phantom_Dancer_WR_item.png?b55f6",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Phantom Dancer ✎ Stats +40% attack speed +25% critical strike chance +7% movement speed Passive Unique – Spectral Waltz : Your next basic attack against a champion will grant stack of Spectral Waltz for 6 seconds, up to ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rabadon27s_deathcap",
+    "name": "Rabadon%27s Deathcap",
+    "category": "Peleador",
+    "cost": 3400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rabadon%27s_Deathcap_WR_item.png/80px-Rabadon%27s_Deathcap_WR_item.png?b97f1",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 130.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Rabadon's Deathcap ✎ Stats +130 ability power Passive Unique – Overkill : Increases ability power by 30% . Limitations Limited to 1 Rabadon's Deathcap . Recipe + + 600 Cost 3400 Sell 2380 ID 2145 Menu Magical",
+    "apMultiplier": 0.3
+  },
+  {
+    "id": "radiant_virtue",
+    "name": "Radiant Virtue",
+    "category": "Defensa",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Radiant_Virtue_WR_item.png/80px-Radiant_Virtue_WR_item.png?e983e",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 30.0,
+      "mr": 30.0,
+      "abilityHaste": 10
+    },
+    "description": "Radiant Virtue ✎ Stats +10 ability haste +30 armor +30 magic resistance +300 health Passive Unique – Guiding Light : Upon casting your ultimate, you enter Transcended for 6 seconds, increasing your maximum health by 10% ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "randuin27s_omen",
+    "name": "Randuin%27s Omen",
+    "category": "Defensa",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Randuin%27s_Omen_WR_item.png/80px-Randuin%27s_Omen_WR_item.png?007a7",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 75.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Randuin's Omen ✎ Stats +75 armor +400 health Passive Unique – Resilience : Reduce incoming damage from critical strikes by 30%. Unique – Countercurrent : Being critically struck by physical damage will generate a stack f",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rapid_firecannon",
+    "name": "Rapid Firecannon",
+    "category": "Tirador",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rapid_Firecannon_WR_item.png/80px-Rapid_Firecannon_WR_item.png?89c84",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Rapid Firecannon ✎ Stats +40% attack speed +25% critical strike chance +4% movement speed Passive Unique – Sharpshooter : Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum st",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "redemption",
+    "name": "Redemption",
+    "category": "Soporte",
+    "cost": 2450,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Redemption_WR_item.png/80px-Redemption_WR_item.png?1d330",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 40.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "riftmaker",
+    "name": "Riftmaker",
+    "category": "Magia",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Riftmaker_WR_item.png/80px-Riftmaker_WR_item.png?9e1c7",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Riftmaker ✎ Stats +80 ability power +15 ability haste +350 health Passive Unique – Void Corruption : For each second in combat with champions, deal 2% increased damage, stacking up to 4 times for a total of 8% increased ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rod_of_ages",
+    "name": "Rod of Ages",
+    "category": "Magia",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rod_of_Ages_WR_item.png/80px-Rod_of_Ages_WR_item.png?9e13b",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 50.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Rod of Ages ✎ Stats +50 ability power +350 health +400 mana Passive Unique – Eternity : Restore mana equal to 20% of incoming damage from champions, and heal for an amount equal to 20% of mana spent , up to 25 per cast; ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "runaan27s_hurricane",
+    "name": "Runaan%27s Hurricane",
+    "category": "Tirador",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Runaan%27s_Hurricane_WR_item.png/80px-Runaan%27s_Hurricane_WR_item.png?13299",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Runaan's Hurricane ✎ Stats +35% attack speed +25% critical strike chance +4% movement speed Passive Unique – Wind's Fury : Basic attacks on-attack fire additional bolts at up to 2 enemies in front of you (180°), each dea",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rylai27s_crystal_scepter",
+    "name": "Rylai%27s Crystal Scepter",
+    "category": "Magia",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rylai%27s_Crystal_Scepter_WR_item.png/80px-Rylai%27s_Crystal_Scepter_WR_item.png?67324",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 65.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Rylai's Crystal Scepter ✎ Stats +65 ability power +350 health Passive Unique – Icy : Your damaging active abilities and empowered attacks slow enemies hit by 30% for 0. 75 seconds. Limitations Limited to 1 Rylai's Crysta",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "seraph27s_embrace",
+    "name": "Seraph%27s Embrace",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Seraph%27s_Embrace_WR_item.png/80px-Seraph%27s_Embrace_WR_item.png?789e7",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 60.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Seraph's Embrace ✎ Stats +60 ability power +25 ability haste +1200 mana Passive Unique – Awe : Grants ability power equal to 2% maximum mana . Refunds 25% of mana spent . Unique – Lifeline : If you would take damage that",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "serpent27s_fang",
+    "name": "Serpent%27s Fang",
+    "category": "Asesino",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serpent%27s_Fang_WR_item.png/80px-Serpent%27s_Fang_WR_item.png?e2ad2",
+    "stats": {
+      "hp": 0.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 15.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Serpent's Fang ✎ Stats +50 attack damage +10 ability haste +15 armor penetration Passive Unique – Shield Reaver : Dealing damage to an enemy champion afflicts them for 3 seconds, reducing their active shield strength as ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "serylda27s_grudge",
+    "name": "Serylda%27s Grudge",
+    "category": "Asesino",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serylda%27s_Grudge_WR_item.png/80px-Serylda%27s_Grudge_WR_item.png?3bcad",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Serylda's Grudge ✎ Stats +40 attack damage +15 ability haste +35% armor penetration Passive Unique – Icy : Your ability damage and empowered attacks slow affected units below 60% of your maximum health by 30% for 1 secon",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "shurelya27s_battlesong",
+    "name": "Shurelya%27s Battlesong",
+    "category": "Soporte",
+    "cost": 2500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Shurelya%27s_Battlesong_WR_item.png/80px-Shurelya%27s_Battlesong_WR_item.png?cb9d1",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 55.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "spear_of_shojin",
+    "name": "Spear of Shojin",
+    "category": "Peleador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spear_of_Shojin_WR_item.png/80px-Spear_of_Shojin_WR_item.png?55442",
+    "stats": {
+      "hp": 450.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Spear of Shojin ✎ Stats +40 attack damage +450 health Passive Unique – Dragonforce : +20 basic ability haste . Unique – Focused Will : Dealing damage against enemy champions or monsters will increase your ability and pas",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "staff_of_flowing_waters",
+    "name": "Staff of Flowing Waters",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Staff_of_Flowing_Waters_WR_item.png/80px-Staff_of_Flowing_Waters_WR_item.png?38ca5",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 50.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "description": "Staff of Flowing Waters ✎ Stats +50 ability power +10 ability haste +8% heal and shield power +50% base mana regeneration Passive Unique – Rapids : Healing or shielding another allied champion grants both of you 15 abili",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "statikk_shiv",
+    "name": "Statikk Shiv",
+    "category": "Tirador",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Statikk_Shiv_WR_item.png/80px-Statikk_Shiv_WR_item.png?515ad",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 40.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Statikk Shiv ✎ Stats +40 attack damage +40 ability power +30% attack speed +4% movement speed Passive Unique – Electroshock : basic attacks grant 7 extra Energized stacks. Unique – Electrospark : Your movement and basic ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "sterak27s_gage",
+    "name": "Sterak%27s Gage",
+    "category": "Peleador",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sterak%27s_Gage_WR_item.png/80px-Sterak%27s_Gage_WR_item.png?ea5de",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Sterak's Gage ✎ Stats +400 health +20% tenacity Passive Unique – Heavy Handed : Gain bonus attack damage equal to 50% base AD . Unique – Lifeline : If you would take damage that would reduce you below 35% maximum health ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "stormrazor",
+    "name": "Stormrazor",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stormrazor_WR_item.png/80px-Stormrazor_WR_item.png?e5676",
+    "stats": {
+      "hp": 0.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Stormrazor ✎ Stats +50 attack damage +20% attack speed +25% critical strike chance Passive Unique – Bolt : Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum Energy stacks, yo",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "stormsurge",
+    "name": "Stormsurge",
+    "category": "Magia",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stormsurge_WR_item.png/80px-Stormsurge_WR_item.png?ed5e8",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 90.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Stormsurge ✎ Stats +90 ability power +15 magic penetration +5% movement speed Passive Unique – Stormraider : Dealing damage to an enemy champion equal to 25% of their maximum health within 2. 5 seconds will inflict them ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "stridebreaker",
+    "name": "Stridebreaker",
+    "category": "Peleador",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stridebreaker_WR_item.png/80px-Stridebreaker_WR_item.png?800c9",
+    "stats": {
+      "hp": 400.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "sundered_sky",
+    "name": "Sundered Sky",
+    "category": "Peleador",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sundered_Sky_WR_item.png/80px-Sundered_Sky_WR_item.png?720a2",
+    "stats": {
+      "hp": 350.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Sundered Sky ✎ Stats +40 attack damage +15 ability haste +350 health Passive Unique – Lightshield Strike : Your next basic attack against a champion will critically strike for 160% damage and heal you equal to 125% base ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "sunfire_aegis",
+    "name": "Sunfire Aegis",
+    "category": "Defensa",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sunfire_Aegis_WR_item.png/80px-Sunfire_Aegis_WR_item.png?6936e",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Sunfire Aegis ✎ Stats +15 ability haste +40 armor +350 health Passive Unique – Immolate : While in combat, deal (+ 1. 5 % bonus health) magic damage per second to nearby enemies, increased to 130% against monsters , and ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "terminus",
+    "name": "Terminus",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Terminus_WR_item.png/80px-Terminus_WR_item.png?0c61e",
+    "stats": {
+      "hp": 0.0,
+      "ad": 35.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Terminus ✎ Stats +35 attack damage +35% attack speed Passive Unique – Shadow : Basic attack deal 30 bonus magic damage on-hit . Unique – Juxtaposition : Basic attacks on-hit against champions alternate between Light and ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "the_collector",
+    "name": "The Collector",
+    "category": "Asesino",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/The_Collector_WR_item.png/80px-The_Collector_WR_item.png?6fbb7",
+    "stats": {
+      "hp": 0.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 10.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "The Collector ✎ Stats +50 attack damage +10 armor penetration +25% critical strike chance Passive Unique – Death and Taxes : When you deal damage that would reduce a champion below 5% of their maximum health , you execut",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "thornmail",
+    "name": "Thornmail",
+    "category": "Defensa",
+    "cost": 2850,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Thornmail_WR_item.png/80px-Thornmail_WR_item.png?b771e",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 75.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Thornmail ✎ Stats +75 armor +200 health Passive Unique – Thorns : When struck by a basic attack on-hit , deal 20 (+ 6% bonus armor) (+ 1% bonus health) magic damage to the attacker. Unique – Entwine : When struck by an e",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "titanic_hydra",
+    "name": "Titanic Hydra",
+    "category": "Peleador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Titanic_Hydra_WR_item.png/80px-Titanic_Hydra_WR_item.png?290f0",
+    "stats": {
+      "hp": 450.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Titanic Hydra ✎ Stats +40 attack damage +450 health Passive Unique – Cleave : Your next basic attack on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health) , and 80 (+ 10% bonus health) physical damage to",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "trinity_force",
+    "name": "Trinity Force",
+    "category": "Peleador",
+    "cost": 3333,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Trinity_Force_WR_item.png/80px-Trinity_Force_WR_item.png?4bf9f",
+    "stats": {
+      "hp": 333.0,
+      "ad": 36.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Trinity Force ✎ Stats +36 attack damage +15 ability haste +35% attack speed +333 health Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit eq",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "unending_despair",
+    "name": "Unending Despair",
+    "category": "Defensa",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Unending_Despair_WR_item.png/80px-Unending_Despair_WR_item.png?22b2d",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 45.0,
+      "abilityHaste": 0
+    },
+    "description": "Unending Despair ✎ Stats +45 armor +45 magic resistance +200 health Passive Unique – Anguish : Every 4 seconds in champion combat, you sap nearby enemy champions, dealing magic damage equal to 3% of your bonus health and",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "void_staff",
+    "name": "Void Staff",
+    "category": "Magia",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Void_Staff_WR_item.png/80px-Void_Staff_WR_item.png?1bac5",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 95.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Void Staff ✎ Stats +95 ability power +40% magic penetration Limitations Limited to 1 Anti-magic resist item. Recipe + + 600 Cost 3000 Sell 2100 ID 2144 Menu Magical",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "warmog27s_armor",
+    "name": "Warmog%27s Armor",
+    "category": "Defensa",
+    "cost": 2850,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Warmog%27s_Armor_WR_item.png/80px-Warmog%27s_Armor_WR_item.png?8b916",
+    "stats": {
+      "hp": 700.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Warmog's Armor ✎ Stats +20 ability haste +700 health +100% base health regeneration Passive Unique: Grants Warmog's Heart if you have at least 1250 bonus health . Unique – Warmog's Heart : After 5 seconds without taking ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "whispering_circlet",
+    "name": "Whispering Circlet",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Whispering_Circlet_WR_item.png/80px-Whispering_Circlet_WR_item.png?f2dd2",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Whispering Circlet ✎ Stats +6% heal and shield power +200 health +500 mana +50% base mana regeneration Passive Unique – Harmony : Grants heal and shield power equal to 0. 25 % maximum mana .  Refunds 25% of mana spent . ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "winter27s_approach",
+    "name": "Winter%27s Approach",
+    "category": "Defensa",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Winter%27s_Approach_WR_item.png/80px-Winter%27s_Approach_WR_item.png?aa37d",
+    "stats": {
+      "hp": 500.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Winter's Approach ✎ Stats +15 ability haste +500 health +500 mana Passive Unique – Awe : Grants bonus health equal to 15% maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every 3. 3 se",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "wit27s_end",
+    "name": "Wit%27s End",
+    "category": "Peleador",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Wit%27s_End_WR_item.png/80px-Wit%27s_End_WR_item.png?df289",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 45.0,
+      "abilityHaste": 0
+    },
+    "description": "Wit's End ✎ Stats +45 magic resistance +50% attack speed +20% tenacity Passive Unique – At Wit's End : Your basic attacks deal 40 bonus magic damage on-hit . Limitations Limited to 1 Wit's End . Recipe + + + 600 Cost 280",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "yordle_trap",
+    "name": "Yordle Trap",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Yordle_Trap_WR_item.png/80px-Yordle_Trap_WR_item.png?3771c",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 20.0,
+      "mr": 20.0,
+      "abilityHaste": 15
+    },
+    "description": "Yordle Trap ✎ Stats +15 ability haste +20 armor +20 magic resistance +200 health Passive Unique – Catcher : Upon slowing or immobilizing an enemy champion , you become empowered for ( 8 / 4 ) seconds, gaining 20 bonus mo",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "youmuu27s_ghostblade",
+    "name": "Youmuu%27s Ghostblade",
+    "category": "Asesino",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Youmuu%27s_Ghostblade_WR_item.png/80px-Youmuu%27s_Ghostblade_WR_item.png?28215",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 15.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Youmuu's Ghostblade ✎ Stats +55 attack damage +15 ability haste +15 armor penetration +4% movement speed Passive Unique – Momentum : Gain ( 30 / 20 ) movement speed out of combat. Limitations Limited to 1 Momentum item. ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "yun_tal_wildarrows",
+    "name": "Yun Tal Wildarrows",
+    "category": "Tirador",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Yun_Tal_Wildarrows_WR_item.png/80px-Yun_Tal_Wildarrows_WR_item.png?8d0a3",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Yun Tal Wildarrows ✎ Stats +55 attack damage +35% attack speed +0% critical strike chance Passive Unique – Practice Makes Lethal : Basic attacks on-attack grant ( 0. 4 % / 0. 2 % ) critical strike chance permanently, sta",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "zeke27s_convergence",
+    "name": "Zeke%27s Convergence",
+    "category": "Soporte",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zeke%27s_Convergence_WR_item.png/80px-Zeke%27s_Convergence_WR_item.png?92652",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 25.0,
+      "mr": 25.0,
+      "abilityHaste": 10
+    },
+    "description": "Zeke's Convergence ✎ Stats +10 ability haste +25 armor +25 magic resistance +300 health Passive Unique – Converge : +10 Ultimate haste Unique – Frostfire Tempest : Casting your ultimate ability will create an aura around",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "zhonya27s_hourglass",
+    "name": "Zhonya%27s Hourglass",
+    "category": "Magia",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zhonya%27s_Hourglass_WR_item.png/80px-Zhonya%27s_Hourglass_WR_item.png?bb0ff",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 110.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "armorcrusher_boots",
+    "name": "Armorcrusher Boots",
+    "category": "Botas",
+    "cost": 2200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Armorcrusher_Boots_WR_item.png/80px-Armorcrusher_Boots_WR_item.png?10b77",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 20.0,
+      "armor": 10.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Armorcrusher Boots ✎ Stats +20 ability power +6% armor penetration +10 armor penetration +45 movement speed Passive Unique – Cloudwalker : Gain 20 bonus movement speed out of combat. Limitations Limited to 1 Boots item. ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "armored_advance",
+    "name": "Armored Advance",
+    "category": "Botas",
+    "cost": 2200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Armored_Advance_WR_item.png/80px-Armored_Advance_WR_item.png?8fafc",
+    "stats": {
+      "hp": 150.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 35.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Armored Advance ✎ Stats +35 armor +150 health +45 movement speed Passive Unique – Block : Reduces damage from champion attacks by 10% Unique – Noxian Endurance : Taking physical damage from champions grants you a shield ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "berserker27s_greaves",
+    "name": "Berserker%27s Greaves",
+    "category": "Botas",
+    "cost": 1200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Berserker%27s_Greaves_WR_item.png/80px-Berserker%27s_Greaves_WR_item.png?0215a",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Berserker's Greaves ✎ Stats +35% attack speed +45 movement speed Passive Unique – Blessed Blade : Basic attacks heal for 10 on-hit . Limitations Limited to 1 Boots item. Recipe + + 400 Cost 1200 Sell 840 ID 2403 Builds i",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "boots_of_dynamism",
+    "name": "Boots of Dynamism",
+    "category": "Botas",
+    "cost": 1200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Dynamism_WR_item.png/80px-Boots_of_Dynamism_WR_item.png?80d18",
+    "stats": {
+      "hp": 0.0,
+      "ad": 15.0,
+      "ap": 0.0,
+      "armor": 10.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Boots of Dynamism ✎ Stats +15 attack damage +10 armor penetration +45 movement speed Limitations Limited to 1 Boots item. Recipe + 800 Cost 1200 Sell 840 ID 2410 Builds into Armorcrusher Boots Menu Boots",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "boots_of_mana",
+    "name": "Boots of Mana",
+    "category": "Botas",
+    "cost": 1200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Mana_WR_item.png/80px-Boots_of_Mana_WR_item.png?b7311",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 25.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Boots of Mana ✎ Stats +25 ability power +8 magic penetration +75% base mana regeneration +45 movement speed Passive Unique – Big Bully : Your attacks and abilities deal 18 bonus true damage against minions. Unique – Equi",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "chainlaced_crushers",
+    "name": "Chainlaced Crushers",
+    "category": "Botas",
+    "cost": 2200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chainlaced_Crushers_WR_item.png/80px-Chainlaced_Crushers_WR_item.png?2217b",
+    "stats": {
+      "hp": 150.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 35.0,
+      "abilityHaste": 0
+    },
+    "description": "Chainlaced Crushers ✎ Stats +35 magic resistance +150 health +45 movement speed +30% tenacity Passive Unique – Noxian Persistance : Taking magic damage from champions grants you a shield that absorbs 20 – 140 (based on l",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "crimson_lucidity",
+    "name": "Crimson Lucidity",
+    "category": "Botas",
+    "cost": 2000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Crimson_Lucidity_WR_item.png/80px-Crimson_Lucidity_WR_item.png?d3b68",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Crimson Lucidity ✎ Stats +25 ability haste +75% base mana regeneration +45 movement speed Passive Unique – Summoned : Reduces spell cooldowns by 20%. Unique – Noxian Haste : Healing , shielding or buffing an ally, damagi",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "gluttonous_greaves",
+    "name": "Gluttonous Greaves",
+    "category": "Botas",
+    "cost": 1000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gluttonous_Greaves_WR_item.png/80px-Gluttonous_Greaves_WR_item.png?66408",
+    "stats": {
+      "hp": 0.0,
+      "ad": 12.0,
+      "ap": 20.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Gluttonous Greaves ✎ Stats +45 movement speed Passive Unique – Balance of Power : +12 attack damage or +20 ability power . Unique – Conversion : +5% omnivamp . champion takedowns grant 0.5% omnivamp up to 5% . Limitation",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "gunmetal_greaves",
+    "name": "Gunmetal Greaves",
+    "category": "Botas",
+    "cost": 2200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gunmetal_Greaves_WR_item.png/80px-Gunmetal_Greaves_WR_item.png?ec173",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Gunmetal Greaves ✎ Stats +5% life steal +50% attack speed +45 movement speed Passive Unique – Noxian Gait : Basic attacks against enemy champions grant a decaying ( 10% / 8% ) bonus movement speed over 2 seconds. Unique ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "immortal_treads",
+    "name": "Immortal Treads",
+    "category": "Botas",
+    "cost": 2000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Immortal_Treads_WR_item.png/80px-Immortal_Treads_WR_item.png?ab41f",
+    "stats": {
+      "hp": 0.0,
+      "ad": 12.0,
+      "ap": 20.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Immortal Treads ✎ Stats +45 movement speed Passive Unique – Balance of Power : +12 attack damage or +20 ability power . Unique – Conversion : +5% omnivamp . champion takedowns grant 0.5% omnivamp up to 5% . Unique – Now ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "ionian_boots_of_lucidity",
+    "name": "Ionian Boots of Lucidity",
+    "category": "Botas",
+    "cost": 1000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Ionian_Boots_of_Lucidity_WR_item.png/80px-Ionian_Boots_of_Lucidity_WR_item.png?c0654",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Ionian Boots of Lucidity ✎ Stats +15 ability haste +50% base mana regeneration +45 movement speed Passive Unique – Summoned : Reduces spell cooldowns by 15%. Limitations Limited to 1 Boots item. Recipe + + 300 Cost 1000 ",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mercury27s_treads",
+    "name": "Mercury%27s Treads",
+    "category": "Botas",
+    "cost": 1200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercury%27s_Treads_WR_item.png/80px-Mercury%27s_Treads_WR_item.png?58c0e",
+    "stats": {
+      "hp": 150.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 25.0,
+      "abilityHaste": 0
+    },
+    "description": "Mercury's Treads ✎ Stats +25 magic resistance +150 health +45 movement speed +30% tenacity Limitations Limited to 1 Boots item. Recipe + + 300 Cost 1200 Sell 840 ID 2405 Builds into Chainlaced Crushers Menu Boots",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "plated_steelcaps",
+    "name": "Plated Steelcaps",
+    "category": "Botas",
+    "cost": 1200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Plated_Steelcaps_WR_item.png/80px-Plated_Steelcaps_WR_item.png?d1d4b",
+    "stats": {
+      "hp": 150.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 20.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Plated Steelcaps ✎ Stats +20 armor +150 health +50% base health regeneration +45 movement speed Passive Unique – Block : Reduces damage from champion attacks by 10% Limitations Limited to 1 Boots item. Recipe + + 300 Cos",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "spellslinger27s_shoes",
+    "name": "Spellslinger%27s Shoes",
+    "category": "Botas",
+    "cost": 2200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spellslinger%27s_Shoes_WR_item.png/80px-Spellslinger%27s_Shoes_WR_item.png?277e6",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 35.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Spellslinger's Shoes ✎ Stats +35 ability power +8% magic penetration +18 magic penetration +100% base mana regeneration +45 movement speed Passive Unique – Big Bully : Your attacks and abilities deal 18 bonus true damage",
+    "apMultiplier": 0.0
+  }
+]
