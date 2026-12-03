@@ -3,6 +3,7 @@
     "id": "black_mist_scythe",
     "name": "Black Mist Scythe",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Mist_Scythe_WR_item.png/80px-Black_Mist_Scythe_WR_item.png?f971f",
     "stats": {
@@ -20,6 +21,7 @@
     "id": "bulwark_of_the_mountain",
     "name": "Bulwark of the Mountain",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bulwark_of_the_Mountain_WR_item.png/80px-Bulwark_of_the_Mountain_WR_item.png?db2c2",
     "stats": {
@@ -37,6 +39,7 @@
     "id": "gluttonous_greaves",
     "name": "Gluttonous Greaves",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gluttonous_Greaves_WR_item.png/80px-Gluttonous_Greaves_WR_item.png?66408",
     "stats": {
@@ -54,6 +57,7 @@
     "id": "ionian_boots_of_lucidity",
     "name": "Ionian Boots of Lucidity",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Ionian_Boots_of_Lucidity_WR_item.png/80px-Ionian_Boots_of_Lucidity_WR_item.png?c0654",
     "stats": {
@@ -68,9 +72,28 @@
     "apMultiplier": 0.0
   },
   {
+    "id": "quicksilver_sash",
+    "name": "Quicksilver Sash",
+    "category": "Peleador",
+    "tier": "Activo",
+    "cost": 1100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Quicksilver_Sash_WR_item.png/80px-Quicksilver_Sash_WR_item.png?69cfa",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 30.0,
+      "abilityHaste": 0
+    },
+    "description": "Limited to 1 Active item.",
+    "apMultiplier": 0.0
+  },
+  {
     "id": "berserkers_greaves",
     "name": "Berserker's Greaves",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Berserker%27s_Greaves_WR_item.png/80px-Berserker%27s_Greaves_WR_item.png?0215a",
     "stats": {
@@ -88,6 +111,7 @@
     "id": "boots_of_dynamism",
     "name": "Boots of Dynamism",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Dynamism_WR_item.png/80px-Boots_of_Dynamism_WR_item.png?80d18",
     "stats": {
@@ -105,6 +129,7 @@
     "id": "boots_of_mana",
     "name": "Boots of Mana",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Mana_WR_item.png/80px-Boots_of_Mana_WR_item.png?b7311",
     "stats": {
@@ -122,6 +147,7 @@
     "id": "mercurys_treads",
     "name": "Mercury's Treads",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercury%27s_Treads_WR_item.png/80px-Mercury%27s_Treads_WR_item.png?58c0e",
     "stats": {
@@ -139,6 +165,7 @@
     "id": "plated_steelcaps",
     "name": "Plated Steelcaps",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Plated_Steelcaps_WR_item.png/80px-Plated_Steelcaps_WR_item.png?d1d4b",
     "stats": {
@@ -156,6 +183,7 @@
     "id": "crimson_lucidity",
     "name": "Crimson Lucidity",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Crimson_Lucidity_WR_item.png/80px-Crimson_Lucidity_WR_item.png?d3b68",
     "stats": {
@@ -173,6 +201,7 @@
     "id": "immortal_treads",
     "name": "Immortal Treads",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Immortal_Treads_WR_item.png/80px-Immortal_Treads_WR_item.png?ab41f",
     "stats": {
@@ -190,6 +219,7 @@
     "id": "armorcrusher_boots",
     "name": "Armorcrusher Boots",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Armorcrusher_Boots_WR_item.png/80px-Armorcrusher_Boots_WR_item.png?10b77",
     "stats": {
@@ -207,6 +237,7 @@
     "id": "armored_advance",
     "name": "Armored Advance",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Armored_Advance_WR_item.png/80px-Armored_Advance_WR_item.png?8fafc",
     "stats": {
@@ -224,6 +255,7 @@
     "id": "chainlaced_crushers",
     "name": "Chainlaced Crushers",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chainlaced_Crushers_WR_item.png/80px-Chainlaced_Crushers_WR_item.png?2217b",
     "stats": {
@@ -241,6 +273,7 @@
     "id": "gunmetal_greaves",
     "name": "Gunmetal Greaves",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gunmetal_Greaves_WR_item.png/80px-Gunmetal_Greaves_WR_item.png?ec173",
     "stats": {
@@ -258,6 +291,7 @@
     "id": "spellslingers_shoes",
     "name": "Spellslinger's Shoes",
     "category": "Botas",
+    "tier": "Mejorado",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spellslinger%27s_Shoes_WR_item.png/80px-Spellslinger%27s_Shoes_WR_item.png?277e6",
     "stats": {
@@ -275,6 +309,7 @@
     "id": "abyssal_mask",
     "name": "Abyssal Mask",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Abyssal_Mask_WR_item.png/80px-Abyssal_Mask_WR_item.png?52589",
     "stats": {
@@ -292,6 +327,7 @@
     "id": "ardent_censer",
     "name": "Ardent Censer",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Ardent_Censer_WR_item.png/80px-Ardent_Censer_WR_item.png?1216d",
     "stats": {
@@ -309,6 +345,7 @@
     "id": "diadem_of_songs",
     "name": "Diadem of Songs",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Diadem_of_Songs_WR_item.png/80px-Diadem_of_Songs_WR_item.png?ea170",
     "stats": {
@@ -326,6 +363,7 @@
     "id": "echoes_of_helia",
     "name": "Echoes of Helia",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Echoes_of_Helia_WR_item.png/80px-Echoes_of_Helia_WR_item.png?8c4e1",
     "stats": {
@@ -343,6 +381,7 @@
     "id": "staff_of_flowing_waters",
     "name": "Staff of Flowing Waters",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Staff_of_Flowing_Waters_WR_item.png/80px-Staff_of_Flowing_Waters_WR_item.png?38ca5",
     "stats": {
@@ -360,6 +399,7 @@
     "id": "whispering_circlet",
     "name": "Whispering Circlet",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Whispering_Circlet_WR_item.png/80px-Whispering_Circlet_WR_item.png?f2dd2",
     "stats": {
@@ -377,6 +417,7 @@
     "id": "yordle_trap",
     "name": "Yordle Trap",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Yordle_Trap_WR_item.png/80px-Yordle_Trap_WR_item.png?3771c",
     "stats": {
@@ -394,6 +435,7 @@
     "id": "zekes_convergence",
     "name": "Zeke's Convergence",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zeke%27s_Convergence_WR_item.png/80px-Zeke%27s_Convergence_WR_item.png?92652",
     "stats": {
@@ -411,6 +453,7 @@
     "id": "knights_vow",
     "name": "Knight's Vow",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2450,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Knight%27s_Vow_WR_item.png/80px-Knight%27s_Vow_WR_item.png?62ca3",
     "stats": {
@@ -428,6 +471,7 @@
     "id": "redemption",
     "name": "Redemption",
     "category": "Soporte",
+    "tier": "Activo",
     "cost": 2450,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Redemption_WR_item.png/80px-Redemption_WR_item.png?1d330",
     "stats": {
@@ -445,6 +489,7 @@
     "id": "harmonic_echo",
     "name": "Harmonic Echo",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Harmonic_Echo_WR_item.png/80px-Harmonic_Echo_WR_item.png?15a7b",
     "stats": {
@@ -461,7 +506,8 @@
   {
     "id": "locket_of_the_iron_solari",
     "name": "Locket of the Iron Solari",
-    "category": "Defensa",
+    "category": "Soporte",
+    "tier": "Activo",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Locket_of_the_Iron_Solari_WR_item.png/80px-Locket_of_the_Iron_Solari_WR_item.png?3e77a",
     "stats": {
@@ -479,6 +525,7 @@
     "id": "mikaels_blessing",
     "name": "Mikael's Blessing",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mikael%27s_Blessing_WR_item.png/80px-Mikael%27s_Blessing_WR_item.png?29e14",
     "stats": {
@@ -496,6 +543,7 @@
     "id": "shurelyas_battlesong",
     "name": "Shurelya's Battlesong",
     "category": "Soporte",
+    "tier": "Activo",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Shurelya%27s_Battlesong_WR_item.png/80px-Shurelya%27s_Battlesong_WR_item.png?cb9d1",
     "stats": {
@@ -513,6 +561,7 @@
     "id": "frozen_heart",
     "name": "Frozen Heart",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2550,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Frozen_Heart_WR_item.png/80px-Frozen_Heart_WR_item.png?aa002",
     "stats": {
@@ -530,6 +579,7 @@
     "id": "mantle_of_the_twelfth_hour",
     "name": "Mantle of the Twelfth Hour",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2550,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mantle_of_the_Twelfth_Hour_WR_item.png/80px-Mantle_of_the_Twelfth_Hour_WR_item.png?23017",
     "stats": {
@@ -547,6 +597,7 @@
     "id": "morellonomicon",
     "name": "Morellonomicon",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2550,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Morellonomicon_WR_item.png/80px-Morellonomicon_WR_item.png?50903",
     "stats": {
@@ -564,6 +615,7 @@
     "id": "fimbulwinter",
     "name": "Fimbulwinter",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Fimbulwinter_WR_item.png/80px-Fimbulwinter_WR_item.png?f24e6",
     "stats": {
@@ -581,6 +633,7 @@
     "id": "imperial_mandate",
     "name": "Imperial Mandate",
     "category": "Soporte",
+    "tier": "Mejorado",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Imperial_Mandate_WR_item.png/80px-Imperial_Mandate_WR_item.png?81e99",
     "stats": {
@@ -598,6 +651,7 @@
     "id": "oceanids_trident",
     "name": "Oceanid's Trident",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Oceanid%27s_Trident_WR_item.png/80px-Oceanid%27s_Trident_WR_item.png?3cb1f",
     "stats": {
@@ -615,6 +669,7 @@
     "id": "rod_of_ages",
     "name": "Rod of Ages",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rod_of_Ages_WR_item.png/80px-Rod_of_Ages_WR_item.png?9e13b",
     "stats": {
@@ -632,6 +687,7 @@
     "id": "winters_approach",
     "name": "Winter's Approach",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Winter%27s_Approach_WR_item.png/80px-Winter%27s_Approach_WR_item.png?aa37d",
     "stats": {
@@ -649,6 +705,7 @@
     "id": "fiendhunter_bolts",
     "name": "Fiendhunter Bolts",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Fiendhunter_Bolts_WR_item.png/80px-Fiendhunter_Bolts_WR_item.png?b6c08",
     "stats": {
@@ -666,6 +723,7 @@
     "id": "hextech_rocketbelt",
     "name": "Hextech Rocketbelt",
     "category": "Magia",
+    "tier": "Activo",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hextech_Rocketbelt_WR_item.png/80px-Hextech_Rocketbelt_WR_item.png?710e8",
     "stats": {
@@ -683,6 +741,7 @@
     "id": "navori_quickblades",
     "name": "Navori Quickblades",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Navori_Quickblades_WR_item.png/80px-Navori_Quickblades_WR_item.png?14bba",
     "stats": {
@@ -700,6 +759,7 @@
     "id": "phantom_dancer",
     "name": "Phantom Dancer",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Phantom_Dancer_WR_item.png/80px-Phantom_Dancer_WR_item.png?b55f6",
     "stats": {
@@ -717,6 +777,7 @@
     "id": "radiant_virtue",
     "name": "Radiant Virtue",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Radiant_Virtue_WR_item.png/80px-Radiant_Virtue_WR_item.png?e983e",
     "stats": {
@@ -734,6 +795,7 @@
     "id": "rapid_firecannon",
     "name": "Rapid Firecannon",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rapid_Firecannon_WR_item.png/80px-Rapid_Firecannon_WR_item.png?89c84",
     "stats": {
@@ -751,6 +813,7 @@
     "id": "runaans_hurricane",
     "name": "Runaan's Hurricane",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Runaan%27s_Hurricane_WR_item.png/80px-Runaan%27s_Hurricane_WR_item.png?13299",
     "stats": {
@@ -768,6 +831,7 @@
     "id": "dawnshroud",
     "name": "Dawnshroud",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dawnshroud_WR_item.png/80px-Dawnshroud_WR_item.png?0cdd7",
     "stats": {
@@ -785,6 +849,7 @@
     "id": "horizon_focus",
     "name": "Horizon Focus",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Horizon_Focus_WR_item.png/80px-Horizon_Focus_WR_item.png?8d61d",
     "stats": {
@@ -802,6 +867,7 @@
     "id": "malignance",
     "name": "Malignance",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Malignance_WR_item.png/80px-Malignance_WR_item.png?12eb5",
     "stats": {
@@ -816,26 +882,10 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "manamune",
-    "name": "Manamune",
-    "category": "Peleador",
-    "cost": 2700,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Manamune_WR_item.png/80px-Manamune_WR_item.png?cb644",
-    "stats": {
-      "hp": 0.0,
-      "ad": 40.0,
-      "ap": 0.0,
-      "armor": 0.0,
-      "mr": 0.0,
-      "abilityHaste": 15
-    },
-    "description": "Manamune ✎ Stats +40 attack damage +15 ability haste +500 mana Passive Unique – Awe : Grants bonus attack damage equal to 1. 5 % maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every ",
-    "apMultiplier": 0.0
-  },
-  {
     "id": "muramana",
     "name": "Muramana",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Muramana_WR_item.png/80px-Muramana_WR_item.png?fb846",
     "stats": {
@@ -853,6 +903,7 @@
     "id": "rylais_crystal_scepter",
     "name": "Rylai's Crystal Scepter",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rylai%27s_Crystal_Scepter_WR_item.png/80px-Rylai%27s_Crystal_Scepter_WR_item.png?67324",
     "stats": {
@@ -870,6 +921,7 @@
     "id": "force_of_nature",
     "name": "Force of Nature",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2750,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Force_of_Nature_WR_item.png/80px-Force_of_Nature_WR_item.png?dffec",
     "stats": {
@@ -887,6 +939,7 @@
     "id": "blackfire_torch",
     "name": "Blackfire Torch",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Blackfire_Torch_WR_item.png/80px-Blackfire_Torch_WR_item.png?69bb7",
     "stats": {
@@ -904,6 +957,7 @@
     "id": "chempunk_chainsword",
     "name": "Chempunk Chainsword",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chempunk_Chainsword_WR_item.png/80px-Chempunk_Chainsword_WR_item.png?8a5cb",
     "stats": {
@@ -921,6 +975,7 @@
     "id": "dead_mans_plate",
     "name": "Dead Man's Plate",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dead_Man%27s_Plate_WR_item.png/80px-Dead_Man%27s_Plate_WR_item.png?6bc6e",
     "stats": {
@@ -938,6 +993,7 @@
     "id": "heartsteel",
     "name": "Heartsteel",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Heartsteel_WR_item.png/80px-Heartsteel_WR_item.png?37a72",
     "stats": {
@@ -955,6 +1011,7 @@
     "id": "hollow_radiance",
     "name": "Hollow Radiance",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hollow_Radiance_WR_item.png/80px-Hollow_Radiance_WR_item.png?b9020",
     "stats": {
@@ -972,6 +1029,7 @@
     "id": "kaenic_rookern",
     "name": "Kaenic Rookern",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Kaenic_Rookern_WR_item.png/80px-Kaenic_Rookern_WR_item.png?363b0",
     "stats": {
@@ -989,6 +1047,7 @@
     "id": "lich_bane",
     "name": "Lich Bane",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Lich_Bane_WR_item.png/80px-Lich_Bane_WR_item.png?ce0ba",
     "stats": {
@@ -1006,6 +1065,7 @@
     "id": "ludens_echo",
     "name": "Luden's Echo",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Luden%27s_Echo_WR_item.png/80px-Luden%27s_Echo_WR_item.png?d1aec",
     "stats": {
@@ -1023,6 +1083,7 @@
     "id": "randuins_omen",
     "name": "Randuin's Omen",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Randuin%27s_Omen_WR_item.png/80px-Randuin%27s_Omen_WR_item.png?007a7",
     "stats": {
@@ -1040,6 +1101,7 @@
     "id": "serpents_fang",
     "name": "Serpent's Fang",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serpent%27s_Fang_WR_item.png/80px-Serpent%27s_Fang_WR_item.png?e2ad2",
     "stats": {
@@ -1057,6 +1119,7 @@
     "id": "stormsurge",
     "name": "Stormsurge",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stormsurge_WR_item.png/80px-Stormsurge_WR_item.png?ed5e8",
     "stats": {
@@ -1074,6 +1137,7 @@
     "id": "wits_end",
     "name": "Wit's End",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Wit%27s_End_WR_item.png/80px-Wit%27s_End_WR_item.png?df289",
     "stats": {
@@ -1091,6 +1155,7 @@
     "id": "thornmail",
     "name": "Thornmail",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2850,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Thornmail_WR_item.png/80px-Thornmail_WR_item.png?b771e",
     "stats": {
@@ -1108,6 +1173,7 @@
     "id": "warmogs_armor",
     "name": "Warmog's Armor",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2850,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Warmog%27s_Armor_WR_item.png/80px-Warmog%27s_Armor_WR_item.png?8b916",
     "stats": {
@@ -1125,6 +1191,7 @@
     "id": "bloodletters_curse",
     "name": "Bloodletter's Curse",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodletter%27s_Curse_WR_item.png/80px-Bloodletter%27s_Curse_WR_item.png?b0bc2",
     "stats": {
@@ -1139,9 +1206,28 @@
     "apMultiplier": 0.0
   },
   {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "category": "Peleador",
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Eclipse_WR_item.png/80px-Eclipse_WR_item.png?46936",
+    "stats": {
+      "hp": 0.0,
+      "ad": 60.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "description": "Eclipse ✎ Stats +60 attack damage +20 ability haste Passive Unique – Ever Rising Moon : Hitting an enemy champion will inflict a stack for 1. 8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will",
+    "apMultiplier": 0.0
+  },
+  {
     "id": "gargoyle_stoneplate",
     "name": "Gargoyle Stoneplate",
     "category": "Defensa",
+    "tier": "Activo",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gargoyle_Stoneplate_WR_item.png/80px-Gargoyle_Stoneplate_WR_item.png?699e2",
     "stats": {
@@ -1159,6 +1245,7 @@
     "id": "hexoptics_c44",
     "name": "Hexoptics C44",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hexoptics_C44_WR_item.png/80px-Hexoptics_C44_WR_item.png?7d7fc",
     "stats": {
@@ -1176,6 +1263,7 @@
     "id": "kraken_slayer",
     "name": "Kraken Slayer",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Kraken_Slayer_WR_item.png/80px-Kraken_Slayer_WR_item.png?a62bd",
     "stats": {
@@ -1190,9 +1278,28 @@
     "apMultiplier": 0.0
   },
   {
+    "id": "manamune",
+    "name": "Manamune",
+    "category": "Peleador",
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Manamune_WR_item.png/80px-Manamune_WR_item.png?cb644",
+    "stats": {
+      "hp": 0.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "description": "Manamune ✎ Stats +40 attack damage +15 ability haste +500 mana Passive Unique – Awe : Grants bonus attack damage equal to 1. 5 % maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every ",
+    "apMultiplier": 0.0
+  },
+  {
     "id": "nashors_tooth",
     "name": "Nashor's Tooth",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Nashor%27s_Tooth_WR_item.png/80px-Nashor%27s_Tooth_WR_item.png?5e95d",
     "stats": {
@@ -1210,6 +1317,7 @@
     "id": "statikk_shiv",
     "name": "Statikk Shiv",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Statikk_Shiv_WR_item.png/80px-Statikk_Shiv_WR_item.png?515ad",
     "stats": {
@@ -1227,6 +1335,7 @@
     "id": "sundered_sky",
     "name": "Sundered Sky",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sundered_Sky_WR_item.png/80px-Sundered_Sky_WR_item.png?720a2",
     "stats": {
@@ -1244,6 +1353,7 @@
     "id": "sunfire_aegis",
     "name": "Sunfire Aegis",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sunfire_Aegis_WR_item.png/80px-Sunfire_Aegis_WR_item.png?6936e",
     "stats": {
@@ -1261,6 +1371,7 @@
     "id": "youmuus_ghostblade",
     "name": "Youmuu's Ghostblade",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Youmuu%27s_Ghostblade_WR_item.png/80px-Youmuu%27s_Ghostblade_WR_item.png?28215",
     "stats": {
@@ -1278,6 +1389,7 @@
     "id": "archangels_staff",
     "name": "Archangel's Staff",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Archangel%27s_Staff_WR_item.png/80px-Archangel%27s_Staff_WR_item.png?02e39",
     "stats": {
@@ -1295,6 +1407,7 @@
     "id": "banshees_veil",
     "name": "Banshee's Veil",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Banshee%27s_Veil_WR_item.png/80px-Banshee%27s_Veil_WR_item.png?4cf8b",
     "stats": {
@@ -1312,6 +1425,7 @@
     "id": "black_cleaver",
     "name": "Black Cleaver",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Cleaver_WR_item.png/80px-Black_Cleaver_WR_item.png?c29a6",
     "stats": {
@@ -1329,6 +1443,7 @@
     "id": "cosmic_drive",
     "name": "Cosmic Drive",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Cosmic_Drive_WR_item.png/80px-Cosmic_Drive_WR_item.png?ea56e",
     "stats": {
@@ -1346,6 +1461,7 @@
     "id": "cryptbloom",
     "name": "Cryptbloom",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Cryptbloom_WR_item.png/80px-Cryptbloom_WR_item.png?9b410",
     "stats": {
@@ -1363,6 +1479,7 @@
     "id": "duskblade_of_draktharr",
     "name": "Duskblade of Draktharr",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Duskblade_of_Draktharr_WR_item.png/80px-Duskblade_of_Draktharr_WR_item.png?07ca6",
     "stats": {
@@ -1377,26 +1494,10 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "eclipse",
-    "name": "Eclipse",
-    "category": "Peleador",
-    "cost": 3000,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Eclipse_WR_item.png/80px-Eclipse_WR_item.png?46936",
-    "stats": {
-      "hp": 0.0,
-      "ad": 60.0,
-      "ap": 0.0,
-      "armor": 0.0,
-      "mr": 0.0,
-      "abilityHaste": 20
-    },
-    "description": "Eclipse ✎ Stats +60 attack damage +20 ability haste Passive Unique – Ever Rising Moon : Hitting an enemy champion will inflict a stack for 1. 8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will",
-    "apMultiplier": 0.0
-  },
-  {
     "id": "edge_of_night",
     "name": "Edge of Night",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Edge_of_Night_WR_item.png/80px-Edge_of_Night_WR_item.png?9e2d6",
     "stats": {
@@ -1414,6 +1515,7 @@
     "id": "essence_reaver",
     "name": "Essence Reaver",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Essence_Reaver_WR_item.png/80px-Essence_Reaver_WR_item.png?47080",
     "stats": {
@@ -1431,6 +1533,7 @@
     "id": "experimental_hexplate",
     "name": "Experimental Hexplate",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Experimental_Hexplate_WR_item.png/80px-Experimental_Hexplate_WR_item.png?a3f22",
     "stats": {
@@ -1448,6 +1551,7 @@
     "id": "guinsoos_rageblade",
     "name": "Guinsoo's Rageblade",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guinsoo%27s_Rageblade_WR_item.png/80px-Guinsoo%27s_Rageblade_WR_item.png?b3653",
     "stats": {
@@ -1465,6 +1569,7 @@
     "id": "immortal_shieldbow",
     "name": "Immortal Shieldbow",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Immortal_Shieldbow_WR_item.png/80px-Immortal_Shieldbow_WR_item.png?2c8fe",
     "stats": {
@@ -1482,6 +1587,7 @@
     "id": "liandrys_torment",
     "name": "Liandry's Torment",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Liandry%27s_Torment_WR_item.png/80px-Liandry%27s_Torment_WR_item.png?54a6e",
     "stats": {
@@ -1499,6 +1605,7 @@
     "id": "maw_of_malmortius",
     "name": "Maw of Malmortius",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Maw_of_Malmortius_WR_item.png/80px-Maw_of_Malmortius_WR_item.png?71700",
     "stats": {
@@ -1516,6 +1623,7 @@
     "id": "mortal_reminder",
     "name": "Mortal Reminder",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mortal_Reminder_WR_item.png/80px-Mortal_Reminder_WR_item.png?c041e",
     "stats": {
@@ -1533,6 +1641,7 @@
     "id": "seraphs_embrace",
     "name": "Seraph's Embrace",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Seraph%27s_Embrace_WR_item.png/80px-Seraph%27s_Embrace_WR_item.png?789e7",
     "stats": {
@@ -1550,6 +1659,7 @@
     "id": "stormrazor",
     "name": "Stormrazor",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stormrazor_WR_item.png/80px-Stormrazor_WR_item.png?e5676",
     "stats": {
@@ -1567,6 +1677,7 @@
     "id": "terminus",
     "name": "Terminus",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Terminus_WR_item.png/80px-Terminus_WR_item.png?0c61e",
     "stats": {
@@ -1584,6 +1695,7 @@
     "id": "the_collector",
     "name": "The Collector",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/The_Collector_WR_item.png/80px-The_Collector_WR_item.png?6fbb7",
     "stats": {
@@ -1598,26 +1710,10 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "titanic_hydra",
-    "name": "Titanic Hydra",
-    "category": "Peleador",
-    "cost": 3000,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Titanic_Hydra_WR_item.png/80px-Titanic_Hydra_WR_item.png?290f0",
-    "stats": {
-      "hp": 450.0,
-      "ad": 40.0,
-      "ap": 0.0,
-      "armor": 0.0,
-      "mr": 0.0,
-      "abilityHaste": 0
-    },
-    "description": "Titanic Hydra ✎ Stats +40 attack damage +450 health Passive Unique – Cleave : Your next basic attack on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health) , and 80 (+ 10% bonus health) physical damage to",
-    "apMultiplier": 0.0
-  },
-  {
     "id": "unending_despair",
     "name": "Unending Despair",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Unending_Despair_WR_item.png/80px-Unending_Despair_WR_item.png?22b2d",
     "stats": {
@@ -1635,6 +1731,7 @@
     "id": "void_staff",
     "name": "Void Staff",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Void_Staff_WR_item.png/80px-Void_Staff_WR_item.png?1bac5",
     "stats": {
@@ -1652,6 +1749,7 @@
     "id": "yun_tal_wildarrows",
     "name": "Yun Tal Wildarrows",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Yun_Tal_Wildarrows_WR_item.png/80px-Yun_Tal_Wildarrows_WR_item.png?8d0a3",
     "stats": {
@@ -1669,6 +1767,7 @@
     "id": "blade_of_the_ruined_king",
     "name": "Blade of the Ruined King",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Blade_of_the_Ruined_King_WR_item.png/80px-Blade_of_the_Ruined_King_WR_item.png?ff2ce",
     "stats": {
@@ -1686,6 +1785,7 @@
     "id": "dusk_and_dawn",
     "name": "Dusk and Dawn",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dusk_and_Dawn_WR_item.png/80px-Dusk_and_Dawn_WR_item.png?ee955",
     "stats": {
@@ -1703,6 +1803,7 @@
     "id": "galeforce",
     "name": "Galeforce",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Galeforce_WR_item.png/80px-Galeforce_WR_item.png?cc757",
     "stats": {
@@ -1720,6 +1821,7 @@
     "id": "goredrinker",
     "name": "Goredrinker",
     "category": "Peleador",
+    "tier": "Activo",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Goredrinker_WR_item.png/80px-Goredrinker_WR_item.png?c3fbf",
     "stats": {
@@ -1737,6 +1839,7 @@
     "id": "hullbreaker",
     "name": "Hullbreaker",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hullbreaker_WR_item.png/80px-Hullbreaker_WR_item.png?c0db0",
     "stats": {
@@ -1754,6 +1857,7 @@
     "id": "iceborn_gauntlet",
     "name": "Iceborn Gauntlet",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Iceborn_Gauntlet_WR_item.png/80px-Iceborn_Gauntlet_WR_item.png?8d860",
     "stats": {
@@ -1771,6 +1875,7 @@
     "id": "infinity_orb",
     "name": "Infinity Orb",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Infinity_Orb_WR_item.png/80px-Infinity_Orb_WR_item.png?446a7",
     "stats": {
@@ -1787,7 +1892,8 @@
   {
     "id": "mercurial_scimitar",
     "name": "Mercurial Scimitar",
-    "category": "Defensa",
+    "category": "Peleador",
+    "tier": "Activo",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercurial_Scimitar_WR_item.png/80px-Mercurial_Scimitar_WR_item.png?b8ded",
     "stats": {
@@ -1805,6 +1911,7 @@
     "id": "riftmaker",
     "name": "Riftmaker",
     "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Riftmaker_WR_item.png/80px-Riftmaker_WR_item.png?9e1c7",
     "stats": {
@@ -1822,6 +1929,7 @@
     "id": "seryldas_grudge",
     "name": "Serylda's Grudge",
     "category": "Asesino",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serylda%27s_Grudge_WR_item.png/80px-Serylda%27s_Grudge_WR_item.png?3bcad",
     "stats": {
@@ -1839,6 +1947,7 @@
     "id": "spear_of_shojin",
     "name": "Spear of Shojin",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spear_of_Shojin_WR_item.png/80px-Spear_of_Shojin_WR_item.png?55442",
     "stats": {
@@ -1856,6 +1965,7 @@
     "id": "stridebreaker",
     "name": "Stridebreaker",
     "category": "Peleador",
+    "tier": "Activo",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Stridebreaker_WR_item.png/80px-Stridebreaker_WR_item.png?800c9",
     "stats": {
@@ -1873,6 +1983,7 @@
     "id": "amaranths_twinguard",
     "name": "Amaranth's Twinguard",
     "category": "Defensa",
+    "tier": "Mejorado",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Amaranth%27s_Twinguard_WR_item.png/80px-Amaranth%27s_Twinguard_WR_item.png?b04b8",
     "stats": {
@@ -1890,6 +2001,7 @@
     "id": "bloodthirster",
     "name": "Bloodthirster",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodthirster_WR_item.png/80px-Bloodthirster_WR_item.png?e981e",
     "stats": {
@@ -1907,6 +2019,7 @@
     "id": "guardian_angel",
     "name": "Guardian Angel",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guardian_Angel_WR_item.png/80px-Guardian_Angel_WR_item.png?5a3eb",
     "stats": {
@@ -1924,6 +2037,7 @@
     "id": "overlords_bloodmail",
     "name": "Overlord's Bloodmail",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Overlord%27s_Bloodmail_WR_item.png/80px-Overlord%27s_Bloodmail_WR_item.png?6f151",
     "stats": {
@@ -1941,6 +2055,7 @@
     "id": "steraks_gage",
     "name": "Sterak's Gage",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sterak%27s_Gage_WR_item.png/80px-Sterak%27s_Gage_WR_item.png?ea5de",
     "stats": {
@@ -1955,9 +2070,28 @@
     "apMultiplier": 0.0
   },
   {
+    "id": "titanic_hydra",
+    "name": "Titanic Hydra",
+    "category": "Peleador",
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Titanic_Hydra_WR_item.png/80px-Titanic_Hydra_WR_item.png?290f0",
+    "stats": {
+      "hp": 450.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "description": "Titanic Hydra ✎ Stats +40 attack damage +450 health Passive Unique – Cleave : Your next basic attack on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health) , and 80 (+ 10% bonus health) physical damage to",
+    "apMultiplier": 0.0
+  },
+  {
     "id": "deaths_dance",
     "name": "Death's Dance",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Death%27s_Dance_WR_item.png/80px-Death%27s_Dance_WR_item.png?e80bb",
     "stats": {
@@ -1972,9 +2106,28 @@
     "apMultiplier": 0.0
   },
   {
+    "id": "divine_sunderer",
+    "name": "Divine Sunderer",
+    "category": "Peleador",
+    "tier": "Mejorado",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Divine_Sunderer_WR_item.png/80px-Divine_Sunderer_WR_item.png?668b1",
+    "stats": {
+      "hp": 425.0,
+      "ad": 25.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "description": "Divine Sunderer ✎ Stats +25 attack damage +25 ability haste +425 health Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to ( 10% / 7",
+    "apMultiplier": 0.0
+  },
+  {
     "id": "lord_dominiks_regards",
     "name": "Lord Dominik's Regards",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Lord_Dominik%27s_Regards_WR_item.png/80px-Lord_Dominik%27s_Regards_WR_item.png?2eee3",
     "stats": {
@@ -1992,6 +2145,7 @@
     "id": "zhonyas_hourglass",
     "name": "Zhonya's Hourglass",
     "category": "Magia",
+    "tier": "Activo",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zhonya%27s_Hourglass_WR_item.png/80px-Zhonya%27s_Hourglass_WR_item.png?bb0ff",
     "stats": {
@@ -2006,26 +2160,10 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "divine_sunderer",
-    "name": "Divine Sunderer",
-    "category": "Peleador",
-    "cost": 3330,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Divine_Sunderer_WR_item.png/80px-Divine_Sunderer_WR_item.png?668b1",
-    "stats": {
-      "hp": 425.0,
-      "ad": 25.0,
-      "ap": 0.0,
-      "armor": 0.0,
-      "mr": 0.0,
-      "abilityHaste": 25
-    },
-    "description": "Divine Sunderer ✎ Stats +25 attack damage +25 ability haste +425 health Passive Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to ( 10% / 7",
-    "apMultiplier": 0.0
-  },
-  {
     "id": "trinity_force",
     "name": "Trinity Force",
     "category": "Peleador",
+    "tier": "Mejorado",
     "cost": 3333,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Trinity_Force_WR_item.png/80px-Trinity_Force_WR_item.png?4bf9f",
     "stats": {
@@ -2043,6 +2181,7 @@
     "id": "infinity_edge",
     "name": "Infinity Edge",
     "category": "Tirador",
+    "tier": "Mejorado",
     "cost": 3400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Infinity_Edge_WR_item.png/80px-Infinity_Edge_WR_item.png?63913",
     "stats": {
@@ -2059,7 +2198,8 @@
   {
     "id": "rabadons_deathcap",
     "name": "Rabadon's Deathcap",
-    "category": "Peleador",
+    "category": "Magia",
+    "tier": "Mejorado",
     "cost": 3400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rabadon%27s_Deathcap_WR_item.png/80px-Rabadon%27s_Deathcap_WR_item.png?b97f1",
     "stats": {
