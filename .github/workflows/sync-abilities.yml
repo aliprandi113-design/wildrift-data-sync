@@ -23,7 +23,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install beautifulsoup4 playwright
+          pip install beautifulsoup4 playwright deep-translator
           playwright install chromium
 
       - name: Run abilities scraper
