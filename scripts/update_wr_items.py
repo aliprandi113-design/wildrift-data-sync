@@ -1,8 +1,8 @@
 import json
 import re
+from urllib.parse import unquote
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
-from urllib.parse import unquote
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
@@ -49,7 +49,6 @@ CATEGORY_MAP = {
     ],
 }
 
-
 def normalize_id(name: str) -> str:
     return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 
@@ -72,8 +71,6 @@ def infer_category(item_id: str, section: str, stats: dict) -> str:
 def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
     infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox") or soup.find("div", class_="infobox")
-    
-    # Si no hay infobox clásica, usamos el contenedor principal del artículo
     container = infobox if infobox else soup.find("div", class_="mw-parser-output")
     if not container:
         return None
@@ -116,7 +113,7 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict 
                 desc_parts.append(t)
 
     description = " | ".join(desc_parts[:2]) if desc_parts else text[:220]
-    clean_name = title.replace("WR:", "").strip()
+    clean_name = unquote(title).replace("WR:", "").strip()
     item_id = normalize_id(clean_name)
     category = infer_category(item_id, section, stats)
     ap_mult = 0.30 if "rabadon" in item_id else 0.0
@@ -132,23 +129,30 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict 
         "apMultiplier": ap_mult
     }
 
+def new_light_page(context):
+    page = context.new_page()
+    page.route("**/*", lambda route: route.abort() if route.request.resource_type in {"image", "stylesheet", "font", "media"} else route.continue_())
+    return page
+
 def main():
     items_output = []
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-dev-shm-usage", "--no-sandbox", "--disable-gpu"]
+        )
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
         )
-        page = context.new_page()
+        page = new_light_page(context)
 
         print(f"Conectando con {WIKI_ITEMS_URL} vía Playwright...")
         page.goto(WIKI_ITEMS_URL, wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_timeout(3000)
+        page.wait_for_timeout(2000)
 
         soup = BeautifulSoup(page.content(), "html.parser")
         print("Título de la página cargada:", soup.title.string if soup.title else "Sin título")
 
-        # Buscamos dentro del contenido principal de la Wiki
         content = soup.find("div", class_="mw-parser-output") or soup
         valid_sections = {"Upgraded items", "Boots"}
         current_section = ""
@@ -178,25 +182,31 @@ def main():
 
         print(f"Ítems válidos detectados: {len(targets)}")
 
-        for title, url, icon_url, section in targets:
+        for idx, (title, url, icon_url, section) in enumerate(targets, 1):
+            if idx % 25 == 0:
+                page.close()
+                page = new_light_page(context)
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(300)
                 item_data = parse_item_html(page.content(), title, icon_url, section)
                 if item_data:
                     items_output.append(item_data)
-                    print(f"[OK] {item_data['name']} ({item_data['category']}) - {item_data['cost']} oro")
+                    print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['category']}) - {item_data['cost']} oro")
                 else:
                     print(f"[!] Sin infobox/costo válido para {title}")
             except Exception as e:
                 print(f"[Error] Saltando {title}: {e}")
+                try:
+                    page.close()
+                except Exception:
+                    pass
+                page = new_light_page(context)
 
-            browser.close()
+        browser.close()
 
     items_output.sort(key=lambda x: (x["cost"], x["name"]))
 
     with open("items_wr.json", "w", encoding="utf-8") as f:
-
         json.dump(items_output, f, ensure_ascii=False, indent=2)
 
     print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
