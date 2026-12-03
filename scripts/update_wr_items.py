@@ -9,13 +9,46 @@ WIKI_BASE = f"https://{WIKI_HOST}"
 WIKI_ITEMS_URL = f"https://{WIKI_HOST}/en-us/WR:Item"
 
 CATEGORY_MAP = {
-    "Peleador": ["trinity", "sundered", "divine", "cleaver", "sterak", "death", "titanic", "shojin", "maw", "hullbreaker", "wit", "chempunk", "guardian", "eclipse", "stridebreaker", "spear", "overlord", "experimental", "goredrinker", "dusk_and_dawn"],
-    "Asesino": ["youmuu", "duskblade", "edge_of_night", "serpent", "serylda", "collector", "axiom", "hubris", "profane", "opportunity"],
-    "Tirador": ["infinity_edge", "bloodthirster", "magnetic", "mortal", "ruined_king", "terminus", "essence", "navori", "phantom", "runaan", "shieldbow", "manamune", "muramana", "rapid", "statikk", "stormrazor", "guinsoo", "lord_dominik", "yun_tal", "fiendhunter", "galeforce", "kraken", "hexoptics"],
-    "Magia": ["rabadon", "infinity_orb", "riftmaker", "crown", "psychic", "liandry", "luden", "morello", "lich", "nashor", "cosmic", "horizon", "rylai", "rod_of_ages", "seraph", "archangel", "banshee", "void_staff", "cryptbloom", "malignance", "blackfire", "stormsurge", "bloodletter"],
-    "Defensa": ["heartsteel", "twinguard", "sunfire", "thornmail", "force_of_nature", "frozen_heart", "dead_man", "randuin", "spirit_visage", "warmog", "iceborn", "abyssal", "dawnshroud", "mantle", "kaenic", "hollow", "unending", "radiant"],
-    "Soporte": ["harmonic", "ardent", "flowing_waters", "protector", "zeke", "imperial", "yordle_trap", "ixtal", "redemption", "mikael", "helia", "shurelya", "knight", "diadem", "whispering"],
+    "Peleador": [
+        "chempunk_chainsword", "manamune", "eclipse", "sundered_sky",
+        "experimental_hexplate", "maw_of_malmortius", "black_cleaver",
+        "wits_end", "blade_of_the_ruined_king", "dusk_and_dawn",
+        "spear_of_shojin", "hullbreaker", "death", "guardian_angel",
+        "sterak", "titanic_hydra", "divine_sunderer", "overlord",
+        "trinity_force", "stridebreaker", "goredrinker"
+    ],
+    "Asesino": [
+        "youmuu", "duskblade", "edge_of_night", "serpent", "serylda",
+        "collector", "axiom", "hubris", "profane", "opportunity"
+    ],
+    "Tirador": [
+        "infinity_edge", "bloodthirster", "magnetic", "mortal",
+        "terminus", "essence", "navori", "phantom", "runaan",
+        "shieldbow", "muramana", "rapid", "statikk", "stormrazor",
+        "guinsoo", "lord_dominik", "yun_tal", "fiendhunter",
+        "galeforce", "kraken", "hexoptics"
+    ],
+    "Magia": [
+        "rabadon", "infinity_orb", "riftmaker", "crown", "psychic",
+        "liandry", "luden", "morello", "lich", "nashor", "cosmic",
+        "horizon", "rylai", "rod_of_ages", "seraph", "archangel",
+        "banshee", "void_staff", "cryptbloom", "malignance",
+        "blackfire", "stormsurge", "bloodletter"
+    ],
+    "Defensa": [
+        "heartsteel", "twinguard", "sunfire", "thornmail", "force_of_nature",
+        "frozen_heart", "dead_man", "randuin", "spirit_visage", "warmog",
+        "iceborn", "abyssal", "dawnshroud", "mantle", "kaenic", "hollow",
+        "unending", "radiant", "fimbulwinter", "winters_approach"
+    ],
+    "Soporte": [
+        "harmonic", "ardent", "flowing_waters", "protector", "zeke",
+        "imperial", "yordle_trap", "ixtal", "redemption", "mikael",
+        "helia", "shurelya", "knight", "diadem", "whispering",
+        "black_mist_scythe", "bulwark_of_the_mountain"
+    ],
 }
+
 
 def normalize_id(name: str) -> str:
     return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
