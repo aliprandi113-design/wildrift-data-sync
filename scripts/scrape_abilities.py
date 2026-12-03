@@ -1,20 +1,17 @@
 import json
 import os
 import re
-import urllib.parse
-import urllib.request
 from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
-WIKI_API_URL = "https://leagueoflegends.com"
-WIKI_BASE_URL = "https://wiki.leagueoflegends.com"
+WIKI_BASE_URL = "https://leagueoflegends.com"
 
-HEADERS = {
-    "User-Agent": "WildRiftBuilderBot/1.0 (https://github.com; contact@wildriftbuilder.app)"
-}
-
-# Mapeo de IDs internos de tu app -> Nombre exacto de la página WR:<Nombre> en la Wiki
+# Mapeo de ID normalizado -> Nombre exacto en la Wiki (WR:<Nombre>)
 WIKI_NAME_OVERRIDES = {
     "aurelionsol": "Aurelion Sol",
+    "bard": "Bard",
+    "belveth": "Bel'Veth",
+    "chogath": "Cho'Gath",
     "drmundo": "Dr. Mundo",
     "jarvaniv": "Jarvan IV",
     "kaisa": "Kai'Sa",
@@ -27,100 +24,84 @@ WIKI_NAME_OVERRIDES = {
     "monkeyking": "Wukong",
     "nunu": "Nunu & Willump",
     "reksai": "Rek'Sai",
+    "renata": "Renata Glasc",
+    "tahmkench": "Tahm Kench",
     "twistedfate": "Twisted Fate",
     "velkoz": "Vel'Koz",
     "xinzhao": "Xin Zhao"
 }
 
-def normalize_id(name: str) -> str:
-    clean = name.lower().strip()
-    if clean in ("wukong", "monkey king", "monkeyking"):
+def normalize_id(slug: str) -> str:
+    clean = slug.lower().strip()
+    if clean in ("wukong", "monkey-king", "monkeyking"):
         return "monkeyking"
     if "nunu" in clean:
         return "nunu"
     return re.sub(r"[^a-z0-9]", "", clean)
 
-def fetch_json(params: dict) -> dict:
-    query = urllib.parse.urlencode(params)
-    url = f"{WIKI_API_URL}?{query}"
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+def load_champions_list() -> dict[str, str]:
+    """Lee los campeones desde videos_wr.json o champions.json en la raíz del repo."""
+    champs = {}
+    for filename in ("videos_wr.json", "champions.json"):
+        if os.path.exists(filename):
+            try:
+                with open(filename, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                    items = data.values() if isinstance(data, dict) else data
+                    for item in items:
+                        if isinstance(item, dict):
+                            raw_id = item.get("id") or item.get("slug") or item.get("name", "")
+                            cid = normalize_id(raw_id)
+                            if not cid:
+                                continue
+                            # Resolver nombre exacto en inglés para la Wiki
+                            if cid in WIKI_NAME_OVERRIDES:
+                                wiki_name = WIKI_NAME_OVERRIDES[cid]
+                            else:
+                                slug = item.get("slug") or cid
+                                wiki_name = " ".join(w.capitalize() for w in slug.replace("-", " ").split())
+                            champs[cid] = wiki_name
+                if champs:
+                    print(f"Lista cargada desde {filename}: {len(champs)} campeones.")
+                    return champs
+            except Exception as e:
+                print(f"Aviso leyendo {filename}: {e}")
+    return champs
 
-def get_wr_champion_titles() -> list[str]:
-    """Obtiene automáticamente todos los campeones de la categoría Wild Rift de la Wiki."""
-    titles = []
-    cmcontinue = None
-    while True:
-        params = {
-            "action": "query",
-            "list": "categorymembers",
-            "cmtitle": "Category:WR_Champion_gameplay_article",
-            "cmlimit": "500",
-            "format": "json"
-        }
-        if cmcontinue:
-            params["cmcontinue"] = cmcontinue
-        data = fetch_json(params)
-        for member in data.get("query", {}).get("categorymembers", []):
-            title = member.get("title", "")
-            if title.startswith("WR:"):
-                titles.append(title.replace("WR:", "", 1))
-        cmcontinue = data.get("continue", {}).get("cmcontinue")
-        if not cmcontinue:
-            break
-    return sorted(set(titles))
-
-def parse_champion_abilities(wiki_champ_name: str) -> list[dict]:
-    """Extrae Pasiva (P), Q (1), W (2), E (3) y R (4) desde la API de MediaWiki."""
-    params = {
-        "action": "parse",
-        "page": f"WR:{wiki_champ_name}",
-        "prop": "text",
-        "format": "json"
-    }
-    data = fetch_json(params)
-    html_content = data.get("parse", {}).get("text", {}).get("*", "")
-    if not html_content:
-        return []
-
-    soup = BeautifulSoup(html_content, "html.parser")
+def parse_abilities_from_html(html_text: str) -> list[dict]:
+    soup = BeautifulSoup(html_text, "html.parser")
     abilities = []
     slots = ["P", "Q", "W", "E", "R"]
 
-    # En la Wiki de LoL cada habilidad de Wild Rift vive dentro de bloques con clase 'skill'
+    # En la Wiki de LoL cada habilidad de Wild Rift vive en div.skill
     skill_blocks = soup.find_all("div", class_=re.compile(r"\bskill\b"))
-    
+
     for idx, block in enumerate(skill_blocks[:5]):
         slot = slots[idx] if idx < len(slots) else str(idx)
 
         # 1. Nombre de la habilidad
-        name_el = block.find(["span", "div"], class_=re.compile(r"skill_header|mw-headline"))
-        if not name_el:
-            # Buscar encabezado cercano
-            header = block.find(["h3", "h4"])
-            ability_name = header.get_text(" ", strip=True).replace("✎", "").strip() if header else f"Habilidad {slot}"
-        else:
-            # Tomar el texto principal del título sin el texto de cooldown
-            raw_title = name_el.get_text(" ", strip=True)
+        header_el = block.find(["span", "div"], class_=re.compile(r"skill_header|mw-headline"))
+        if header_el:
+            raw_title = header_el.get_text(" ", strip=True)
             ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:", raw_title)[0].replace("✎", "").strip()
+        else:
+            h_tag = block.find(["h3", "h4"])
+            ability_name = h_tag.get_text(" ", strip=True).replace("✎", "").strip() if h_tag else f"Ability {slot}"
 
         # 2. Icono de la habilidad en alta resolución
         icon_url = ""
         img_tag = block.find("img", alt=re.compile(r"_WR\.png|icon", re.I)) or block.find("img")
         if img_tag and img_tag.get("src"):
             src = img_tag["src"]
-            # Convertir miniatura /thumb/.../64px-Nombre.png a imagen original limpia
             if "/thumb/" in src:
                 src = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", src)
             icon_url = src if src.startswith("http") else f"{WIKI_BASE_URL}{src}"
 
-        # 3. Enfriamiento / Costo / Escalado
+        # 3. Enfriamiento y escalado
         block_text = block.get_text(" ", strip=True)
         cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9\s./–-]+(?:\([^)]+\))?)", block_text)
         cooldown = cd_match.group(1).strip() if cd_match else ""
 
-        # Extraer ratios de escalado como (+ 75 / 80 / 85 / 90% AD) o (+ 60% AP)
         scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", block_text, re.I)
         scaling_str = " • ".join(dict.fromkeys(s.strip() for s in scalings[:2]))
 
@@ -149,27 +130,44 @@ def parse_champion_abilities(wiki_champ_name: str) -> list[dict]:
     return abilities
 
 def run_abilities_scraper():
-    print("Obteniendo lista de campeones de Wild Rift desde la Wiki...")
-    champ_names = get_wr_champion_titles()
-    print(f"Campeones detectados en la Wiki: {len(champ_names)}")
+    champs = load_champions_list()
+    if not champs:
+        print("Error: No se encontró videos_wr.json ni champions.json.")
+        return
 
     abilities_db = {}
 
-    for wiki_name in champ_names:
-        cid = normalize_id(wiki_name)
-        try:
-            abilities = parse_champion_abilities(wiki_name)
-            if abilities:
-                abilities_db[cid] = {
-                    "id": cid,
-                    "name": wiki_name,
-                    "abilities": abilities
-                }
-                print(f"[OK] {wiki_name} ({cid}) -> {len(abilities)} habilidades")
-            else:
-                print(f"[!] Sin habilidades extraídas para {wiki_name} ({cid})")
-        except Exception as e:
-            print(f"[Error] {wiki_name} ({cid}): {e}")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            viewport={"width": 1280, "height": 800}
+        )
+        page = context.new_page()
+
+        for cid in sorted(champs.keys()):
+            wiki_name = champs[cid]
+            wiki_slug = wiki_name.replace(" ", "_")
+            url = f"{WIKI_BASE_URL}/en-us/WR:{wiki_slug}"
+
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(1200)
+
+                abilities = parse_abilities_from_html(page.content())
+                if abilities:
+                    abilities_db[cid] = {
+                        "id": cid,
+                        "name": wiki_name,
+                        "abilities": abilities
+                    }
+                    print(f"[OK] {wiki_name} ({cid}) -> {len(abilities)} habilidades")
+                else:
+                    print(f"[!] Sin habilidades en {url}")
+            except Exception as e:
+                print(f"[Error] {wiki_name} ({cid}): {e}")
+
+        browser.close()
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
