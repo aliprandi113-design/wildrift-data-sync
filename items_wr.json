@@ -17,8 +17,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "amaranth27s_twinguard",
-    "name": "Amaranth%27s Twinguard",
+    "id": "amaranths_twinguard",
+    "name": "Amaranth's Twinguard",
     "category": "Defensa",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Amaranth%27s_Twinguard_WR_item.png/80px-Amaranth%27s_Twinguard_WR_item.png?b04b8",
@@ -34,8 +34,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "archangel27s_staff",
-    "name": "Archangel%27s Staff",
+    "id": "archangels_staff",
+    "name": "Archangel's Staff",
     "category": "Magia",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Archangel%27s_Staff_WR_item.png/80px-Archangel%27s_Staff_WR_item.png?02e39",
@@ -68,8 +68,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "banshee27s_veil",
-    "name": "Banshee%27s Veil",
+    "id": "banshees_veil",
+    "name": "Banshee's Veil",
     "category": "Magia",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Banshee%27s_Veil_WR_item.png/80px-Banshee%27s_Veil_WR_item.png?4cf8b",
@@ -153,8 +153,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "bloodletter27s_curse",
-    "name": "Bloodletter%27s Curse",
+    "id": "bloodletters_curse",
+    "name": "Bloodletter's Curse",
     "category": "Magia",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodletter%27s_Curse_WR_item.png/80px-Bloodletter%27s_Curse_WR_item.png?b0bc2",
@@ -272,8 +272,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "dead_man27s_plate",
-    "name": "Dead Man%27s Plate",
+    "id": "dead_mans_plate",
+    "name": "Dead Man's Plate",
     "category": "Defensa",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dead_Man%27s_Plate_WR_item.png/80px-Dead_Man%27s_Plate_WR_item.png?6bc6e",
@@ -289,8 +289,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "death27s_dance",
-    "name": "Death%27s Dance",
+    "id": "deaths_dance",
+    "name": "Death's Dance",
     "category": "Peleador",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Death%27s_Dance_WR_item.png/80px-Death%27s_Dance_WR_item.png?e80bb",
@@ -595,8 +595,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "guinsoo27s_rageblade",
-    "name": "Guinsoo%27s Rageblade",
+    "id": "guinsoos_rageblade",
+    "name": "Guinsoo's Rageblade",
     "category": "Tirador",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guinsoo%27s_Rageblade_WR_item.png/80px-Guinsoo%27s_Rageblade_WR_item.png?b3653",
@@ -833,8 +833,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "knight27s_vow",
-    "name": "Knight%27s Vow",
+    "id": "knights_vow",
+    "name": "Knight's Vow",
     "category": "Soporte",
     "cost": 2450,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Knight%27s_Vow_WR_item.png/80px-Knight%27s_Vow_WR_item.png?62ca3",
@@ -867,8 +867,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "liandry27s_torment",
-    "name": "Liandry%27s Torment",
+    "id": "liandrys_torment",
+    "name": "Liandry's Torment",
     "category": "Magia",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Liandry%27s_Torment_WR_item.png/80px-Liandry%27s_Torment_WR_item.png?54a6e",
@@ -918,8 +918,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "lord_dominik27s_regards",
-    "name": "Lord Dominik%27s Regards",
+    "id": "lord_dominiks_regards",
+    "name": "Lord Dominik's Regards",
     "category": "Tirador",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Lord_Dominik%27s_Regards_WR_item.png/80px-Lord_Dominik%27s_Regards_WR_item.png?2eee3",
@@ -935,8 +935,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "luden27s_echo",
-    "name": "Luden%27s Echo",
+    "id": "ludens_echo",
+    "name": "Luden's Echo",
     "category": "Magia",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Luden%27s_Echo_WR_item.png/80px-Luden%27s_Echo_WR_item.png?d1aec",
@@ -1037,8 +1037,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "mikael27s_blessing",
-    "name": "Mikael%27s Blessing",
+    "id": "mikaels_blessing",
+    "name": "Mikael's Blessing",
     "category": "Soporte",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mikael%27s_Blessing_WR_item.png/80px-Mikael%27s_Blessing_WR_item.png?29e14",
@@ -1105,8 +1105,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "nashor27s_tooth",
-    "name": "Nashor%27s Tooth",
+    "id": "nashors_tooth",
+    "name": "Nashor's Tooth",
     "category": "Magia",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Nashor%27s_Tooth_WR_item.png/80px-Nashor%27s_Tooth_WR_item.png?5e95d",
@@ -1139,8 +1139,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "oceanid27s_trident",
-    "name": "Oceanid%27s Trident",
+    "id": "oceanids_trident",
+    "name": "Oceanid's Trident",
     "category": "Magia",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Oceanid%27s_Trident_WR_item.png/80px-Oceanid%27s_Trident_WR_item.png?3cb1f",
@@ -1156,8 +1156,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "overlord27s_bloodmail",
-    "name": "Overlord%27s Bloodmail",
+    "id": "overlords_bloodmail",
+    "name": "Overlord's Bloodmail",
     "category": "Peleador",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Overlord%27s_Bloodmail_WR_item.png/80px-Overlord%27s_Bloodmail_WR_item.png?6f151",
@@ -1190,8 +1190,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "rabadon27s_deathcap",
-    "name": "Rabadon%27s Deathcap",
+    "id": "rabadons_deathcap",
+    "name": "Rabadon's Deathcap",
     "category": "Peleador",
     "cost": 3400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rabadon%27s_Deathcap_WR_item.png/80px-Rabadon%27s_Deathcap_WR_item.png?b97f1",
@@ -1224,8 +1224,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "randuin27s_omen",
-    "name": "Randuin%27s Omen",
+    "id": "randuins_omen",
+    "name": "Randuin's Omen",
     "category": "Defensa",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Randuin%27s_Omen_WR_item.png/80px-Randuin%27s_Omen_WR_item.png?007a7",
@@ -1309,8 +1309,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "runaan27s_hurricane",
-    "name": "Runaan%27s Hurricane",
+    "id": "runaans_hurricane",
+    "name": "Runaan's Hurricane",
     "category": "Tirador",
     "cost": 2650,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Runaan%27s_Hurricane_WR_item.png/80px-Runaan%27s_Hurricane_WR_item.png?13299",
@@ -1326,8 +1326,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "rylai27s_crystal_scepter",
-    "name": "Rylai%27s Crystal Scepter",
+    "id": "rylais_crystal_scepter",
+    "name": "Rylai's Crystal Scepter",
     "category": "Magia",
     "cost": 2700,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rylai%27s_Crystal_Scepter_WR_item.png/80px-Rylai%27s_Crystal_Scepter_WR_item.png?67324",
@@ -1343,8 +1343,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "seraph27s_embrace",
-    "name": "Seraph%27s Embrace",
+    "id": "seraphs_embrace",
+    "name": "Seraph's Embrace",
     "category": "Magia",
     "cost": 3000,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Seraph%27s_Embrace_WR_item.png/80px-Seraph%27s_Embrace_WR_item.png?789e7",
@@ -1360,8 +1360,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "serpent27s_fang",
-    "name": "Serpent%27s Fang",
+    "id": "serpents_fang",
+    "name": "Serpent's Fang",
     "category": "Asesino",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serpent%27s_Fang_WR_item.png/80px-Serpent%27s_Fang_WR_item.png?e2ad2",
@@ -1377,8 +1377,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "serylda27s_grudge",
-    "name": "Serylda%27s Grudge",
+    "id": "seryldas_grudge",
+    "name": "Serylda's Grudge",
     "category": "Asesino",
     "cost": 3100,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Serylda%27s_Grudge_WR_item.png/80px-Serylda%27s_Grudge_WR_item.png?3bcad",
@@ -1394,8 +1394,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "shurelya27s_battlesong",
-    "name": "Shurelya%27s Battlesong",
+    "id": "shurelyas_battlesong",
+    "name": "Shurelya's Battlesong",
     "category": "Soporte",
     "cost": 2500,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Shurelya%27s_Battlesong_WR_item.png/80px-Shurelya%27s_Battlesong_WR_item.png?cb9d1",
@@ -1462,8 +1462,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "sterak27s_gage",
-    "name": "Sterak%27s Gage",
+    "id": "steraks_gage",
+    "name": "Sterak's Gage",
     "category": "Peleador",
     "cost": 3200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sterak%27s_Gage_WR_item.png/80px-Sterak%27s_Gage_WR_item.png?ea5de",
@@ -1683,8 +1683,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "warmog27s_armor",
-    "name": "Warmog%27s Armor",
+    "id": "warmogs_armor",
+    "name": "Warmog's Armor",
     "category": "Defensa",
     "cost": 2850,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Warmog%27s_Armor_WR_item.png/80px-Warmog%27s_Armor_WR_item.png?8b916",
@@ -1717,8 +1717,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "winter27s_approach",
-    "name": "Winter%27s Approach",
+    "id": "winters_approach",
+    "name": "Winter's Approach",
     "category": "Defensa",
     "cost": 2600,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Winter%27s_Approach_WR_item.png/80px-Winter%27s_Approach_WR_item.png?aa37d",
@@ -1734,8 +1734,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "wit27s_end",
-    "name": "Wit%27s End",
+    "id": "wits_end",
+    "name": "Wit's End",
     "category": "Peleador",
     "cost": 2800,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Wit%27s_End_WR_item.png/80px-Wit%27s_End_WR_item.png?df289",
@@ -1768,8 +1768,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "youmuu27s_ghostblade",
-    "name": "Youmuu%27s Ghostblade",
+    "id": "youmuus_ghostblade",
+    "name": "Youmuu's Ghostblade",
     "category": "Asesino",
     "cost": 2900,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Youmuu%27s_Ghostblade_WR_item.png/80px-Youmuu%27s_Ghostblade_WR_item.png?28215",
@@ -1802,8 +1802,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "zeke27s_convergence",
-    "name": "Zeke%27s Convergence",
+    "id": "zekes_convergence",
+    "name": "Zeke's Convergence",
     "category": "Soporte",
     "cost": 2400,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zeke%27s_Convergence_WR_item.png/80px-Zeke%27s_Convergence_WR_item.png?92652",
@@ -1819,8 +1819,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "zhonya27s_hourglass",
-    "name": "Zhonya%27s Hourglass",
+    "id": "zhonyas_hourglass",
+    "name": "Zhonya's Hourglass",
     "category": "Magia",
     "cost": 3300,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zhonya%27s_Hourglass_WR_item.png/80px-Zhonya%27s_Hourglass_WR_item.png?bb0ff",
@@ -1870,8 +1870,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "berserker27s_greaves",
-    "name": "Berserker%27s Greaves",
+    "id": "berserkers_greaves",
+    "name": "Berserker's Greaves",
     "category": "Botas",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Berserker%27s_Greaves_WR_item.png/80px-Berserker%27s_Greaves_WR_item.png?0215a",
@@ -2023,8 +2023,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "mercury27s_treads",
-    "name": "Mercury%27s Treads",
+    "id": "mercurys_treads",
+    "name": "Mercury's Treads",
     "category": "Botas",
     "cost": 1200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercury%27s_Treads_WR_item.png/80px-Mercury%27s_Treads_WR_item.png?58c0e",
@@ -2057,8 +2057,8 @@
     "apMultiplier": 0.0
   },
   {
-    "id": "spellslinger27s_shoes",
-    "name": "Spellslinger%27s Shoes",
+    "id": "spellslingers_shoes",
+    "name": "Spellslinger's Shoes",
     "category": "Botas",
     "cost": 2200,
     "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spellslinger%27s_Shoes_WR_item.png/80px-Spellslinger%27s_Shoes_WR_item.png?277e6",
