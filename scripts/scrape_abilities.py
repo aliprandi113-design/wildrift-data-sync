@@ -70,58 +70,72 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
     abilities = []
     slots = ["P", "Q", "W", "E", "R"]
 
-    skill_blocks = soup.find_all("div", class_=re.compile(r"\bskill\b"))
+    # Filtrar únicamente los bloques principales de habilidades (ignorando sub-habilidades anidadas)
+    all_skills = soup.find_all("div", class_=re.compile(r"\bskill\b"))
+    skill_blocks = [b for b in all_skills if not b.find_parent("div", class_=re.compile(r"\bskill\b"))]
 
     for idx, block in enumerate(skill_blocks[:5]):
         slot = slots[idx] if idx < len(slots) else str(idx)
 
-        # 1. Nombre limpio (extraído únicamente del encabezado principal)
-        header_box = block.find("div", class_=re.compile(r"skill_header")) or block
-        title_node = header_box.find(["span", "b", "h3", "h4"], class_=re.compile(r"mw-headline|skill_name")) or header_box.find(["b", "strong"])
-        if title_node:
-            ability_name = title_node.get_text(" ", strip=True).replace("✎", "").strip()
-        else:
-            raw_h = header_box.get_text(" ", strip=True)
-            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", raw_h)[0].replace("✎", "").strip()
-
-        # 2. Icono real de la habilidad (buscando imagen >= 48px o que termine en _WR.png)
+        # 1. Ícono principal (en la Wiki SIEMPRE es el de 64px, nunca los de 20px del texto)
         icon_url = ""
         for img in block.find_all("img"):
             src = img.get("src", "")
-            width = int(img.get("width", "0") or 0)
-            if width >= 48 or "_WR.png" in src:
-                if "/thumb/" in src:
-                    src = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", src)
+            width_attr = str(img.get("width", ""))
+            if "64px-" in src or width_attr == "64":
                 icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
                 break
+        # Fallback si alguna habilidad especial usa otro tamaño grande
+        if not icon_url:
+            for img in block.find_all("img"):
+                src = img.get("src", "")
+                if "_WR.png" in src and "20px-" not in src and "15px-" not in src and "16px-" not in src:
+                    icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
+                    break
 
-        # 3. Enfriamiento y escalado
+        # 2. Nombre limpio de la habilidad
+        ability_name = ""
+        header_el = block.find(["div", "span"], class_=re.compile(r"skill_header"))
+        if header_el:
+            # Eliminar bloques de cooldown/cost/range dentro del header antes de leer el nombre
+            header_copy = BeautifulSoup(str(header_el), "html.parser")
+            for stat_box in header_copy.find_all(["div", "span"], class_=re.compile(r"skill_stats|ability-info")):
+                stat_box.decompose()
+            raw_title = header_copy.get_text(" ", strip=True)
+            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|CAST TIME:", raw_title)[0].replace("✎", "").strip()
+
+        if not ability_name:
+            first_line = block.get_text("\n", strip=True).split("\n")[0]
+            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", first_line)[0].replace("✎", "").strip()
+
+        # 3. Enfriamiento y escalado limpio
         full_text = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
-        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9\s./–-]+(?:\([^)]+\))?)", full_text)
+        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9]+(?:\s*/\s*[0-9]+|\s*–\s*[0-9]+)?(?:\s*\([^)]+\))?)", full_text)
         cooldown = cd_match.group(1).strip() if cd_match else ""
 
         scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", full_text, re.I)
         scaling_str = " • ".join(dict.fromkeys(s.strip() for s in scalings[:2]))
 
-        # 4. Descripción completa (tomando todos los párrafos y bloques de texto del cuerpo de la habilidad)
-        body_lines = []
-        for el in block.find_all(["p", "li", "div"], recursive=True):
-            # Ignorar contenedores padre y metadatos técnicos
-            if el.find(["p", "div"]):
+        # 4. Descripción limpia (solo efecto y daños, sin repetir cooldown ni texto técnico)
+        clean_lines = []
+        for p in block.find_all("p"):
+            # Ignorar párrafos dentro de secciones de detalles técnicos o notas
+            if p.find_parent(class_=re.compile(r"skill_info|tabber|navbox|mw-collapsible")):
                 continue
-            cls = " ".join(el.get("class", []))
-            if any(skip in cls for skip in ("skill_header", "skill_info", "tabber", "navbox")):
-                continue
-            txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+            # Limpiar espacios antes de comas/puntos generados por iconos inline
+            txt = re.sub(r"\s+([,.])", r"\1", txt)
+            txt = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", txt)
             if (
-                len(txt) > 15
+                len(txt) > 12
                 and txt != ability_name
-                and not txt.startswith(("COOLDOWN:", "STATIC COOLDOWN:", "CAST TIME:", "RANGE:", "WIDTH:", "SPEED:", "EFFECT RADIUS:", "Targeting input", "NOTICE TO API USERS"))
+                and txt != cooldown
+                and not txt.startswith(("NOTICE TO API USERS", "Targeting input", "Affects", "Damage classification", "Counters"))
             ):
-                if txt not in body_lines:
-                    body_lines.append(txt)
+                if txt not in clean_lines:
+                    clean_lines.append(txt)
 
-        description = "\n".join(body_lines)
+        description = "\n".join(clean_lines)
         if cooldown:
             description = f"Enfriamiento: {cooldown}s\n{description}".strip()
 
