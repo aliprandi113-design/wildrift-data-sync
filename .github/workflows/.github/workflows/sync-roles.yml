@@ -1,0 +1,37 @@
+name: Sync Wild Rift Roles & Lanes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-roles:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install beautifulsoup4 playwright
+          playwright install chromium
+
+      - name: Run roles scraper
+        run: python scripts/scrape_roles.py
+
+      - name: Commit and push roles_wr.json
+        run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add roles_wr.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update roles_wr.json" && git push)
