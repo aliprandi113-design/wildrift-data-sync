@@ -2,6 +2,7 @@ import json
 import os
 import re
 from bs4 import BeautifulSoup
+from deep_translator import GoogleTranslator
 from playwright.sync_api import sync_playwright
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
@@ -30,6 +31,33 @@ WIKI_NAME_OVERRIDES = {
     "velkoz": "Vel'Koz",
     "xinzhao": "Xin Zhao"
 }
+
+translator = GoogleTranslator(source="en", target="es")
+
+def translate_to_es(text: str) -> str:
+    if not text or not text.strip():
+        return ""
+    try:
+        translated = translator.translate(text)
+        # Normalizar términos clave para que coincidan con el resaltado de colores de la app
+        replacements = [
+            (r"\bdaño físico\b", "daño físico (AD)"),
+            (r"\bdaño mágico\b", "daño mágico (AP)"),
+            (r"\bdaño verdadero\b", "daño verdadero"),
+            (r"\bvida máxima\b", "vida máxima (HP)"),
+            (r"\bvida adicional\b", "vida adicional (HP)"),
+            (r"\barmadura\b", "armadura (ARM)"),
+            (r"\bresistencia mágica\b", "resistencia mágica (RM)"),
+            (r"\bInnate:", "Pasiva:"),
+            (r"\bActive:", "Activa:"),
+            (r"\bPassive:", "Pasiva:")
+        ]
+        result = translated
+        for pat, rep in replacements:
+            result = re.sub(pat, rep, result, flags=re.I)
+        return result
+    except Exception:
+        return text
 
 def normalize_id(slug: str) -> str:
     clean = slug.lower().strip()
@@ -70,14 +98,13 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
     abilities = []
     slots = ["P", "Q", "W", "E", "R"]
 
-    # Filtrar únicamente los bloques principales de habilidades (ignorando sub-habilidades anidadas)
     all_skills = soup.find_all("div", class_=re.compile(r"\bskill\b"))
     skill_blocks = [b for b in all_skills if not b.find_parent("div", class_=re.compile(r"\bskill\b"))]
 
     for idx, block in enumerate(skill_blocks[:5]):
         slot = slots[idx] if idx < len(slots) else str(idx)
 
-        # 1. Ícono principal (en la Wiki SIEMPRE es el de 64px, nunca los de 20px del texto)
+        # 1. Ícono principal 64px de la habilidad
         icon_url = ""
         for img in block.find_all("img"):
             src = img.get("src", "")
@@ -85,30 +112,28 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
             if "64px-" in src or width_attr == "64":
                 icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
                 break
-        # Fallback si alguna habilidad especial usa otro tamaño grande
         if not icon_url:
             for img in block.find_all("img"):
                 src = img.get("src", "")
-                if "_WR.png" in src and "20px-" not in src and "15px-" not in src and "16px-" not in src:
+                if "_WR.png" in src and not any(sz in src for sz in ("20px-", "15px-", "16px-")):
                     icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
                     break
 
         # 2. Nombre limpio de la habilidad
-        ability_name = ""
+        ability_name_en = ""
         header_el = block.find(["div", "span"], class_=re.compile(r"skill_header"))
         if header_el:
-            # Eliminar bloques de cooldown/cost/range dentro del header antes de leer el nombre
             header_copy = BeautifulSoup(str(header_el), "html.parser")
             for stat_box in header_copy.find_all(["div", "span"], class_=re.compile(r"skill_stats|ability-info")):
                 stat_box.decompose()
             raw_title = header_copy.get_text(" ", strip=True)
-            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|CAST TIME:", raw_title)[0].replace("✎", "").strip()
+            ability_name_en = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|CAST TIME:", raw_title)[0].replace("✎", "").strip()
 
-        if not ability_name:
+        if not ability_name_en:
             first_line = block.get_text("\n", strip=True).split("\n")[0]
-            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", first_line)[0].replace("✎", "").strip()
+            ability_name_en = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", first_line)[0].replace("✎", "").strip()
 
-        # 3. Enfriamiento y escalado limpio
+        # 3. Enfriamiento y escalado
         full_text = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
         cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9]+(?:\s*/\s*[0-9]+|\s*–\s*[0-9]+)?(?:\s*\([^)]+\))?)", full_text)
         cooldown = cd_match.group(1).strip() if cd_match else ""
@@ -116,38 +141,39 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
         scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", full_text, re.I)
         scaling_str = " • ".join(dict.fromkeys(s.strip() for s in scalings[:2]))
 
-        # 4. Descripción limpia (solo efecto y daños, sin repetir cooldown ni texto técnico)
+        # 4. Descripción limpia en inglés -> traducida a español
         clean_lines = []
         for p in block.find_all("p"):
-            # Ignorar párrafos dentro de secciones de detalles técnicos o notas
             if p.find_parent(class_=re.compile(r"skill_info|tabber|navbox|mw-collapsible")):
                 continue
             txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-            # Limpiar espacios antes de comas/puntos generados por iconos inline
             txt = re.sub(r"\s+([,.])", r"\1", txt)
             txt = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", txt)
             if (
                 len(txt) > 12
-                and txt != ability_name
+                and txt != ability_name_en
                 and txt != cooldown
                 and not txt.startswith(("NOTICE TO API USERS", "Targeting input", "Affects", "Damage classification", "Counters"))
             ):
                 if txt not in clean_lines:
                     clean_lines.append(txt)
 
-        description = "\n".join(clean_lines)
+        desc_en = "\n".join(clean_lines)
+        name_es = translate_to_es(ability_name_en) if ability_name_en else f"Habilidad {slot}"
+        desc_es = translate_to_es(desc_en)
+
         if cooldown:
-            description = f"Enfriamiento: {cooldown}s\n{description}".strip()
+            desc_es = f"Enfriamiento: {cooldown}s\n{desc_es}".strip()
 
         abilities.append({
             "slot": slot,
             "key": slot,
-            "name": ability_name,
+            "name": name_es,
             "iconUrl": icon_url,
             "iconFile": icon_url.split("/")[-1] if icon_url else "",
             "cooldown": cooldown,
             "scaling": scaling_str,
-            "description": description
+            "description": desc_es
         })
 
     return abilities
@@ -179,7 +205,7 @@ def run_abilities_scraper():
                         "name": wiki_name,
                         "abilities": abilities
                     }
-                    print(f"[OK] {wiki_name} ({cid}) -> {len(abilities)} habilidades")
+                    print(f"[OK] {wiki_name} ({cid}) -> {len(abilities)} habilidades traducidas")
             except Exception as e:
                 print(f"[Error] {wiki_name} ({cid}): {e}")
 
