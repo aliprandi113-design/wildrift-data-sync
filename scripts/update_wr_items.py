@@ -7,9 +7,9 @@ WIKI_BASE = "https://wiki.leagueoflegends.com"
 WIKI_ITEMS_URL = "https://leagueoflegends.com/en-us/WR:Item"
 
 CATEGORY_MAP = {
-    "Peleador": ["trinity", "sundered", "divine", "cleaver", "sterak", "death", "titanic", "shojin", "maw", "hullbreaker", "wit", "chempunk", "guardian", "eclipse", "stridebreaker", "spear", "overlord", "experimental", "goredrinker"],
+    "Peleador": ["trinity", "sundered", "divine", "cleaver", "sterak", "death", "titanic", "shojin", "maw", "hullbreaker", "wit", "chempunk", "guardian", "eclipse", "stridebreaker", "spear", "overlord", "experimental", "goredrinker", "dusk_and_dawn"],
     "Asesino": ["youmuu", "duskblade", "edge_of_night", "serpent", "serylda", "collector", "axiom", "hubris", "profane", "opportunity"],
-    "Tirador": ["infinity_edge", "bloodthirster", "magnetic", "mortal", "ruined_king", "terminus", "essence", "navori", "phantom", "runaan", "shieldbow", "manamune", "muramana", "rapid", "statikk", "stormrazor", "guinsoo", "lord_dominik", "yun_tal", "fiendhunter", "galeforce", "kraken"],
+    "Tirador": ["infinity_edge", "bloodthirster", "magnetic", "mortal", "ruined_king", "terminus", "essence", "navori", "phantom", "runaan", "shieldbow", "manamune", "muramana", "rapid", "statikk", "stormrazor", "guinsoo", "lord_dominik", "yun_tal", "fiendhunter", "galeforce", "kraken", "hexoptics"],
     "Magia": ["rabadon", "infinity_orb", "riftmaker", "crown", "psychic", "liandry", "luden", "morello", "lich", "nashor", "cosmic", "horizon", "rylai", "rod_of_ages", "seraph", "archangel", "banshee", "void_staff", "cryptbloom", "malignance", "blackfire", "stormsurge", "bloodletter"],
     "Defensa": ["heartsteel", "twinguard", "sunfire", "thornmail", "force_of_nature", "frozen_heart", "dead_man", "randuin", "spirit_visage", "warmog", "iceborn", "abyssal", "dawnshroud", "mantle", "kaenic", "hollow", "unending", "radiant"],
     "Soporte": ["harmonic", "ardent", "flowing_waters", "protector", "zeke", "imperial", "yordle_trap", "ixtal", "redemption", "mikael", "helia", "shurelya", "knight", "diadem", "whispering"],
@@ -36,18 +36,21 @@ def infer_category(item_id: str, section: str, stats: dict) -> str:
 
 def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
-    infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox")
-    if not infobox:
+    infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox") or soup.find("div", class_="infobox")
+    
+    # Si no hay infobox clásica, usamos el contenedor principal del artículo
+    container = infobox if infobox else soup.find("div", class_="mw-parser-output")
+    if not container:
         return None
 
-    text = infobox.get_text(" ", strip=True)
+    text = container.get_text(" ", strip=True)
 
     cost = 0
-    cost_match = re.search(r"(?:Cost|Buy|Gold)[^\d]*(\d{3,4})", text, re.IGNORECASE)
+    cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", text, re.IGNORECASE)
     if cost_match:
         cost = int(cost_match.group(1))
     else:
-        nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text) if 400 <= int(n) <= 3800]
+        nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text[:600]) if 400 <= int(n) <= 3800]
         if nums:
             cost = nums[0]
 
@@ -71,9 +74,9 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict 
     }
 
     desc_parts = []
-    for p in infobox.find_all(["div", "p", "li"]):
+    for p in container.find_all(["div", "p", "li", "td"]):
         t = p.get_text(" ", strip=True)
-        if any(k in t for k in ["Passive", "Active", "UNIQUE"]) and len(t) > 15:
+        if any(k in t for k in ["Passive", "Active", "UNIQUE"]) and 20 < len(t) < 400:
             if t not in desc_parts:
                 desc_parts.append(t)
 
@@ -108,36 +111,42 @@ def main():
         page.wait_for_timeout(3000)
 
         soup = BeautifulSoup(page.content(), "html.parser")
+        print("Título de la página cargada:", soup.title.string if soup.title else "Sin título")
+
+        # Buscamos dentro del contenido principal de la Wiki
+        content = soup.find("div", class_="mw-parser-output") or soup
         valid_sections = {"Upgraded items", "Boots"}
         current_section = ""
         targets = []
         seen_urls = set()
 
-        for el in soup.find_all(["h2", "h3", "dt", "p", "a"]):
-            if el.name in ("h2", "h3", "dt", "p"):
-                txt = el.get_text(strip=True)
-                if txt in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
-                    current_section = txt
-            elif el.name == "a" and current_section in valid_sections:
+        for el in content.descendants:
+            if getattr(el, "name", None) in ("h2", "h3", "dt", "p", "b", "strong", "div"):
+                txt = el.get_text(" ", strip=True)
+                for sec in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
+                    if txt.startswith(sec):
+                        current_section = sec
+            elif getattr(el, "name", None) == "a" and current_section in valid_sections:
                 href = el.get("href", "")
-                title = el.get("title", "")
                 img = el.find("img")
-                if href.startswith("/en-us/WR:") and title and img and href not in seen_urls:
+                if "/WR:" in href and img and href not in seen_urls:
                     if "Boots_of_Speed" in href:
                         continue
                     seen_urls.add(href)
+                    title = el.get("title") or href.split("/WR:")[-1].replace("_", " ")
+                    full_url = href if href.startswith("http") else WIKI_BASE + href
                     icon_src = img.get("data-src") or img.get("src") or ""
                     if icon_src.startswith("/"):
                         icon_src = WIKI_BASE + icon_src
                     icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
-                    targets.append((title, WIKI_BASE + href, icon_src, current_section))
+                    targets.append((title, full_url, icon_src, current_section))
 
         print(f"Ítems válidos detectados: {len(targets)}")
 
         for title, url, icon_url, section in targets:
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(400)
+                page.wait_for_timeout(300)
                 item_data = parse_item_html(page.content(), title, icon_url, section)
                 if item_data:
                     items_output.append(item_data)
