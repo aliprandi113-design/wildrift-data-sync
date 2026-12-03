@@ -1,13 +1,11 @@
 import json
 import re
-import time
-import requests
 from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
-WIKI_API = "https://leagueoflegends.com"
-HEADERS = {"User-Agent": "WildRiftBuilderBot/1.0"}
+WIKI_BASE = "https://wiki.leagueoflegends.com"
+WIKI_ITEMS_URL = "https://leagueoflegends.com/en-us/WR:Item"
 
-# Traducciones de nombres y categorías principales al español
 CATEGORY_MAP = {
     "Peleador": ["trinity", "sundered", "divine", "cleaver", "sterak", "death", "titanic", "shojin", "maw", "hullbreaker", "wit", "chempunk", "guardian", "eclipse", "stridebreaker", "spear", "overlord", "experimental", "goredrinker"],
     "Asesino": ["youmuu", "duskblade", "edge_of_night", "serpent", "serylda", "collector", "axiom", "hubris", "profane", "opportunity"],
@@ -28,7 +26,6 @@ def infer_category(item_id: str, section: str, stats: dict) -> str:
     for cat, keywords in CATEGORY_MAP.items():
         if any(k in item_id for k in keywords):
             return cat
-    # Inferencia por estadísticas si es un ítem nuevo
     if stats["ap"] > 0 and stats["hp"] < 350:
         return "Magia"
     if stats["armor"] > 0 or stats["mr"] > 0 or stats["hp"] >= 350:
@@ -37,137 +34,125 @@ def infer_category(item_id: str, section: str, stats: dict) -> str:
         return "Peleador"
     return "Peleador"
 
-def parse_item_page(title: str, icon_url: str, section: str) -> dict | None:
-    params = {
-        "action": "parse",
-        "page": title,
-        "prop": "text",
-        "format": "json"
-    }
-    try:
-        res = requests.get(WIKI_API, params=params, headers=HEADERS, timeout=15).json()
-        html = res.get("parse", {}).get("text", {}).get("*", "")
-        if not html:
-            return None
-
-        soup = BeautifulSoup(html, "html.parser")
-        infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox")
-        if not infobox:
-            return None
-
-        text = infobox.get_text(" ", strip=True)
-
-        # Extraer costo en oro
-        cost = 0
-        cost_match = re.search(r"(?:Cost|Buy|Gold)[^\d]*(\d{3,4})", text, re.IGNORECASE)
-        if not cost_match:
-            # Buscar números típicos de costo en WR (500 a 3600)
-            nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text) if 400 <= int(n) <= 3800]
-            if nums:
-                cost = nums[0]
-        else:
-            cost = int(cost_match.group(1))
-
-        if cost == 0:
-            return None
-
-        # Extraer estadísticas principales
-        def find_stat(patterns):
-            for pat in patterns:
-                m = re.search(pat, text, re.IGNORECASE)
-                if m:
-                    return float(m.group(1))
-            return 0.0
-
-        stats = {
-            "hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
-            "ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
-            "ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
-            "armor": find_stat([r"\+(\d+)\s*Armor"]),
-            "mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
-            "abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
-        }
-
-        # Extraer pasiva / activa
-        desc_parts = []
-        for p in infobox.find_all(["div", "p", "li"]):
-            t = p.get_text(" ", strip=True)
-            if any(k in t for k in ["Passive", "Active", "UNIQUE", "Pasiva", "Activa"]) and len(t) > 15:
-                if t not in desc_parts:
-                    desc_parts.append(t)
-
-        description = " | ".join(desc_parts[:2]) if desc_parts else text[:220]
-        clean_name = title.replace("WR:", "").strip()
-        item_id = normalize_id(clean_name)
-        category = infer_category(item_id, section, stats)
-        ap_mult = 0.30 if "rabadon" in item_id else 0.0
-
-        return {
-            "id": item_id,
-            "name": clean_name,
-            "category": category,
-            "cost": cost,
-            "iconId": icon_url,
-            "stats": stats,
-            "description": description,
-            "apMultiplier": ap_mult
-        }
-    except Exception as e:
-        print(f"[Error] {title}: {e}")
+def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict | None:
+    soup = BeautifulSoup(html, "html.parser")
+    infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox")
+    if not infobox:
         return None
 
-def main():
-    print("Obteniendo lista maestra de ítems desde League of Legends Wiki (WR:Item)...")
-    params = {
-        "action": "parse",
-        "page": "WR:Item",
-        "prop": "text",
-        "format": "json"
+    text = infobox.get_text(" ", strip=True)
+
+    cost = 0
+    cost_match = re.search(r"(?:Cost|Buy|Gold)[^\d]*(\d{3,4})", text, re.IGNORECASE)
+    if cost_match:
+        cost = int(cost_match.group(1))
+    else:
+        nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text) if 400 <= int(n) <= 3800]
+        if nums:
+            cost = nums[0]
+
+    if cost == 0:
+        return None
+
+    def find_stat(patterns):
+        for pat in patterns:
+            m = re.search(pat, text, re.IGNORECASE)
+            if m:
+                return float(m.group(1))
+        return 0.0
+
+    stats = {
+        "hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
+        "ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
+        "ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
+        "armor": find_stat([r"\+(\d+)\s*Armor"]),
+        "mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
+        "abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
     }
-    res = requests.get(WIKI_API, params=params, headers=HEADERS, timeout=20).json()
-    html = res["parse"]["text"]["*"]
-    soup = BeautifulSoup(html, "html.parser")
 
-    # Solo procesamos ítems actuales (Upgraded, Boots) e ignoramos Removed / Special Game Mode
-    valid_sections = {"Upgraded items", "Boots"}
-    current_section = ""
-    targets = []
-    seen_titles = set()
+    desc_parts = []
+    for p in infobox.find_all(["div", "p", "li"]):
+        t = p.get_text(" ", strip=True)
+        if any(k in t for k in ["Passive", "Active", "UNIQUE"]) and len(t) > 15:
+            if t not in desc_parts:
+                desc_parts.append(t)
 
-    for el in soup.find_all(["h2", "h3", "dt", "p", "a"]):
-        if el.name in ("h2", "h3", "dt", "p"):
-            txt = el.get_text(strip=True)
-            if txt in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
-                current_section = txt
-        elif el.name == "a" and current_section in valid_sections:
-            href = el.get("href", "")
-            title = el.get("title", "")
-            img = el.find("img")
-            if href.startswith("/en-us/WR:") and title and img and title not in seen_titles:
-                if "Boots_of_Speed" in href:
-                    continue
-                seen_titles.add(title)
-                icon_src = img.get("data-src") or img.get("src") or ""
-                if icon_src.startswith("/"):
-                    icon_src = "https://leagueoflegends.com" + icon_src
-                # Obtener imagen en resolución limpia (sin /thumb/ si es posible o 80px)
-                icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
-                targets.append((title, icon_src, current_section))
+    description = " | ".join(desc_parts[:2]) if desc_parts else text[:220]
+    clean_name = title.replace("WR:", "").strip()
+    item_id = normalize_id(clean_name)
+    category = infer_category(item_id, section, stats)
+    ap_mult = 0.30 if "rabadon" in item_id else 0.0
 
-    print(f"Ítems válidos detectados para procesar: {len(targets)}")
+    return {
+        "id": item_id,
+        "name": clean_name,
+        "category": category,
+        "cost": cost,
+        "iconId": icon_url,
+        "stats": stats,
+        "description": description,
+        "apMultiplier": ap_mult
+    }
+
+def main():
     items_output = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
 
-    for title, icon_url, section in targets:
-        item_data = parse_item_page(title, icon_url, section)
-        if item_data:
-            items_output.append(item_data)
-            print(f"[OK] {item_data['name']} ({item_data['category']}) - {item_data['cost']} oro")
-        time.sleep(0.15)  # Pausa cortesía para no saturar la Wiki
+        print(f"Conectando con {WIKI_ITEMS_URL} vía Playwright...")
+        page.goto(WIKI_ITEMS_URL, wait_until="domcontentloaded", timeout=45000)
+        page.wait_for_timeout(3000)
+
+        soup = BeautifulSoup(page.content(), "html.parser")
+        valid_sections = {"Upgraded items", "Boots"}
+        current_section = ""
+        targets = []
+        seen_urls = set()
+
+        for el in soup.find_all(["h2", "h3", "dt", "p", "a"]):
+            if el.name in ("h2", "h3", "dt", "p"):
+                txt = el.get_text(strip=True)
+                if txt in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
+                    current_section = txt
+            elif el.name == "a" and current_section in valid_sections:
+                href = el.get("href", "")
+                title = el.get("title", "")
+                img = el.find("img")
+                if href.startswith("/en-us/WR:") and title and img and href not in seen_urls:
+                    if "Boots_of_Speed" in href:
+                        continue
+                    seen_urls.add(href)
+                    icon_src = img.get("data-src") or img.get("src") or ""
+                    if icon_src.startswith("/"):
+                        icon_src = WIKI_BASE + icon_src
+                    icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
+                    targets.append((title, WIKI_BASE + href, icon_src, current_section))
+
+        print(f"Ítems válidos detectados: {len(targets)}")
+
+        for title, url, icon_url, section in targets:
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(400)
+                item_data = parse_item_html(page.content(), title, icon_url, section)
+                if item_data:
+                    items_output.append(item_data)
+                    print(f"[OK] {item_data['name']} ({item_data['category']}) - {item_data['cost']} oro")
+                else:
+                    print(f"[!] Sin infobox/costo válido para {title}")
+            except Exception as e:
+                print(f"[Error] Saltando {title}: {e}")
+
+        browser.close()
 
     with open("items_wr.json", "w", encoding="utf-8") as f:
         json.dump(items_output, f, ensure_ascii=False, indent=2)
 
-    print(f"Finalizado: {len(items_output)} ítems guardados en items_wr.json")
+    print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
 
 if __name__ == "__main__":
     main()
