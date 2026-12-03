@@ -8,14 +8,42 @@ WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
 WIKI_ITEMS_URL = f"https://{WIKI_HOST}/en-us/WR:Item"
 
+ACTIVE_IDS = {
+    "quicksilver_sash", "stridebreaker", "goredrinker", "mercurial_scimitar",
+    "zhonyas_hourglass", "hextech_rocketbelt", "locket_of_the_iron_solari",
+    "gargoyle_stoneplate", "redemption", "shurelyas_battlesong"
+}
+
+COST_OVERRIDES = {
+    "quicksilver_sash": 1100,
+    "manamune": 2900,
+    "eclipse": 2900,
+    "sundered_sky": 2900,
+    "blade_of_the_ruined_king": 3100,
+    "dusk_and_dawn": 3100,
+    "spear_of_shojin": 3100,
+    "hullbreaker": 3100,
+    "stridebreaker": 3100,
+    "goredrinker": 3100,
+    "mercurial_scimitar": 3100,
+    "overlords_bloodmail": 3200,
+    "guardian_angel": 3200,
+    "steraks_gage": 3200,
+    "titanic_hydra": 3200,
+    "divine_sunderer": 3300,
+    "deaths_dance": 3300,
+    "trinity_force": 3333,
+}
+
 CATEGORY_MAP = {
     "Peleador": [
+        "quicksilver_sash", "stridebreaker", "goredrinker", "mercurial_scimitar",
         "chempunk_chainsword", "manamune", "eclipse", "sundered_sky",
         "experimental_hexplate", "maw_of_malmortius", "black_cleaver",
         "wits_end", "blade_of_the_ruined_king", "dusk_and_dawn",
-        "spear_of_shojin", "hullbreaker", "death", "guardian_angel",
-        "sterak", "titanic_hydra", "divine_sunderer", "overlord",
-        "trinity_force", "stridebreaker", "goredrinker"
+        "spear_of_shojin", "hullbreaker", "deaths_dance", "guardian_angel",
+        "steraks_gage", "titanic_hydra", "divine_sunderer", "overlords_bloodmail",
+        "trinity_force"
     ],
     "Asesino": [
         "youmuu", "duskblade", "edge_of_night", "serpent", "serylda",
@@ -33,19 +61,22 @@ CATEGORY_MAP = {
         "liandry", "luden", "morello", "lich", "nashor", "cosmic",
         "horizon", "rylai", "rod_of_ages", "seraph", "archangel",
         "banshee", "void_staff", "cryptbloom", "malignance",
-        "blackfire", "stormsurge", "bloodletter"
+        "blackfire", "stormsurge", "bloodletter", "zhonyas_hourglass",
+        "hextech_rocketbelt"
     ],
     "Defensa": [
         "heartsteel", "twinguard", "sunfire", "thornmail", "force_of_nature",
         "frozen_heart", "dead_man", "randuin", "spirit_visage", "warmog",
         "iceborn", "abyssal", "dawnshroud", "mantle", "kaenic", "hollow",
-        "unending", "radiant", "fimbulwinter", "winters_approach"
+        "unending", "radiant", "fimbulwinter", "winters_approach",
+        "gargoyle_stoneplate"
     ],
     "Soporte": [
         "harmonic", "ardent", "flowing_waters", "protector", "zeke",
         "imperial", "yordle_trap", "ixtal", "redemption", "mikael",
         "helia", "shurelya", "knight", "diadem", "whispering",
-        "black_mist_scythe", "bulwark_of_the_mountain"
+        "black_mist_scythe", "bulwark_of_the_mountain",
+        "locket_of_the_iron_solari"
     ],
 }
 
@@ -66,7 +97,7 @@ def infer_category(item_id: str, section: str, stats: dict) -> str:
         return "Defensa"
     if stats["ad"] > 0:
         return "Peleador"
-    return "Peleador"
+    return "Otros"
 
 def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
@@ -76,15 +107,20 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict 
         return None
 
     text = container.get_text(" ", strip=True)
+    clean_name = unquote(title).replace("WR:", "").strip()
+    item_id = normalize_id(clean_name)
 
-    cost = 0
-    cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", text, re.IGNORECASE)
-    if cost_match:
-        cost = int(cost_match.group(1))
+    if item_id in COST_OVERRIDES:
+        cost = COST_OVERRIDES[item_id]
     else:
-        nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text[:600]) if 400 <= int(n) <= 3800]
-        if nums:
-            cost = nums[0]
+        cost = 0
+        cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", text, re.IGNORECASE)
+        if cost_match:
+            cost = int(cost_match.group(1))
+        else:
+            nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text[:600]) if 400 <= int(n) <= 3800]
+            if nums:
+                cost = nums[0]
 
     if cost == 0:
         return None
@@ -113,15 +149,15 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str) -> dict 
                 desc_parts.append(t)
 
     description = " | ".join(desc_parts[:2]) if desc_parts else text[:220]
-    clean_name = unquote(title).replace("WR:", "").strip()
-    item_id = normalize_id(clean_name)
     category = infer_category(item_id, section, stats)
+    tier = "Activo" if item_id in ACTIVE_IDS else "Mejorado"
     ap_mult = 0.30 if "rabadon" in item_id else 0.0
 
     return {
         "id": item_id,
         "name": clean_name,
         "category": category,
+        "tier": tier,
         "cost": cost,
         "iconId": icon_url,
         "stats": stats,
@@ -154,7 +190,7 @@ def main():
         print("Título de la página cargada:", soup.title.string if soup.title else "Sin título")
 
         content = soup.find("div", class_="mw-parser-output") or soup
-        valid_sections = {"Upgraded items", "Boots"}
+        valid_sections = {"Mid tier items", "Upgraded items", "Boots"}
         current_section = ""
         targets = []
         seen_urls = set()
@@ -170,6 +206,8 @@ def main():
                 img = el.find("img")
                 if "/WR:" in href and img and href not in seen_urls:
                     if "Boots_of_Speed" in href:
+                        continue
+                    if current_section == "Mid tier items" and "Quicksilver_Sash" not in href:
                         continue
                     seen_urls.add(href)
                     title = unquote(el.get("title") or href.split("/WR:")[-1].replace("_", " "))
@@ -191,7 +229,7 @@ def main():
                 item_data = parse_item_html(page.content(), title, icon_url, section)
                 if item_data:
                     items_output.append(item_data)
-                    print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['category']}) - {item_data['cost']} oro")
+                    print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['category']} - {item_data['tier']}) - {item_data['cost']} oro")
                 else:
                     print(f"[!] Sin infobox/costo válido para {title}")
             except Exception as e:
@@ -207,9 +245,7 @@ def main():
     items_output.sort(key=lambda x: (x["cost"], x["name"]))
 
     with open("items_wr.json", "w", encoding="utf-8") as f:
-        json.dump(items_output, f, ensure_ascii=False, indent=2)
-
-    print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
-
-if __name__ == "__main__":
-    main()
+json.dump(items_output, f, ensure_ascii=False, indent=2)
+print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
+if name == "main":
+main()
