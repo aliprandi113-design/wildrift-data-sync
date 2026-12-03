@@ -4,6 +4,9 @@ import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
+RIOT_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
+RIOT_CHAMPIONS_URL = f"https://{RIOT_HOST}/es-mx/champions/"
+
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
 
@@ -39,33 +42,33 @@ def normalize_id(slug: str) -> str:
         return "nunu"
     return re.sub(r"[^a-z0-9]", "", clean)
 
-def translate_wiki_role(raw_role: str) -> str:
-    r = raw_role.lower()
-    if "juggernaut" in r or "diver" in r or "fighter" in r or "skirmisher" in r:
+def map_role(raw: str) -> str:
+    r = raw.lower()
+    if any(k in r for k in ("luchador", "fighter", "juggernaut", "diver", "skirmisher")):
         return "Luchador"
-    if "tank" in r or "vanguard" in r or "warden" in r:
+    if any(k in r for k in ("tanque", "tank", "vanguard", "warden")):
         return "Tanque"
-    if "assassin" in r:
+    if any(k in r for k in ("asesino", "assassin")):
         return "Asesino"
-    if "mage" in r or "battlemage" in r or "burst" in r or "artillery" in r:
+    if any(k in r for k in ("mago", "mage", "battlemage", "burst", "artillery")):
         return "Mago"
-    if "marksman" in r:
+    if any(k in r for k in ("tirador", "marksman")):
         return "Tirador"
-    if "support" in r or "enchanter" in r or "catcher" in r:
+    if any(k in r for k in ("soporte", "support", "enchanter", "catcher")):
         return "Soporte"
-    return raw_role
+    return ""
 
-def translate_wiki_lane(raw_lane: str) -> str:
-    l = raw_lane.lower()
-    if "baron" in l or "solo" in l or "top" in l:
+def map_lane(raw: str) -> str:
+    l = raw.lower()
+    if any(k in l for k in ("baron", "barón", "solo", "top")):
         return "Carril Barón"
-    if "jungle" in l:
+    if any(k in l for k in ("jungl", "jungle")):
         return "Jungla"
-    if "mid" in l:
+    if any(k in l for k in ("mid", "centr", "medi")):
         return "Carril Central"
-    if "dragon" in l or "duo" in l or "bot" in l:
+    if any(k in l for k in ("duo", "dúo", "drag", "bot")):
         return "Carril Dúo"
-    if "support" in l:
+    if any(k in l for k in ("soport", "support")):
         return "Soporte"
     return ""
 
@@ -95,6 +98,42 @@ def load_champions_list() -> dict[str, str]:
                 pass
     return champs
 
+def parse_wiki_infobox(html_text: str) -> tuple[list[str], list[str]]:
+    soup = BeautifulSoup(html_text, "html.parser")
+    roles_found = []
+    lanes_found = []
+
+    # Buscar en toda tabla o bloque lateral de datos donde aparezca Position o Class
+    for row in soup.find_all(["tr", "div"]):
+        cells = row.find_all(["th", "td", "div"], recursive=False)
+        if len(cells) < 2:
+            continue
+        label = cells[0].get_text(" ", strip=True).lower()
+        val_cell = cells[1]
+
+        if "position" in label or "lane" in label:
+            # Revisar texto y atributos title/alt de enlaces e iconos de posición
+            candidates = [el.get_text(" ", strip=True) for el in val_cell.find_all(["a", "span"])]
+            candidates += [el.get("title", "") for el in val_cell.find_all(["a", "img"])]
+            candidates += [val_cell.get_text(" ", strip=True)]
+            for cand in candidates:
+                for part in re.split(r"[,/•|\n]", cand):
+                    ml = map_lane(part)
+                    if ml and ml not in lanes_found:
+                        lanes_found.append(ml)
+
+        elif "class" in label or "role" in label:
+            candidates = [el.get_text(" ", strip=True) for el in val_cell.find_all(["a", "span"])]
+            candidates += [el.get("title", "") for el in val_cell.find_all(["a", "img"])]
+            candidates += [val_cell.get_text(" ", strip=True)]
+            for cand in candidates:
+                for part in re.split(r"[,/•|\n]", cand):
+                    mr = map_role(part)
+                    if mr and mr not in roles_found:
+                        roles_found.append(mr)
+
+    return roles_found, lanes_found
+
 def run_roles_scraper():
     champs = load_champions_list()
     if not champs:
@@ -111,50 +150,79 @@ def run_roles_scraper():
         )
         page = context.new_page()
 
+        # 1. Intentar extraer primero desde __NEXT_DATA__ de la web oficial de Wild Rift (es-mx)
+        try:
+            print(f"Consultando datos oficiales en {RIOT_CHAMPIONS_URL}...")
+            page.goto(RIOT_CHAMPIONS_URL, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(2000)
+            soup_riot = BeautifulSoup(page.content(), "html.parser")
+            next_script = soup_riot.find("script", id="__NEXT_DATA__")
+            if next_script and next_script.string:
+                raw_str = next_script.string
+                # Buscar objetos de campeones en el JSON de Riot
+                data = json.loads(raw_str)
+                def walk_json(obj):
+                    if isinstance(obj, dict):
+                        slug = obj.get("slug") or obj.get("url", "")
+                        if isinstance(slug, str) and "/champions/" in slug:
+                            slug = slug.rstrip("/").split("/")[-1]
+                        if slug and normalize_id(slug) in champs:
+                            cid = normalize_id(slug)
+                            r_list = []
+                            l_list = []
+                            for key in ("roles", "role", "tags", "classes"):
+                                val = obj.get(key)
+                                items = val if isinstance(val, list) else [val]
+                                for it in items:
+                                    txt = it.get("name", "") if isinstance(it, dict) else str(it or "")
+                                    mr = map_role(txt)
+                                    if mr and mr not in r_list:
+                                        r_list.append(mr)
+                            for key in ("lanes", "lane", "positions", "position"):
+                                val = obj.get(key)
+                                items = val if isinstance(val, list) else [val]
+                                for it in items:
+                                    txt = it.get("name", "") if isinstance(it, dict) else str(it or "")
+                                    ml = map_lane(txt)
+                                    if ml and ml not in l_list:
+                                        l_list.append(ml)
+                            if r_list or l_list:
+                                entry = roles_db.setdefault(cid, {"id": cid, "name": champs[cid], "roles": [], "lanes": []})
+                                for r in r_list:
+                                    if r not in entry["roles"]: entry["roles"].append(r)
+                                for l in l_list:
+                                    if l not in entry["lanes"]: entry["lanes"].append(l)
+                        for v in obj.values():
+                            walk_json(v)
+                    elif isinstance(obj, list):
+                        for v in obj:
+                            walk_json(v)
+                walk_json(data)
+        except Exception as e:
+            print(f"Aviso leyendo web oficial: {e}")
+
+        # 2. Completar cualquier campeón faltante desde la Wiki oficial de Wild Rift
         for cid in sorted(champs.keys()):
+            if cid in roles_db and roles_db[cid]["roles"] and roles_db[cid]["lanes"]:
+                print(f"[OK - Oficial] {champs[cid]} ({cid}) -> Roles: {roles_db[cid]['roles']} | Carriles: {roles_db[cid]['lanes']}")
+                continue
+
             wiki_name = champs[cid]
             url = f"{WIKI_BASE}/en-us/WR:{wiki_name.replace(' ', '_')}"
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(1000)
-                soup = BeautifulSoup(page.content(), "html.parser")
+                r_wiki, l_wiki = parse_wiki_infobox(page.content())
+                entry = roles_db.setdefault(cid, {"id": cid, "name": wiki_name, "roles": [], "lanes": []})
+                for r in r_wiki:
+                    if r not in entry["roles"]: entry["roles"].append(r)
+                for l in l_wiki:
+                    if l not in entry["lanes"]: entry["lanes"].append(l)
 
-                roles_found = []
-                lanes_found = []
-
-                for row in soup.find_all(["div", "tr"], class_=re.compile(r"pi-item|infobox")):
-                    label_el = row.find(["h3", "th", "div"], class_=re.compile(r"pi-data-label"))
-                    val_el = row.find(["div", "td"], class_=re.compile(r"pi-data-value"))
-                    if not label_el or not val_el:
-                        continue
-                    label = label_el.get_text(" ", strip=True).lower()
-
-                    if "class" in label:
-                        for a in val_el.find_all("a"):
-                            txt = a.get_text(strip=True)
-                            if txt:
-                                tr = translate_wiki_role(txt)
-                                if tr and tr not in roles_found:
-                                    roles_found.append(tr)
-
-                    elif "position" in label:
-                        for a in val_el.find_all("a"):
-                            txt = a.get_text(strip=True)
-                            if txt:
-                                tl = translate_wiki_lane(txt)
-                                if tl and tl not in lanes_found:
-                                    lanes_found.append(tl)
-
-                if roles_found or lanes_found:
-                    roles_db[cid] = {
-                        "id": cid,
-                        "name": wiki_name,
-                        "roles": roles_found,
-                        "lanes": lanes_found
-                    }
-                    print(f"[OK] {wiki_name} ({cid}) -> Roles: {roles_found} | Carriles: {lanes_found}")
+                if entry["roles"] or entry["lanes"]:
+                    print(f"[OK - Wiki] {wiki_name} ({cid}) -> Roles: {entry['roles']} | Carriles: {entry['lanes']}")
                 else:
-                    print(f"[!] Sin datos de rol/carril para {wiki_name} ({cid})")
+                print(f"[!] Sin datos para {wiki_name} ({cid})")
             except Exception as e:
                 print(f"[Error] {wiki_name} ({cid}): {e}")
 
