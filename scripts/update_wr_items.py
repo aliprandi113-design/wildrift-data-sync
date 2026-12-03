@@ -2,6 +2,7 @@ import json
 import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
+from urllib.parse import unquote
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
@@ -134,7 +135,7 @@ def main():
                     if "Boots_of_Speed" in href:
                         continue
                     seen_urls.add(href)
-                    title = el.get("title") or href.split("/WR:")[-1].replace("_", " ")
+                    title = unquote(el.get("title") or href.split("/WR:")[-1].replace("_", " "))
                     full_url = href if href.startswith("http") else WIKI_BASE + href
                     icon_src = img.get("data-src") or img.get("src") or ""
                     if icon_src.startswith("/"):
