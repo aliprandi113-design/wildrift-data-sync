@@ -4,7 +4,8 @@ import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-WIKI_BASE_URL = "https://leagueoflegends.com"
+WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
+WIKI_BASE = f"https://{WIKI_HOST}"
 
 # Mapeo de ID normalizado -> Nombre exacto en la Wiki (WR:<Nombre>)
 WIKI_NAME_OVERRIDES = {
@@ -54,7 +55,6 @@ def load_champions_list() -> dict[str, str]:
                             cid = normalize_id(raw_id)
                             if not cid:
                                 continue
-                            # Resolver nombre exacto en inglés para la Wiki
                             if cid in WIKI_NAME_OVERRIDES:
                                 wiki_name = WIKI_NAME_OVERRIDES[cid]
                             else:
@@ -73,7 +73,6 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
     abilities = []
     slots = ["P", "Q", "W", "E", "R"]
 
-    # En la Wiki de LoL cada habilidad de Wild Rift vive en div.skill
     skill_blocks = soup.find_all("div", class_=re.compile(r"\bskill\b"))
 
     for idx, block in enumerate(skill_blocks[:5]):
@@ -95,7 +94,7 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
             src = img_tag["src"]
             if "/thumb/" in src:
                 src = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", src)
-            icon_url = src if src.startswith("http") else f"{WIKI_BASE_URL}{src}"
+            icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
 
         # 3. Enfriamiento y escalado
         block_text = block.get_text(" ", strip=True)
@@ -148,7 +147,7 @@ def run_abilities_scraper():
         for cid in sorted(champs.keys()):
             wiki_name = champs[cid]
             wiki_slug = wiki_name.replace(" ", "_")
-            url = f"{WIKI_BASE_URL}/en-us/WR:{wiki_slug}"
+            url = f"{WIKI_BASE}/en-us/WR:{wiki_slug}"
 
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
