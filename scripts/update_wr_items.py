@@ -3,8 +3,9 @@ import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-WIKI_BASE = "https://wiki.leagueoflegends.com"
-WIKI_ITEMS_URL = "https://leagueoflegends.com/en-us/WR:Item"
+WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
+WIKI_BASE = f"https://{WIKI_HOST}"
+WIKI_ITEMS_URL = f"https://{WIKI_HOST}/en-us/WR:Item"
 
 CATEGORY_MAP = {
     "Peleador": ["trinity", "sundered", "divine", "cleaver", "sterak", "death", "titanic", "shojin", "maw", "hullbreaker", "wit", "chempunk", "guardian", "eclipse", "stridebreaker", "spear", "overlord", "experimental", "goredrinker", "dusk_and_dawn"],
