@@ -219,10 +219,10 @@ def run_roles_scraper():
                 for l in l_wiki:
                     if l not in entry["lanes"]: entry["lanes"].append(l)
 
-                if entry["roles"] or entry["lanes"]:
+                 if entry["roles"] or entry["lanes"]:
                     print(f"[OK - Wiki] {wiki_name} ({cid}) -> Roles: {entry['roles']} | Carriles: {entry['lanes']}")
                 else:
-                print(f"[!] Sin datos para {wiki_name} ({cid})")
+                    print(f"[!] Sin datos para {wiki_name} ({cid})")
             except Exception as e:
                 print(f"[Error] {wiki_name} ({cid}): {e}")
 
@@ -235,3 +235,4 @@ def run_roles_scraper():
 
 if __name__ == "__main__":
     run_roles_scraper()
+
