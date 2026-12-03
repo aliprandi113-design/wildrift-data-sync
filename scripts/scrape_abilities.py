@@ -7,7 +7,6 @@ from playwright.sync_api import sync_playwright
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
 
-# Mapeo de ID normalizado -> Nombre exacto en la Wiki (WR:<Nombre>)
 WIKI_NAME_OVERRIDES = {
     "aurelionsol": "Aurelion Sol",
     "bard": "Bard",
@@ -41,7 +40,6 @@ def normalize_id(slug: str) -> str:
     return re.sub(r"[^a-z0-9]", "", clean)
 
 def load_champions_list() -> dict[str, str]:
-    """Lee los campeones desde videos_wr.json o champions.json en la raíz del repo."""
     champs = {}
     for filename in ("videos_wr.json", "champions.json"):
         if os.path.exists(filename):
@@ -62,7 +60,6 @@ def load_champions_list() -> dict[str, str]:
                                 wiki_name = " ".join(w.capitalize() for w in slug.replace("-", " ").split())
                             champs[cid] = wiki_name
                 if champs:
-                    print(f"Lista cargada desde {filename}: {len(champs)} campeones.")
                     return champs
             except Exception as e:
                 print(f"Aviso leyendo {filename}: {e}")
@@ -78,40 +75,53 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
     for idx, block in enumerate(skill_blocks[:5]):
         slot = slots[idx] if idx < len(slots) else str(idx)
 
-        # 1. Nombre de la habilidad
-        header_el = block.find(["span", "div"], class_=re.compile(r"skill_header|mw-headline"))
-        if header_el:
-            raw_title = header_el.get_text(" ", strip=True)
-            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:", raw_title)[0].replace("✎", "").strip()
+        # 1. Nombre limpio (extraído únicamente del encabezado principal)
+        header_box = block.find("div", class_=re.compile(r"skill_header")) or block
+        title_node = header_box.find(["span", "b", "h3", "h4"], class_=re.compile(r"mw-headline|skill_name")) or header_box.find(["b", "strong"])
+        if title_node:
+            ability_name = title_node.get_text(" ", strip=True).replace("✎", "").strip()
         else:
-            h_tag = block.find(["h3", "h4"])
-            ability_name = h_tag.get_text(" ", strip=True).replace("✎", "").strip() if h_tag else f"Ability {slot}"
+            raw_h = header_box.get_text(" ", strip=True)
+            ability_name = re.split(r"COOLDOWN:|STATIC COOLDOWN:|COST:|RANGE:|Innate:|Active:|Passive:", raw_h)[0].replace("✎", "").strip()
 
-        # 2. Icono de la habilidad en alta resolución
+        # 2. Icono real de la habilidad (buscando imagen >= 48px o que termine en _WR.png)
         icon_url = ""
-        img_tag = block.find("img", alt=re.compile(r"_WR\.png|icon", re.I)) or block.find("img")
-        if img_tag and img_tag.get("src"):
-            src = img_tag["src"]
-            if "/thumb/" in src:
-                src = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", src)
-            icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
+        for img in block.find_all("img"):
+            src = img.get("src", "")
+            width = int(img.get("width", "0") or 0)
+            if width >= 48 or "_WR.png" in src:
+                if "/thumb/" in src:
+                    src = re.sub(r"/thumb/([^/]+/[^/]+/[^/]+)/\d+px-[^/]+$", r"/\1", src)
+                icon_url = src if src.startswith("http") else f"{WIKI_BASE}{src}"
+                break
 
         # 3. Enfriamiento y escalado
-        block_text = block.get_text(" ", strip=True)
-        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9\s./–-]+(?:\([^)]+\))?)", block_text)
+        full_text = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
+        cd_match = re.search(r"(?:STATIC )?COOLDOWN:\s*([0-9\s./–-]+(?:\([^)]+\))?)", full_text)
         cooldown = cd_match.group(1).strip() if cd_match else ""
 
-        scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", block_text, re.I)
+        scalings = re.findall(r"\(\+\s*[^)]*(?:AD|AP|HP|ARM|MR|bonus health|maximum health)[^)]*\)", full_text, re.I)
         scaling_str = " • ".join(dict.fromkeys(s.strip() for s in scalings[:2]))
 
-        # 4. Descripción limpia
-        paragraphs = []
-        for p in block.find_all("p"):
-            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-            if txt and not txt.startswith("NOTICE TO API USERS"):
-                paragraphs.append(txt)
-        description = "\n".join(paragraphs)
+        # 4. Descripción completa (tomando todos los párrafos y bloques de texto del cuerpo de la habilidad)
+        body_lines = []
+        for el in block.find_all(["p", "li", "div"], recursive=True):
+            # Ignorar contenedores padre y metadatos técnicos
+            if el.find(["p", "div"]):
+                continue
+            cls = " ".join(el.get("class", []))
+            if any(skip in cls for skip in ("skill_header", "skill_info", "tabber", "navbox")):
+                continue
+            txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+            if (
+                len(txt) > 15
+                and txt != ability_name
+                and not txt.startswith(("COOLDOWN:", "STATIC COOLDOWN:", "CAST TIME:", "RANGE:", "WIDTH:", "SPEED:", "EFFECT RADIUS:", "Targeting input", "NOTICE TO API USERS"))
+            ):
+                if txt not in body_lines:
+                    body_lines.append(txt)
 
+        description = "\n".join(body_lines)
         if cooldown:
             description = f"Enfriamiento: {cooldown}s\n{description}".strip()
 
@@ -131,11 +141,9 @@ def parse_abilities_from_html(html_text: str) -> list[dict]:
 def run_abilities_scraper():
     champs = load_champions_list()
     if not champs:
-        print("Error: No se encontró videos_wr.json ni champions.json.")
         return
 
     abilities_db = {}
-
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -146,13 +154,10 @@ def run_abilities_scraper():
 
         for cid in sorted(champs.keys()):
             wiki_name = champs[cid]
-            wiki_slug = wiki_name.replace(" ", "_")
-            url = f"{WIKI_BASE}/en-us/WR:{wiki_slug}"
-
+            url = f"{WIKI_BASE}/en-us/WR:{wiki_name.replace(' ', '_')}"
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(1200)
-
                 abilities = parse_abilities_from_html(page.content())
                 if abilities:
                     abilities_db[cid] = {
@@ -161,8 +166,6 @@ def run_abilities_scraper():
                         "abilities": abilities
                     }
                     print(f"[OK] {wiki_name} ({cid}) -> {len(abilities)} habilidades")
-                else:
-                    print(f"[!] Sin habilidades en {url}")
             except Exception as e:
                 print(f"[Error] {wiki_name} ({cid}): {e}")
 
@@ -170,8 +173,7 @@ def run_abilities_scraper():
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
-
-    print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
+    print(f"Finalizado: {len(abilities_db)} campeones guardados.")
 
 if __name__ == "__main__":
     run_abilities_scraper()
