@@ -1,20 +1,19 @@
 {
   "aatrox": {
     "id": "aatrox",
-    "name": "Aatrox",
-    "roles": [
-      "Luchador"
-    ],
+    "slug": "aatrox",
+    "name": "AATROX",
+    "roles": [],
     "lanes": [
-      "Carril Barón",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "ahri": {
     "id": "ahri",
-    "name": "Ahri",
+    "slug": "ahri",
+    "name": "AHRI",
     "roles": [
-      "Mago"
+      "Asesino"
     ],
     "lanes": [
       "Carril Central"
@@ -22,110 +21,88 @@
   },
   "akali": {
     "id": "akali",
-    "name": "Akali",
+    "slug": "akali",
+    "name": "AKALI",
     "roles": [
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "akshan": {
     "id": "akshan",
-    "name": "Akshan",
+    "slug": "akshan",
+    "name": "AKSHAN",
     "roles": [
-      "Asesino",
-      "Tirador"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "alistar": {
     "id": "alistar",
-    "name": "Alistar",
+    "slug": "alistar",
+    "name": "ALISTAR",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Soporte",
-      "Carril Dúo"
+      "Soporte"
     ]
   },
   "ambessa": {
     "id": "ambessa",
-    "name": "Ambessa",
+    "slug": "ambessa",
+    "name": "AMBESSA",
     "roles": [
-      "Luchador",
-      "Mago"
+      "Asesino"
     ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "amumu": {
     "id": "amumu",
-    "name": "Amumu",
+    "slug": "amumu",
+    "name": "AMUMU",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Jungla",
-      "Soporte",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "annie": {
     "id": "annie",
-    "name": "Annie",
+    "slug": "annie",
+    "name": "ANNIE",
     "roles": [
       "Mago"
     ],
     "lanes": [
-      "Carril Central"
+      "Soporte"
     ]
   },
   "ashe": {
     "id": "ashe",
-    "name": "Ashe",
+    "slug": "ashe",
+    "name": "ASHE",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo",
       "Soporte"
     ]
   },
   "aurelionsol": {
     "id": "aurelionsol",
-    "name": "Aurelion Sol",
+    "slug": "aurelion-sol",
+    "name": "AURELION SOL",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Central"
-    ]
-  },
-  "aurora": {
-    "id": "aurora",
-    "name": "Aurora",
-    "roles": [
-      "Mago",
-      "Asesino"
-    ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "bard": {
     "id": "bard",
-    "name": "Bard",
+    "slug": "bard",
+    "name": "BARDO",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
       "Soporte"
@@ -133,9 +110,10 @@
   },
   "blitzcrank": {
     "id": "blitzcrank",
-    "name": "Blitzcrank",
+    "slug": "blitzcrank",
+    "name": "BLITZCRANK",
     "roles": [
-      "Soporte"
+      "Tanque"
     ],
     "lanes": [
       "Soporte"
@@ -143,309 +121,249 @@
   },
   "brand": {
     "id": "brand",
-    "name": "Brand",
+    "slug": "brand",
+    "name": "BRAND",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Central",
-      "Soporte"
-    ]
+    "lanes": []
   },
   "braum": {
     "id": "braum",
-    "name": "Braum",
+    "slug": "braum",
+    "name": "BRAUM",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "caitlyn": {
     "id": "caitlyn",
-    "name": "Caitlyn",
+    "slug": "caitlyn",
+    "name": "CAITLYN",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
-    "lanes": [
-      "Carril Dúo"
-    ]
-  },
-  "camille": {
-    "id": "camille",
-    "name": "Camille",
-    "roles": [
-      "Luchador",
-      "Mago",
-      "Tanque"
-    ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
+    "lanes": []
   },
   "chogath": {
     "id": "chogath",
-    "name": "Cho'Gath",
+    "slug": "chogath",
+    "name": "CHO'GATH",
     "roles": [
-      "Luchador",
-      "Mago",
       "Tanque"
     ],
     "lanes": [
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "corki": {
     "id": "corki",
-    "name": "Corki",
+    "slug": "corki",
+    "name": "CORKI",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo",
       "Carril Central"
     ]
   },
   "darius": {
     "id": "darius",
-    "name": "Darius",
-    "roles": [
-      "Luchador"
-    ],
+    "slug": "darius",
+    "name": "DARIUS",
+    "roles": [],
     "lanes": [
-      "Carril Barón",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "diana": {
     "id": "diana",
-    "name": "Diana",
+    "slug": "diana",
+    "name": "DIANA",
     "roles": [
-      "Asesino",
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón",
-      "Jungla"
-    ]
-  },
-  "draven": {
-    "id": "draven",
-    "name": "Draven",
-    "roles": [
-      "Tirador",
       "Mago"
     ],
-    "lanes": [
-      "Carril Dúo"
-    ]
+    "lanes": []
   },
   "drmundo": {
     "id": "drmundo",
-    "name": "Dr. Mundo",
+    "slug": "dr-mundo",
+    "name": "DR. MUNDO",
     "roles": [
-      "Luchador"
+      "Tanque"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
+    "lanes": []
+  },
+  "draven": {
+    "id": "draven",
+    "slug": "draven",
+    "name": "DRAVEN",
+    "roles": [
+      "Tirador"
+    ],
+    "lanes": []
   },
   "ekko": {
     "id": "ekko",
-    "name": "Ekko",
+    "slug": "ekko",
+    "name": "EKKO",
     "roles": [
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "evelynn": {
     "id": "evelynn",
-    "name": "Evelynn",
+    "slug": "evelynn",
+    "name": "EVELYNN",
     "roles": [
       "Asesino"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "ezreal": {
     "id": "ezreal",
-    "name": "Ezreal",
+    "slug": "ezreal",
+    "name": "EZREAL",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "fiddlesticks": {
     "id": "fiddlesticks",
-    "name": "Fiddlesticks",
+    "slug": "fiddlesticks",
+    "name": "FIDDLESTICKS",
     "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
+      "Mago"
     ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "fiora": {
     "id": "fiora",
-    "name": "Fiora",
+    "slug": "fiora",
+    "name": "FIORA",
     "roles": [
-      "Luchador"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "fizz": {
     "id": "fizz",
-    "name": "Fizz",
+    "slug": "fizz",
+    "name": "FIZZ",
     "roles": [
-      "Asesino",
-      "Mago"
+      "Asesino"
     ],
     "lanes": [
-      "Carril Central",
-      "Carril Barón",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "galio": {
     "id": "galio",
-    "name": "Galio",
+    "slug": "galio",
+    "name": "GALIO",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Carril Central",
-      "Soporte"
+      "Carril Central"
     ]
   },
   "garen": {
     "id": "garen",
-    "name": "Garen",
+    "slug": "garen",
+    "name": "GAREN",
     "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Barón"
-    ]
-  },
-  "gnar": {
-    "id": "gnar",
-    "name": "Gnar",
-    "roles": [
-      "Luchador",
-      "Mago",
       "Tanque"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "gragas": {
     "id": "gragas",
-    "name": "Gragas",
+    "slug": "gragas",
+    "name": "GRAGAS",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Jungla",
-      "Carril Barón",
       "Carril Central"
     ]
   },
   "graves": {
     "id": "graves",
-    "name": "Graves",
+    "slug": "graves",
+    "name": "GRAVES",
     "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
-    ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
-  },
-  "gwen": {
-    "id": "gwen",
-    "name": "Gwen",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
-  },
-  "hecarim": {
-    "id": "hecarim",
-    "name": "Hecarim",
-    "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
-    ],
-    "lanes": [
-      "Jungla"
-    ]
-  },
-  "heimerdinger": {
-    "id": "heimerdinger",
-    "name": "Heimerdinger",
-    "roles": [
-      "Mago",
-      "Asesino"
+      "Tirador"
     ],
     "lanes": [
       "Carril Central"
     ]
   },
-  "hwei": {
-    "id": "hwei",
-    "name": "Hwei",
+  "gwen": {
+    "id": "gwen",
+    "slug": "gwen",
+    "name": "GWEN",
+    "roles": [],
+    "lanes": [
+      "Carril Central"
+    ]
+  },
+  "hecarim": {
+    "id": "hecarim",
+    "slug": "hecarim",
+    "name": "HECARIM",
+    "roles": [],
+    "lanes": [
+      "Carril Central"
+    ]
+  },
+  "heimerdinger": {
+    "id": "heimerdinger",
+    "slug": "heimerdinger",
+    "name": "HEIMERDINGER",
     "roles": [
       "Mago"
     ],
     "lanes": [
-      "Carril Central",
+      "Soporte"
+    ]
+  },
+  "hwei": {
+    "id": "hwei",
+    "slug": "hwei",
+    "name": "HWEI",
+    "roles": [
+      "Mago"
+    ],
+    "lanes": [
       "Soporte"
     ]
   },
   "irelia": {
     "id": "irelia",
-    "name": "Irelia",
+    "slug": "irelia",
+    "name": "IRELIA",
     "roles": [
-      "Luchador",
-      "Mago",
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "janna": {
     "id": "janna",
-    "name": "Janna",
+    "slug": "janna",
+    "name": "JANNA",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
       "Soporte"
@@ -453,235 +371,203 @@
   },
   "jarvaniv": {
     "id": "jarvaniv",
-    "name": "Jarvan IV",
+    "slug": "jarvan-iv",
+    "name": "JARVAN IV",
     "roles": [
-      "Luchador",
-      "Asesino",
       "Tanque"
     ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "jax": {
     "id": "jax",
-    "name": "Jax",
-    "roles": [
-      "Luchador"
-    ],
+    "slug": "jax",
+    "name": "JAX",
+    "roles": [],
     "lanes": [
-      "Jungla",
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "jayce": {
     "id": "jayce",
-    "name": "Jayce",
+    "slug": "jayce",
+    "name": "JAYCE",
     "roles": [
-      "Mago"
+      "Tirador"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "jhin": {
     "id": "jhin",
-    "name": "Jhin",
+    "slug": "jhin",
+    "name": "JHIN",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "jinx": {
     "id": "jinx",
-    "name": "Jinx",
+    "slug": "jinx",
+    "name": "JINX",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "kaisa": {
     "id": "kaisa",
-    "name": "Kai'Sa",
+    "slug": "kaisa",
+    "name": "KAI'SA",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Asesino"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "kalista": {
     "id": "kalista",
-    "name": "Kalista",
+    "slug": "kalista",
+    "name": "KALISTA",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "karma": {
     "id": "karma",
+    "slug": "karma",
     "name": "Karma",
     "roles": [
-      "Mago",
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte",
-      "Carril Central"
+      "Soporte"
     ]
   },
   "kassadin": {
     "id": "kassadin",
-    "name": "Kassadin",
+    "slug": "kassadin",
+    "name": "KASSADIN",
     "roles": [
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "katarina": {
     "id": "katarina",
-    "name": "Katarina",
+    "slug": "katarina",
+    "name": "KATARINA",
     "roles": [
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "kayle": {
     "id": "kayle",
-    "name": "Kayle",
+    "slug": "kayle",
+    "name": "KAYLE",
     "roles": [
-      "Luchador",
-      "Mago",
-      "Tanque"
+      "Soporte"
     ],
     "lanes": [
-      "Carril Barón",
-      "Carril Central"
-    ]
-  },
-  "kayn": {
-    "id": "kayn",
-    "name": "Kayn",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Jungla"
+      "Soporte"
     ]
   },
   "kennen": {
     "id": "kennen",
-    "name": "Kennen",
+    "slug": "kennen",
+    "name": "KENNEN",
     "roles": [
-      "Luchador",
-      "Mago",
-      "Tanque"
+      "Mago"
     ],
     "lanes": [
-      "Carril Barón",
       "Carril Central"
     ]
   },
   "khazix": {
     "id": "khazix",
-    "name": "Kha'Zix",
+    "slug": "khazix",
+    "name": "KHA'ZIX",
     "roles": [
-      "Asesino",
-      "Mago"
+      "Asesino"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "kindred": {
     "id": "kindred",
-    "name": "Kindred",
+    "slug": "kindred",
+    "name": "KINDRED",
     "roles": [
-      "Tirador",
-      "Luchador",
-      "Asesino",
-      "Tanque"
+      "Tirador"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "kogmaw": {
     "id": "kogmaw",
-    "name": "Kog'Maw",
+    "slug": "kogmaw",
+    "name": "KOG'MAW",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "ksante": {
     "id": "ksante",
+    "slug": "ksante",
     "name": "K'Sante",
     "roles": [
-      "Tanque",
-      "Luchador"
+      "Tanque"
     ],
-    "lanes": [
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "leesin": {
     "id": "leesin",
-    "name": "Lee Sin",
+    "slug": "lee-sin",
+    "name": "LEE SIN",
     "roles": [
-      "Luchador",
-      "Mago",
-      "Asesino",
-      "Tanque"
+      "Asesino"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "leona": {
     "id": "leona",
-    "name": "Leona",
+    "slug": "leona",
+    "name": "LEONA",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Soporte",
-      "Carril Dúo"
+      "Soporte"
     ]
   },
   "lillia": {
     "id": "lillia",
-    "name": "Lillia",
-    "roles": [
-      "Luchador"
-    ],
+    "slug": "lillia",
+    "name": "LILLIA",
+    "roles": [],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "lissandra": {
     "id": "lissandra",
-    "name": "Lissandra",
+    "slug": "lissandra",
+    "name": "LISSANDRA",
     "roles": [
       "Mago"
     ],
@@ -691,209 +577,174 @@
   },
   "lucian": {
     "id": "lucian",
-    "name": "Lucian",
+    "slug": "lucian",
+    "name": "LUCIAN",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
-    "lanes": [
-      "Carril Dúo",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "lulu": {
     "id": "lulu",
-    "name": "Lulu",
+    "slug": "lulu",
+    "name": "LULU",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "lux": {
     "id": "lux",
-    "name": "Lux",
+    "slug": "lux",
+    "name": "LUX",
     "roles": [
       "Mago"
     ],
     "lanes": [
-      "Carril Central",
       "Soporte"
     ]
   },
   "malphite": {
     "id": "malphite",
-    "name": "Malphite",
+    "slug": "malphite",
+    "name": "MALPHITE",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Soporte",
-      "Carril Barón",
-      "Carril Central",
-      "Carril Dúo"
-    ]
+    "lanes": []
   },
   "maokai": {
     "id": "maokai",
-    "name": "Maokai",
+    "slug": "maokai",
+    "name": "MAOKAI",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón",
-      "Soporte"
-    ]
+    "lanes": []
   },
   "masteryi": {
     "id": "masteryi",
-    "name": "Master Yi",
+    "slug": "master-yi",
+    "name": "MAESTRO YI",
     "roles": [
-      "Luchador"
+      "Asesino"
     ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "mel": {
     "id": "mel",
-    "name": "Mel",
+    "slug": "mel",
+    "name": "MEL",
     "roles": [
       "Mago"
     ],
     "lanes": [
-      "Carril Central",
-      "Soporte"
+      "Carril Central"
     ]
   },
   "milio": {
     "id": "milio",
-    "name": "Milio",
+    "slug": "milio",
+    "name": "MILIO",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "missfortune": {
     "id": "missfortune",
-    "name": "Miss Fortune",
+    "slug": "miss-fortune",
+    "name": "MISS FORTUNE",
     "roles": [
-      "Tirador",
       "Mago"
     ],
-    "lanes": [
-      "Carril Dúo"
-    ]
-  },
-  "monkeyking": {
-    "id": "monkeyking",
-    "name": "Wukong",
-    "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
-    ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "mordekaiser": {
     "id": "mordekaiser",
-    "name": "Mordekaiser",
+    "slug": "mordekaiser",
+    "name": "MORDEKAISER",
     "roles": [
-      "Luchador"
+      "Mago"
     ],
     "lanes": [
-      "Carril Barón",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "morgana": {
     "id": "morgana",
-    "name": "Morgana",
+    "slug": "morgana",
+    "name": "MORGANA",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte",
-      "Carril Central",
-      "Jungla"
+      "Soporte"
     ]
   },
   "nami": {
     "id": "nami",
-    "name": "Nami",
+    "slug": "nami",
+    "name": "NAMI",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "nasus": {
     "id": "nasus",
-    "name": "Nasus",
+    "slug": "nasus",
+    "name": "NASUS",
     "roles": [
-      "Luchador"
+      "Tanque"
     ],
-    "lanes": [
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "nautilus": {
     "id": "nautilus",
-    "name": "Nautilus",
+    "slug": "nautilus",
+    "name": "NAUTILUS",
     "roles": [
       "Tanque"
     ],
     "lanes": [
       "Soporte",
-      "Carril Barón",
-      "Jungla",
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "nidalee": {
     "id": "nidalee",
-    "name": "Nidalee",
+    "slug": "nidalee",
+    "name": "NIDALEE",
     "roles": [
-      "Mago",
-      "Luchador",
-      "Asesino",
-      "Tanque"
+      "Asesino"
     ],
-    "lanes": [
-      "Jungla"
-    ]
-  },
-  "nilah": {
-    "id": "nilah",
-    "name": "Nilah",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Dúo"
-    ]
+    "lanes": []
   },
   "nocturne": {
     "id": "nocturne",
-    "name": "Nocturne",
+    "slug": "nocturne",
+    "name": "NOCTURNE",
     "roles": [
       "Asesino"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Central"
     ]
   },
   "norra": {
     "id": "norra",
-    "name": "Norra",
+    "slug": "norra",
+    "name": "NORRA",
     "roles": [
       "Mago"
     ],
@@ -903,301 +754,249 @@
   },
   "nunu": {
     "id": "nunu",
-    "name": "Nunu & Willump",
+    "slug": "nunu-and-willump",
+    "name": "NUNU Y WILLUMP",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "olaf": {
     "id": "olaf",
-    "name": "Olaf",
-    "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
-    ],
+    "slug": "olaf",
+    "name": "OLAF",
+    "roles": [],
     "lanes": [
-      "Jungla",
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "orianna": {
     "id": "orianna",
-    "name": "Orianna",
+    "slug": "orianna",
+    "name": "ORIANNA",
     "roles": [
       "Mago"
     ],
     "lanes": [
+      "Soporte",
       "Carril Central"
     ]
   },
   "ornn": {
     "id": "ornn",
-    "name": "Ornn",
+    "slug": "ornn",
+    "name": "ORNN",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "pantheon": {
     "id": "pantheon",
-    "name": "Pantheon",
+    "slug": "pantheon",
+    "name": "PANTHEON",
     "roles": [
-      "Tanque"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "poppy": {
     "id": "poppy",
-    "name": "Poppy",
+    "slug": "poppy",
+    "name": "POPPY",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Carril Barón",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "pyke": {
     "id": "pyke",
-    "name": "Pyke",
+    "slug": "pyke",
+    "name": "PYKE",
     "roles": [
-      "Asesino",
-      "Soporte"
+      "Asesino"
     ],
     "lanes": [
       "Soporte",
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "rakan": {
     "id": "rakan",
-    "name": "Rakan",
+    "slug": "rakan",
+    "name": "RAKAN",
     "roles": [
-      "Soporte"
+      "Tanque"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "rammus": {
     "id": "rammus",
-    "name": "Rammus",
+    "slug": "rammus",
+    "name": "RAMMUS",
     "roles": [
       "Tanque"
     ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "rell": {
     "id": "rell",
-    "name": "Rell",
+    "slug": "rell",
+    "name": "RELL",
     "roles": [
-      "Tanque",
-      "Mago"
-    ],
-    "lanes": [
-      "Soporte",
-      "Carril Dúo"
-    ]
-  },
-  "renekton": {
-    "id": "renekton",
-    "name": "Renekton",
-    "roles": [
-      "Luchador",
-      "Mago",
       "Tanque"
     ],
     "lanes": [
-      "Carril Barón"
+      "Soporte"
     ]
   },
   "rengar": {
     "id": "rengar",
-    "name": "Rengar",
+    "slug": "rengar",
+    "name": "RENGAR",
     "roles": [
-      "Asesino",
-      "Luchador"
+      "Asesino"
     ],
     "lanes": [
-      "Jungla",
       "Carril Central"
     ]
   },
   "riven": {
     "id": "riven",
-    "name": "Riven",
+    "slug": "riven",
+    "name": "RIVEN",
     "roles": [
-      "Luchador"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
+    "lanes": []
   },
   "rumble": {
     "id": "rumble",
-    "name": "Rumble",
+    "slug": "rumble",
+    "name": "RUMBLE",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Barón"
-    ]
-  },
-  "ryze": {
-    "id": "ryze",
-    "name": "Ryze",
-    "roles": [
-      "Mago"
-    ],
-    "lanes": [
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "samira": {
     "id": "samira",
-    "name": "Samira",
+    "slug": "samira",
+    "name": "SAMIRA",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Dúo"
-    ]
+    "lanes": []
   },
   "senna": {
     "id": "senna",
-    "name": "Senna",
+    "slug": "senna",
+    "name": "SENNA",
     "roles": [
-      "Tirador",
-      "Soporte",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo",
       "Soporte"
     ]
   },
   "seraphine": {
     "id": "seraphine",
-    "name": "Seraphine",
+    "slug": "seraphine",
+    "name": "SERAPHINE",
     "roles": [
-      "Mago",
+      "Mago"
+    ],
+    "lanes": [
       "Soporte"
-    ],
-    "lanes": [
-      "Soporte",
-      "Carril Central"
-    ]
-  },
-  "sett": {
-    "id": "sett",
-    "name": "Sett",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Barón"
     ]
   },
   "shen": {
     "id": "shen",
-    "name": "Shen",
+    "slug": "shen",
+    "name": "SHEN",
     "roles": [
       "Tanque"
     ],
     "lanes": [
-      "Carril Barón",
-      "Jungla"
+      "Soporte"
     ]
   },
   "shyvana": {
     "id": "shyvana",
-    "name": "Shyvana",
+    "slug": "shyvana",
+    "name": "SHYVANA",
     "roles": [
-      "Luchador",
-      "Mago"
+      "Tanque"
     ],
     "lanes": [
-      "Jungla"
+      "Carril Dúo"
     ]
   },
   "singed": {
     "id": "singed",
-    "name": "Singed",
+    "slug": "singed",
+    "name": "SINGED",
     "roles": [
-      "Luchador",
-      "Mago",
       "Tanque"
     ],
     "lanes": [
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "sion": {
     "id": "sion",
-    "name": "Sion",
+    "slug": "sion",
+    "name": "SION",
     "roles": [
-      "Tanque",
-      "Mago"
+      "Tanque"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
+    "lanes": []
   },
   "sivir": {
     "id": "sivir",
-    "name": "Sivir",
+    "slug": "sivir",
+    "name": "SIVIR",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "skarner": {
     "id": "skarner",
-    "name": "Skarner",
+    "slug": "skarner",
+    "name": "SKARNER",
     "roles": [
-      "Tanque",
-      "Luchador",
-      "Mago"
+      "Tanque"
     ],
     "lanes": [
-      "Jungla",
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "smolder": {
     "id": "smolder",
-    "name": "Smolder",
+    "slug": "smolder",
+    "name": "SMOLDER",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Dúo",
+      "Carril Central"
     ]
   },
   "sona": {
     "id": "sona",
-    "name": "Sona",
+    "slug": "sona",
+    "name": "SONA",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
       "Soporte"
@@ -1205,9 +1004,10 @@
   },
   "soraka": {
     "id": "soraka",
-    "name": "Soraka",
+    "slug": "soraka",
+    "name": "SORAKA",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
       "Soporte"
@@ -1215,21 +1015,19 @@
   },
   "swain": {
     "id": "swain",
-    "name": "Swain",
+    "slug": "swain",
+    "name": "SWAIN",
     "roles": [
-      "Mago"
+      "Tanque"
     ],
-    "lanes": [
-      "Carril Central",
-      "Soporte"
-    ]
+    "lanes": []
   },
   "sylas": {
     "id": "sylas",
-    "name": "Sylas",
+    "slug": "sylas",
+    "name": "SYLAS",
     "roles": [
-      "Mago",
-      "Luchador"
+      "Asesino"
     ],
     "lanes": [
       "Carril Central"
@@ -1237,84 +1035,55 @@
   },
   "syndra": {
     "id": "syndra",
-    "name": "Syndra",
+    "slug": "syndra",
+    "name": "SYNDRA",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Central"
-    ]
-  },
-  "taliyah": {
-    "id": "taliyah",
-    "name": "Taliyah",
-    "roles": [
-      "Mago"
-    ],
-    "lanes": [
-      "Jungla",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "talon": {
     "id": "talon",
-    "name": "Talon",
+    "slug": "talon",
+    "name": "TALON",
     "roles": [
       "Asesino"
     ],
     "lanes": [
-      "Carril Central",
-      "Jungla"
+      "Carril Central"
     ]
   },
   "teemo": {
     "id": "teemo",
-    "name": "Teemo",
+    "slug": "teemo",
+    "name": "TEEMO",
     "roles": [
-      "Luchador",
-      "Mago",
-      "Tanque"
+      "Mago"
     ],
-    "lanes": [
-      "Carril Barón",
-      "Carril Central"
-    ]
+    "lanes": []
   },
   "thresh": {
     "id": "thresh",
-    "name": "Thresh",
+    "slug": "thresh",
+    "name": "THRESH",
     "roles": [
-      "Soporte"
+      "Tanque"
     ],
-    "lanes": [
-      "Soporte"
-    ]
+    "lanes": []
   },
   "tristana": {
     "id": "tristana",
-    "name": "Tristana",
+    "slug": "tristana",
+    "name": "TRISTANA",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
-    "lanes": [
-      "Carril Dúo"
-    ]
-  },
-  "tryndamere": {
-    "id": "tryndamere",
-    "name": "Tryndamere",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "twistedfate": {
     "id": "twistedfate",
-    "name": "Twisted Fate",
+    "slug": "twisted-fate",
+    "name": "TWISTED FATE",
     "roles": [
       "Mago"
     ],
@@ -1324,106 +1093,90 @@
   },
   "twitch": {
     "id": "twitch",
-    "name": "Twitch",
+    "slug": "twitch",
+    "name": "TWITCH",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo",
-      "Jungla"
-    ]
-  },
-  "urgot": {
-    "id": "urgot",
-    "name": "Urgot",
-    "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "varus": {
     "id": "varus",
-    "name": "Varus",
+    "slug": "varus",
+    "name": "VARUS",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "vayne": {
     "id": "vayne",
-    "name": "Vayne",
+    "slug": "vayne",
+    "name": "VAYNE",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Asesino"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "veigar": {
     "id": "veigar",
-    "name": "Veigar",
+    "slug": "veigar",
+    "name": "VEIGAR",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Central",
-      "Soporte"
-    ]
+    "lanes": []
   },
   "velkoz": {
     "id": "velkoz",
-    "name": "Vel'Koz",
+    "slug": "velkoz",
+    "name": "VEL'KOZ",
     "roles": [
       "Mago"
     ],
     "lanes": [
-      "Carril Central",
       "Soporte"
     ]
   },
   "vex": {
     "id": "vex",
-    "name": "Vex",
+    "slug": "vex",
+    "name": "VEX",
     "roles": [
       "Mago"
     ],
-    "lanes": [
-      "Carril Central"
-    ]
-  },
-  "vi": {
-    "id": "vi",
-    "name": "Vi",
-    "roles": [
-      "Luchador",
-      "Asesino",
-      "Tanque"
-    ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "viego": {
     "id": "viego",
-    "name": "Viego",
+    "slug": "viego",
+    "name": "VIEGO",
     "roles": [
-      "Luchador"
+      "Asesino"
     ],
     "lanes": [
-      "Jungla",
-      "Carril Barón"
+      "Carril Central"
     ]
   },
   "viktor": {
     "id": "viktor",
-    "name": "Viktor",
+    "slug": "viktor",
+    "name": "VIKTOR",
+    "roles": [
+      "Mago"
+    ],
+    "lanes": []
+  },
+  "vladimir": {
+    "id": "vladimir",
+    "slug": "vladimir",
+    "name": "VLADIMIR",
     "roles": [
       "Mago"
     ],
@@ -1431,103 +1184,79 @@
       "Carril Central"
     ]
   },
-  "vladimir": {
-    "id": "vladimir",
-    "name": "Vladimir",
-    "roles": [
-      "Mago"
-    ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
-  },
   "volibear": {
     "id": "volibear",
-    "name": "Volibear",
+    "slug": "volibear",
+    "name": "VOLIBEAR",
     "roles": [
-      "Luchador"
-    ],
-    "lanes": [
-      "Carril Barón",
-      "Jungla"
-    ]
-  },
-  "warwick": {
-    "id": "warwick",
-    "name": "Warwick",
-    "roles": [
-      "Luchador",
-      "Asesino",
       "Tanque"
     ],
-    "lanes": [
-      "Jungla",
-      "Carril Barón"
-    ]
+    "lanes": []
+  },
+  "monkeyking": {
+    "id": "monkeyking",
+    "slug": "wukong",
+    "name": "Wukong",
+    "roles": [
+      "Tanque"
+    ],
+    "lanes": []
   },
   "xayah": {
     "id": "xayah",
-    "name": "Xayah",
+    "slug": "xayah",
+    "name": "XAYAH",
     "roles": [
-      "Tirador",
       "Mago"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "xinzhao": {
     "id": "xinzhao",
-    "name": "Xin Zhao",
+    "slug": "xin-zhao",
+    "name": "XIN ZHAO",
     "roles": [
-      "Luchador",
-      "Asesino",
       "Tanque"
     ],
-    "lanes": [
-      "Jungla"
-    ]
+    "lanes": []
   },
   "yasuo": {
     "id": "yasuo",
-    "name": "Yasuo",
+    "slug": "yasuo",
+    "name": "YASUO",
     "roles": [
-      "Luchador"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "yone": {
     "id": "yone",
-    "name": "Yone",
+    "slug": "yone",
+    "name": "YONE",
     "roles": [
-      "Asesino",
-      "Luchador"
+      "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón"
-    ]
+    "lanes": []
   },
   "yunara": {
     "id": "yunara",
-    "name": "Yunara",
+    "slug": "yunara",
+    "name": "YUNARA",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "yuumi": {
     "id": "yuumi",
-    "name": "Yuumi",
+    "slug": "yuumi",
+    "name": "YUUMI",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
       "Soporte"
@@ -1535,30 +1264,28 @@
   },
   "zed": {
     "id": "zed",
-    "name": "Zed",
+    "slug": "zed",
+    "name": "ZED",
     "roles": [
       "Asesino"
     ],
-    "lanes": [
-      "Carril Central",
-      "Carril Barón",
-      "Jungla"
-    ]
+    "lanes": []
   },
   "zeri": {
     "id": "zeri",
-    "name": "Zeri",
+    "slug": "zeri",
+    "name": "ZERI",
     "roles": [
-      "Tirador",
-      "Mago"
+      "Tirador"
     ],
     "lanes": [
-      "Carril Dúo"
+      "Carril Central"
     ]
   },
   "ziggs": {
     "id": "ziggs",
-    "name": "Ziggs",
+    "slug": "ziggs",
+    "name": "ZIGGS",
     "roles": [
       "Mago"
     ],
@@ -1568,18 +1295,20 @@
   },
   "zilean": {
     "id": "zilean",
-    "name": "Zilean",
+    "slug": "zilean",
+    "name": "ZILEAN",
     "roles": [
-      "Soporte",
-      "Tanque"
+      "Mago"
     ],
     "lanes": [
-      "Soporte"
+      "Soporte",
+      "Carril Central"
     ]
   },
   "zoe": {
     "id": "zoe",
-    "name": "Zoe",
+    "slug": "zoe",
+    "name": "ZOE",
     "roles": [
       "Mago"
     ],
@@ -1589,12 +1318,12 @@
   },
   "zyra": {
     "id": "zyra",
-    "name": "Zyra",
+    "slug": "zyra",
+    "name": "ZYRA",
     "roles": [
-      "Soporte"
+      "Mago"
     ],
     "lanes": [
-      "Soporte",
       "Carril Central"
     ]
   }
