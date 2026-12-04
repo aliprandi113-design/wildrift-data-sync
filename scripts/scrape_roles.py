@@ -17,10 +17,27 @@ def normalize_id(slug: str) -> str:
     return re.sub(r"[^a-z0-9]", "", clean)
 
 
+VALID_ROLES = {
+    "peleador": "Peleador",
+    "luchador": "Peleador",
+    "fighter": "Peleador",
+    "tanque": "Tanque",
+    "tank": "Tanque",
+    "mago": "Mago",
+    "mage": "Mago",
+    "asesino": "Asesino",
+    "assassin": "Asesino",
+    "tirador": "Tirador",
+    "marksman": "Tirador",
+    "soporte": "Soporte",
+    "support": "Soporte",
+}
+
 def parse_official_roles(html_text: str) -> list:
     soup = BeautifulSoup(html_text, "html.parser")
     roles_found = []
 
+    # 1. Buscar en __NEXT_DATA__ dentro de characterMasthead
     next_script = soup.find("script", id="__NEXT_DATA__")
     if next_script and next_script.string:
         try:
@@ -28,19 +45,37 @@ def parse_official_roles(html_text: str) -> list:
             blades = data.get("props", {}).get("pageProps", {}).get("page", {}).get("blades", [])
             for blade in blades:
                 if blade.get("type") == "characterMasthead":
-                    # En Wild Rift oficial, los roles vienen en blade["roles"]
-                    raw_roles = blade.get("roles") or []
-                    for r in raw_roles:
-                        name = r.get("name", "").strip() if isinstance(r, dict) else str(r).strip()
-                        if name:
-                            formatted = name.capitalize()
-                            if formatted not in roles_found:
-                                roles_found.append(formatted)
+                    # Revisar arreglo roles y también texto/subtítulos del masthead
+                    def scan_obj(obj):
+                        if isinstance(obj, dict):
+                            for k, v in obj.items():
+                                if k in ("roles", "role", "tags", "name", "title", "subtitle"):
+                                    scan_obj(v)
+                        elif isinstance(obj, list):
+                            for item in obj:
+                                scan_obj(item)
+                        elif isinstance(obj, str):
+                            for token in re.split(r"[/,•|\n]", obj.lower()):
+                                clean = token.strip()
+                                if clean in VALID_ROLES:
+                                    mapped = VALID_ROLES[clean]
+                                    if mapped not in roles_found:
+                                        roles_found.append(mapped)
+                    scan_obj(blade.get("roles") or blade)
         except Exception:
             pass
 
-    return roles_found
+    # 2. Respaldo: leer las etiquetas cortas visibles dentro del masthead
+    masthead = soup.find("section", attrs={"data-testid": "CharacterMasthead"})
+    if masthead:
+        for el in masthead.find_all(["span", "div", "li", "p"]):
+            txt = el.get_text(" ", strip=True).lower()
+            if txt in VALID_ROLES:
+                mapped = VALID_ROLES[txt]
+                if mapped not in roles_found:
+                    roles_found.append(mapped)
 
+    return roles_found
 
 def run_roles_scraper():
     roles_db = {}
