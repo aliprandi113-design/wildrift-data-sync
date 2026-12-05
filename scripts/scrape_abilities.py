@@ -255,37 +255,44 @@ def run_abilities_scraper():
                 page.goto(riot_url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(800)
 
-                page_soup = BeautifulSoup(page.content(), "html.parser")
-next_script = page_soup.find("script", id="NEXT_DATA")
-ab_list = []
-if next_script and next_script.string:
-champ_json = json.loads(next_script.string)
-ab_list = parse_abilities_from_riot_json(champ_json)
-if ab_list:
-try:
-page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
-page.wait_for_timeout(800)
-wiki_descs = scrape_wiki_abilities_with_stats(page.content(), translator)
-for i in range(min(len(ab_list), len(wiki_descs))):
-if wiki_descs[i].strip():
-ab_list[i]["description"] = wiki_descs[i].strip()
-except Exception as we:
-print(f"[Aviso Wiki] {wiki_name}: {we}")
-abilities_db[cid] = {
-"id": cid,
-"slug": slug,
-"name": name,
-"abilities": ab_list
-}
-vids = sum(1 for a in ab_list if a.get("videoUrl"))
-print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades con stats Wiki | {vids} videos")
-else:
-print(f"[!] Sin habilidades en NEXT_DATA para {slug}")
-except Exception as e:
-print(f"[Error] {name} ({cid}): {e}")
-browser.close()
-with open("abilities_wr.json", "w", encoding="utf-8") as f:
-json.dump(abilities_db, f, ensure_ascii=False, indent=2)
-print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
-if name == "main":
-run_abilities_scraper()
+                               page_soup = BeautifulSoup(page.content(), "html.parser")
+                next_script = page_soup.find("script", id="__NEXT_DATA__")
+                ab_list = []
+                if next_script and next_script.string:
+                    champ_json = json.loads(next_script.string)
+                    ab_list = parse_abilities_from_riot_json(champ_json)
+
+                if ab_list:
+                    try:
+                        page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
+                        page.wait_for_timeout(800)
+                        wiki_descs = scrape_wiki_abilities_with_stats(page.content(), translator)
+                        for i in range(min(len(ab_list), len(wiki_descs))):
+                            if wiki_descs[i].strip():
+                                ab_list[i]["description"] = wiki_descs[i].strip()
+                    except Exception as we:
+                        print(f"[Aviso Wiki] {wiki_name}: {we}")
+
+                    abilities_db[cid] = {
+                        "id": cid,
+                        "slug": slug,
+                        "name": name,
+                        "abilities": ab_list
+                    }
+                    vids = sum(1 for a in ab_list if a.get("videoUrl"))
+                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades con stats Wiki | {vids} videos")
+                else:
+                    print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
+            except Exception as e:
+                print(f"[Error] {name} ({cid}): {e}")
+
+        browser.close()
+
+    with open("abilities_wr.json", "w", encoding="utf-8") as f:
+        json.dump(abilities_db, f, ensure_ascii=False, indent=2)
+
+    print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
+
+if __name__ == "__main__":
+    run_abilities_scraper()
+
