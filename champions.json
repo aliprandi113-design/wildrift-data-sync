@@ -1390,6 +1390,22 @@
     ]
   },
   {
+    "id": "reksai",
+    "slug": "reksai",
+    "name": "REK'SAI",
+    "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/reksai/",
+    "video3dUrl": [
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2033981b1c6b23ce8b6efd652f752ac5e206e172.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43ee260ce2253fa7299e685f6d6dd2e9598db65f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2033981b1c6b23ce8b6efd652f752ac5e206e172.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43ee260ce2253fa7299e685f6d6dd2e9598db65f.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4d0cbf1ebfc9dfdc7c2d9ec9f259a2e55cc0ff61.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6931fb8fdb59911bb1a3ecec0925011b3032966d.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c50161bcca4224513bba947e58aa1b30764ad496.mp4",
+      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e921f0fbb29a7d4256970c759b9df3e5ac161b0c.mp4"
+    ]
+  },
+  {
     "id": "rell",
     "slug": "rell",
     "name": "RELL",
