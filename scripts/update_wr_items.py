@@ -180,7 +180,7 @@ CATEGORY_MAP = {
 ........"quicksilver_sash", "stridebreaker", "goredrinker", "mercurial_scimitar",
 ........"chempunk_chainsword", "manamune", "eclipse", "sundered_sky",
 ........"experimental_hexplate", "maw_of_malmortius", "black_cleaver",
-........"wits_end", "blade_of_the_ruined_king", "dusk_and_dawn",
+........"wits_end", "blade_of_the_ruined_king",
 ........"spear_of_shojin", "hullbreaker", "deaths_dance", "guardian_angel",
 ........"steraks_gage", "titanic_hydra", "divine_sunderer", "overlords_bloodmail",
 ........"trinity_force"
@@ -197,7 +197,7 @@ CATEGORY_MAP = {
 ........"galeforce", "kraken", "hexoptics"
 ....],
 ...."Magia": [
-........"rabadon", "infinity_orb", "riftmaker", "crown", "psychic",
+........"dusk_and_dawn", "rabadon", "infinity_orb", "riftmaker", "crown", "psychic",
 ........"liandry", "luden", "morello", "lich", "nashor", "cosmic",
 ........"horizon", "rylai", "rod_of_ages", "seraph", "archangel",
 ........"banshee", "void_staff", "cryptbloom", "malignance",
