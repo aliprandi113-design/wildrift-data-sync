@@ -1,14 +1,12 @@
 import json
 import re
 import urllib.parse
-import urllib.request
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-RIOT_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
-RIOT_BASE = f"https://{RIOT_HOST}"
-RIOT_CHAMPIONS_URL = f"{RIOT_BASE}/es-mx/champions/"
-RIOT_API_BASE = "https://riotgames.com"
+RIOT_WEB_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
+RIOT_PUB_HOST = ".".join(["content", "publishing", "riotgames", "com"])
+RIOT_CHAMPIONS_URL = f"https://{RIOT_WEB_HOST}/es-mx/champions/"
 
 def normalize_id(slug: str) -> str:
     clean = slug.lower().strip()
@@ -27,9 +25,6 @@ def clean_html_text(raw_html: str) -> str:
 
 def parse_abilities_from_riot_json(data: dict) -> list:
     slots = ["P", "Q", "W", "E", "R"]
-    abilities = []
-
-    # Buscar cualquier arreglo de 5 elementos (groups / tabs / items) que contenga videos .mp4
     candidate_lists = []
 
     def walk(node):
@@ -88,75 +83,63 @@ def parse_abilities_from_riot_json(data: dict) -> list:
         if len(temp) >= 4:
             return temp
 
-    return abilities
-
-def fetch_champion_api_json(slug: str) -> dict:
-    encoded_path = urllib.parse.quote(f"/champions/{slug}/", safe="")
-    api_url = f"{RIOT_API_BASE}/{encoded_path}?locale=es-mx"
-    req = urllib.request.Request(
-        api_url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Accept": "application/json"
-        }
-    )
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    return []
 
 def run_abilities_scraper():
     abilities_db = {}
 
-    # 1. Obtener lista oficial de los 144 slugs desde la API de Riot
-    print("Obteniendo lista oficial de campeones desde Riot Publishing API...")
-    champs = {}
-    try:
-        index_encoded = urllib.parse.quote("/champions/", safe="")
-        index_url = f"{RIOT_API_BASE}/{index_encoded}?locale=es-mx"
-        req = urllib.request.Request(index_url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            index_data = json.loads(resp.read().decode("utf-8"))
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            locale="es-MX",
+            viewport={"width": 1920, "height": 1080}
+        )
+        page = context.new_page()
 
-        def find_slugs(node):
-            if isinstance(node, dict):
-                payload = node.get("action", {}).get("payload", {}) if isinstance(node.get("action"), dict) else {}
-                url_val = str(payload.get("url") or node.get("url") or "")
-                m = re.search(r"/champions/([^/]+)/?$", url_val)
-                if m:
-                    s = m.group(1).lower()
-                    if s not in champs:
-                        champs[s] = node.get("title") or s.capitalize()
-                for v in node.values():
-                    find_slugs(v)
-            elif isinstance(node, list):
-                for it in node:
-                    find_slugs(it)
+        print(f"Conectando con {RIOT_CHAMPIONS_URL}...")
+        page.goto(RIOT_CHAMPIONS_URL, wait_until="domcontentloaded", timeout=40000)
+        page.wait_for_timeout(2500)
 
-        find_slugs(index_data)
-    except Exception as e:
-        print(f"Aviso leyendo índice API: {e}")
+        soup = BeautifulSoup(page.content(), "html.parser")
+        champs = {}
+        for a in soup.find_all("a", href=True):
+            match = re.match(r"^(?:https://wildrift\.leagueoflegends\.com)?/es-mx/champions/([^/]+)/?$", a["href"])
+            if match:
+                slug = match.group(1).lower()
+                if slug not in champs:
+                    champs[slug] = a.get_text(strip=True) or slug.capitalize()
 
-    print(f"Campeones detectados: {len(champs)}")
+        print(f"Campeones detectados: {len(champs)}")
 
-    # 2. Consultar JSON oficial de cada campeón
-    for slug in sorted(champs.keys()):
-        cid = normalize_id(slug)
-        name = champs[slug]
-        try:
-            champ_json = fetch_champion_api_json(slug)
-            ab_list = parse_abilities_from_riot_json(champ_json)
-            if ab_list:
-                abilities_db[cid] = {
-                    "id": cid,
-                    "slug": slug,
-                    "name": name,
-                    "abilities": ab_list
-                }
-                vids = sum(1 for a in ab_list if a.get("videoUrl"))
-                print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
-            else:
-                print(f"[!] Sin habilidades en JSON para {slug}")
-        except Exception as e:
-            print(f"[Error] {name} ({cid}): {e}")
+        for slug in sorted(champs.keys()):
+            cid = normalize_id(slug)
+            name = champs[slug]
+            encoded_path = urllib.parse.quote(f"/champions/{slug}/", safe="")
+            api_url = f"https://{RIOT_PUB_HOST}/publishing-content/v2.0/build/channel/wildrift_website/page/{encoded_path}?locale=es-mx"
+
+            try:
+                resp = context.request.get(api_url, timeout=15000)
+                if resp.ok:
+                    champ_json = resp.json()
+                    ab_list = parse_abilities_from_riot_json(champ_json)
+                    if ab_list:
+                        abilities_db[cid] = {
+                            "id": cid,
+                            "slug": slug,
+                            "name": name,
+                            "abilities": ab_list
+                        }
+                        vids = sum(1 for a in ab_list if a.get("videoUrl"))
+                        print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
+                    else:
+                        print(f"[!] Sin habilidades en JSON para {slug}")
+                else:
+                    print(f"[!] HTTP {resp.status} para {slug}")
+            except Exception as e:
+                print(f"[Error] {name} ({cid}): {e}")
+
+        browser.close()
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
