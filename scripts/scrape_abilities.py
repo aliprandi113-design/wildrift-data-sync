@@ -21,67 +21,94 @@ def clean_html_text(raw_html: str) -> str:
     text = re.sub(r"\s+([,.])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
-def parse_abilities_from_riot_json(data: dict) -> list:
+def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
     slots = ["P", "Q", "W", "E", "R"]
-    candidate_lists = []
+    blades = data.get("props", {}).get("pageProps", {}).get("page", {}).get("blades", [])
 
-    def walk(node):
-        if isinstance(node, dict):
-            for k, v in node.items():
-                if isinstance(v, list) and 4 <= len(v) <= 6:
-                    dump = json.dumps(v)
-                    if ".mp4" in dump:
-                        candidate_lists.append(v)
-                walk(v)
-        elif isinstance(node, list):
-            for item in node:
-                walk(item)
-
-    walk(data)
-
-    for grp_list in candidate_lists:
-        temp = []
-        for idx, grp in enumerate(grp_list[:5]):
-            if not isinstance(grp, dict):
-                continue
-            slot = slots[idx]
-            name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
-
-            dump_item = json.dumps(grp)
-            mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', dump_item)
-            imgs = re.findall(r'https://[^"]+\.(?:png|jpg|jpeg|webp)[^"]*', dump_item)
-
-            video_url = mp4s[0] if mp4s else ""
-            icon_url = imgs[0] if imgs else ""
-
-            desc_raw = ""
-            content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
-            for field in ("description", "body", "subtitle", "text"):
-                val = content.get(field)
-                if isinstance(val, dict):
-                    desc_raw = val.get("body") or val.get("html") or val.get("text") or ""
-                elif isinstance(val, str) and len(val) > 10:
-                    desc_raw = val
-                if desc_raw:
+    # 1. Buscar directamente el blade oficial de habilidades (ignorando characterMasthead)
+    target_groups = []
+    for blade in blades:
+        b_type = str(blade.get("type", "")).lower()
+        if b_type in ("charactermasthead", "relatedcontent", "charactercardgrid"):
+            continue
+        if "abilit" in b_type or "tab" in b_type:
+            for key in ("groups", "tabs", "items"):
+                if isinstance(blade.get(key), list) and len(blade[key]) >= 5:
+                    target_groups = blade[key]
                     break
+        if target_groups:
+            break
 
-            description = clean_html_text(desc_raw)
-            if video_url or icon_url or description:
-                temp.append({
-                    "slot": slot,
-                    "key": slot,
-                    "name": name.strip(),
-                    "iconUrl": icon_url,
-                    "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
-                    "videoUrl": video_url,
-                    "scaling": "",
-                    "description": description
-                })
+    # 2. Respaldo: buscar lista de >= 5 elementos que NO contenga el nombre del campeón como título
+    if not target_groups:
+        def walk(node):
+            nonlocal target_groups
+            if target_groups:
+                return
+            if isinstance(node, dict):
+                if node.get("type") == "characterMasthead":
+                    return
+                for k, v in node.items():
+                    if isinstance(v, list) and len(v) >= 5:
+                        dump = json.dumps(v)
+                        # Debe tener videos mp4 y al menos 4 thumbnails/iconos distintos
+                        mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', dump)
+                        imgs = re.findall(r'https://[^"]+\.(?:png|jpg|jpeg|webp)[^"]*', dump)
+                        if len(mp4s) >= 4 and len(imgs) >= 4:
+                            target_groups = v
+                            return
+                    walk(v)
+            elif isinstance(node, list):
+                for item in node:
+                    walk(item)
+        walk(data)
 
-        if len(temp) >= 4:
-            return temp
+    abilities = []
+    for idx, grp in enumerate(target_groups[:5]):
+        if not isinstance(grp, dict):
+            continue
+        slot = slots[idx]
+        name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
 
-    return []
+        # Extraer icono (thumbnail)
+        icon_url = ""
+        thumb = grp.get("thumbnail") or grp.get("icon") or {}
+        if isinstance(thumb, dict):
+            icon_url = thumb.get("url") or thumb.get("src") or ""
+        if not icon_url:
+            imgs = re.findall(r'https://[^"]+\.(?:png|jpg|jpeg|webp)[^"]*', json.dumps(grp))
+            if imgs:
+                icon_url = imgs[0]
+
+        # Extraer video .mp4 y descripción dentro de content
+        content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
+        mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', json.dumps(content))
+        video_url = mp4s[0] if mp4s else ""
+
+        desc_raw = ""
+        for field in ("description", "body", "text", "subtitle"):
+            val = content.get(field)
+            if isinstance(val, dict):
+                desc_raw = val.get("body") or val.get("html") or val.get("text") or ""
+            elif isinstance(val, str) and len(val) > 5:
+                desc_raw = val
+            if desc_raw:
+                break
+
+        description = clean_html_text(desc_raw)
+
+        abilities.append({
+            "slot": slot,
+            "key": slot,
+            "name": name.strip(),
+            "iconUrl": icon_url,
+            "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
+            "videoUrl": video_url,
+            "scaling": "",
+            "description": description
+        })
+
+    return abilities
 
 def run_abilities_scraper():
     abilities_db = {}
@@ -124,7 +151,7 @@ def run_abilities_scraper():
                 ab_list = []
                 if next_script and next_script.string:
                     champ_json = json.loads(next_script.string)
-                    ab_list = parse_abilities_from_riot_json(champ_json)
+                    ab_list = parse_abilities_from_riot_json(champ_json, name)
 
                 if ab_list:
                     abilities_db[cid] = {
