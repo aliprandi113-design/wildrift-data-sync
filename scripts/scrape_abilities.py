@@ -255,7 +255,8 @@ def run_abilities_scraper():
                 page.goto(riot_url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(800)
 
-                               page_soup = BeautifulSoup(page.content(), "html.parser")
+                page_soup = BeautifulSoup(page.content(), "html.parser")
+                page_soup = BeautifulSoup(page.content(), "html.parser")
                 next_script = page_soup.find("script", id="__NEXT_DATA__")
                 ab_list = []
                 if next_script and next_script.string:
@@ -295,4 +296,3 @@ def run_abilities_scraper():
 
 if __name__ == "__main__":
     run_abilities_scraper()
-
