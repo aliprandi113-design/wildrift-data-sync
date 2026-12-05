@@ -1,11 +1,14 @@
 import json
 import re
+import urllib.parse
+import urllib.request
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 RIOT_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
 RIOT_BASE = f"https://{RIOT_HOST}"
 RIOT_CHAMPIONS_URL = f"{RIOT_BASE}/es-mx/champions/"
+RIOT_API_BASE = "https://riotgames.com"
 
 def normalize_id(slug: str) -> str:
     clean = slug.lower().strip()
@@ -22,174 +25,138 @@ def clean_html_text(raw_html: str) -> str:
     text = re.sub(r"\s+([,.])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
-def extract_official_abilities(page) -> list:
-    abilities = []
+def parse_abilities_from_riot_json(data: dict) -> list:
     slots = ["P", "Q", "W", "E", "R"]
-
-    # 1. Intentar primero desde __NEXT_DATA__ buscando cualquier blade o lista de habilidades
-    html_text = page.content()
-    soup = BeautifulSoup(html_text, "html.parser")
-    next_script = soup.find("script", id="__NEXT_DATA__")
-    if next_script and next_script.string:
-        try:
-            data = json.loads(next_script.string)
-
-            def find_abilities_groups(node):
-                if isinstance(node, dict):
-                    if node.get("type") in ("characterAbilities", "abilities") and isinstance(node.get("groups"), list):
-                        return node["groups"]
-                    for v in node.values():
-                        res = find_abilities_groups(v)
-                        if res:
-                            return res
-                elif isinstance(node, list):
-                    for item in node:
-                        res = find_abilities_groups(item)
-                        if res:
-                            return res
-                return None
-
-            groups = find_abilities_groups(data) or []
-            for idx, grp in enumerate(groups[:5]):
-                slot = slots[idx] if idx < len(slots) else str(idx)
-                name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
-
-                icon_url = ""
-                thumb = grp.get("thumbnail") or grp.get("icon") or {}
-                if isinstance(thumb, dict):
-                    icon_url = thumb.get("url") or thumb.get("src") or ""
-                elif isinstance(thumb, str):
-                    icon_url = thumb
-
-                video_url = ""
-                content = grp.get("content") or grp
-                if isinstance(content, dict):
-                    media = content.get("media") or {}
-                    sources = media.get("sources") or []
-                    if sources and isinstance(sources[0], dict):
-                        video_url = sources[0].get("src") or ""
-                    elif isinstance(media.get("url"), str):
-                        video_url = media["url"]
-
-                desc_raw = ""
-                if isinstance(content, dict):
-                    desc_obj = content.get("description") or content.get("body") or ""
-                    if isinstance(desc_obj, dict):
-                        desc_raw = desc_obj.get("body") or desc_obj.get("html") or ""
-                    elif isinstance(desc_obj, str):
-                        desc_raw = desc_obj
-
-                description = clean_html_text(desc_raw)
-                if icon_url or description:
-                    abilities.append({
-                        "slot": slot,
-                        "key": slot,
-                        "name": name.strip(),
-                        "iconUrl": icon_url,
-                        "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
-                        "videoUrl": video_url,
-                        "scaling": "",
-                        "description": description
-                    })
-        except Exception:
-            pass
-
-    if len(abilities) >= 4:
-        return abilities
-
-    # 2. Respaldo interactivo: hacer clic en cada botón de habilidad renderizado en pantalla
     abilities = []
-    try:
-        page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.45)")
-        page.wait_for_timeout(1200)
 
-        buttons = page.locator("section[data-testid*='Abilities'] button, [class*='abilities'] button")
-        count = min(buttons.count(), 5)
-        for idx in range(count):
+    # Buscar cualquier arreglo de 5 elementos (groups / tabs / items) que contenga videos .mp4
+    candidate_lists = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if isinstance(v, list) and 4 <= len(v) <= 6:
+                    dump = json.dumps(v)
+                    if ".mp4" in dump:
+                        candidate_lists.append(v)
+                walk(v)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(data)
+
+    for grp_list in candidate_lists:
+        temp = []
+        for idx, grp in enumerate(grp_list[:5]):
+            if not isinstance(grp, dict):
+                continue
             slot = slots[idx]
-            btn = buttons.nth(idx)
-            icon_url = btn.locator("img").first.get_attribute("src") or ""
-            btn.click(force=True)
-            page.wait_for_timeout(500)
+            name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
 
-            section = page.locator("section[data-testid*='Abilities'], [class*='abilities']").first
-            video_url = ""
-            if section.locator("video source").count() > 0:
-                video_url = section.locator("video source").first.get_attribute("src") or ""
-            elif section.locator("video").count() > 0:
-                video_url = section.locator("video").first.get_attribute("src") or ""
+            dump_item = json.dumps(grp)
+            mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', dump_item)
+            imgs = re.findall(r'https://[^"]+\.(?:png|jpg|jpeg|webp)[^"]*', dump_item)
 
-            title_el = section.locator("h2, h3, [class*='title']").first
-            name = title_el.inner_text().strip() if title_el.count() > 0 else f"Habilidad {slot}"
+            video_url = mp4s[0] if mp4s else ""
+            icon_url = imgs[0] if imgs else ""
 
-            desc_el = section.locator("p").first
-            description = desc_el.inner_text().strip() if desc_el.count() > 0 else ""
+            desc_raw = ""
+            content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
+            for field in ("description", "body", "subtitle", "text"):
+                val = content.get(field)
+                if isinstance(val, dict):
+                    desc_raw = val.get("body") or val.get("html") or val.get("text") or ""
+                elif isinstance(val, str) and len(val) > 10:
+                    desc_raw = val
+                if desc_raw:
+                    break
 
-            abilities.append({
-                "slot": slot,
-                "key": slot,
-                "name": name,
-                "iconUrl": icon_url,
-                "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
-                "videoUrl": video_url,
-                "scaling": "",
-                "description": description
-            })
-    except Exception:
-        pass
+            description = clean_html_text(desc_raw)
+            if video_url or icon_url or description:
+                temp.append({
+                    "slot": slot,
+                    "key": slot,
+                    "name": name.strip(),
+                    "iconUrl": icon_url,
+                    "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
+                    "videoUrl": video_url,
+                    "scaling": "",
+                    "description": description
+                })
+
+        if len(temp) >= 4:
+            return temp
 
     return abilities
+
+def fetch_champion_api_json(slug: str) -> dict:
+    encoded_path = urllib.parse.quote(f"/champions/{slug}/", safe="")
+    api_url = f"{RIOT_API_BASE}/{encoded_path}?locale=es-mx"
+    req = urllib.request.Request(
+        api_url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "Accept": "application/json"
+        }
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 def run_abilities_scraper():
     abilities_db = {}
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            locale="es-MX",
-            viewport={"width": 1920, "height": 1080}
-        )
-        page = context.new_page()
+    # 1. Obtener lista oficial de los 144 slugs desde la API de Riot
+    print("Obteniendo lista oficial de campeones desde Riot Publishing API...")
+    champs = {}
+    try:
+        index_encoded = urllib.parse.quote("/champions/", safe="")
+        index_url = f"{RIOT_API_BASE}/{index_encoded}?locale=es-mx"
+        req = urllib.request.Request(index_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            index_data = json.loads(resp.read().decode("utf-8"))
 
-        print(f"Conectando con {RIOT_CHAMPIONS_URL}...")
-        page.goto(RIOT_CHAMPIONS_URL, wait_until="domcontentloaded", timeout=40000)
-        page.wait_for_timeout(3000)
+        def find_slugs(node):
+            if isinstance(node, dict):
+                payload = node.get("action", {}).get("payload", {}) if isinstance(node.get("action"), dict) else {}
+                url_val = str(payload.get("url") or node.get("url") or "")
+                m = re.search(r"/champions/([^/]+)/?$", url_val)
+                if m:
+                    s = m.group(1).lower()
+                    if s not in champs:
+                        champs[s] = node.get("title") or s.capitalize()
+                for v in node.values():
+                    find_slugs(v)
+            elif isinstance(node, list):
+                for it in node:
+                    find_slugs(it)
 
-        soup = BeautifulSoup(page.content(), "html.parser")
-        champs = {}
-        for a in soup.find_all("a", href=True):
-            match = re.match(r"^(?:https://wildrift\.leagueoflegends\.com)?/es-mx/champions/([^/]+)/?$", a["href"])
-            if match:
-                slug = match.group(1).lower()
-                if slug not in champs:
-                    champs[slug] = a.get_text(strip=True) or slug.capitalize()
+        find_slugs(index_data)
+    except Exception as e:
+        print(f"Aviso leyendo índice API: {e}")
 
-        print(f"Campeones detectados: {len(champs)}")
+    print(f"Campeones detectados: {len(champs)}")
 
-        for slug in sorted(champs.keys()):
-            cid = normalize_id(slug)
-            name = champs[slug]
-            url = f"{RIOT_CHAMPIONS_URL}{slug}/"
-            try:
-                page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1200)
-                ab_list = extract_official_abilities(page)
-
-                if ab_list:
-                    abilities_db[cid] = {
-                        "id": cid,
-                        "slug": slug,
-                        "name": name,
-                        "abilities": ab_list
-                    }
-                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades + videos")
-                else:
-                    print(f"[!] Sin habilidades en {url}")
-            except Exception as e:
-                print(f"[Error] {name} ({cid}): {e}")
-
-        browser.close()
+    # 2. Consultar JSON oficial de cada campeón
+    for slug in sorted(champs.keys()):
+        cid = normalize_id(slug)
+        name = champs[slug]
+        try:
+            champ_json = fetch_champion_api_json(slug)
+            ab_list = parse_abilities_from_riot_json(champ_json)
+            if ab_list:
+                abilities_db[cid] = {
+                    "id": cid,
+                    "slug": slug,
+                    "name": name,
+                    "abilities": ab_list
+                }
+                vids = sum(1 for a in ab_list if a.get("videoUrl"))
+                print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
+            else:
+                print(f"[!] Sin habilidades en JSON para {slug}")
+        except Exception as e:
+            print(f"[Error] {name} ({cid}): {e}")
 
     with open("abilities_wr.json", "w", encoding="utf-8") as f:
         json.dump(abilities_db, f, ensure_ascii=False, indent=2)
