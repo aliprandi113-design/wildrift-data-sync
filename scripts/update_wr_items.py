@@ -226,7 +226,8 @@ def normalize_id(name: str) -> str:
 def load_ddragon_es_names() -> dict:
 ....mapping = {}
 ....try:
-........ver = requests.get(f"https://{DDRAGON_HOST}/api/versions.json", timeout=10).json()[0]
+........ver_list = requests.get(f"https://{DDRAGON_HOST}/api/versions.json", timeout=10).json()
+........ver = next(iter(ver_list))
 ........en_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/en_US/item.json", timeout=10).json()["data"]
 ........es_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/es_MX/item.json", timeout=10).json()["data"]
 ........for k, v in en_data.items():
@@ -259,21 +260,23 @@ def translate_to_spanish(text: str) -> str:
 ........return translated
 ....except Exception:
 ........return text
-def extract_clean_passive(infobox, full_text: str) -> str:
+def extract_clean_passive(full_text: str) -> str:
 ....raw = full_text
 ....m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\b.)", raw, re.IGNORECASE)
 ....if m:
 ........raw = m.group(1)
 ....else:
 ........raw = re.sub(r"^.?\bStats\b.?(?=[A-Z][a-z]+\s:)", "", raw)
-....raw = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability)\b", raw, maxsplit=1, flags=re.IGNORECASE)[0]
+....parts = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability)\b", raw, maxsplit=1, flags=re.IGNORECASE)
+....raw = next(iter(parts))
 ....raw = re.sub(r"\s+", " ", raw).strip(" .:-")
 ....raw = re.sub(r"^(?:Unique\s*[–-]\s*)?Passive\s*[–-]\s*([^:]+):", r"ÚNICA - Pasiva (\1):", raw, flags=re.IGNORECASE)
 ....raw = re.sub(r"^(?:Unique\s*[–-]\s*)?Active\s*[–-]\s*([^:]+):", r"ÚNICA - Activa (\1):", raw, flags=re.IGNORECASE)
 ....raw = re.sub(r"^Passive\s*:", "Pasiva:", raw, flags=re.IGNORECASE)
 ....raw = re.sub(r"^Active\s*:", "Activa:", raw, flags=re.IGNORECASE)
 ....if len(raw) > 380:
-........raw = raw[:377].rsplit(" ", 1)[0] + "..."
+........cut = raw[:377].rsplit(" ", 1)
+........raw = next(iter(cut)) + "..."
 ....return translate_to_spanish(raw)
 def infer_category(item_id: str, section: str, stats: dict) -> str:
 ....if section == "Boots":
@@ -309,7 +312,7 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ........else:
 ............nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text[:600]) if 400 <= int(n) <= 3800]
 ............if nums:
-................cost = nums[0]
+................cost = next(iter(nums))
 ....if cost == 0:
 ........return None
 ....def find_stat(patterns):
@@ -319,15 +322,15 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ................return float(m.group(1))
 ........return 0.0
 ....stats = {
-........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
-........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
-........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
-........"armor": find_stat([r"+(\d+)\sArmor"]),
-........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
-........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
+........"hp": find_stat([r"+\s*(?:Max\s*)?Health", r"+\sHP"]),
+........"ad": find_stat([r"+\sAttack\sDamage", r"+\sAD"]),
+........"ap": find_stat([r"+\sAbility\sPower", r"+\sAP"]),
+........"armor": find_stat([r"+\sArmor"]),
+........"mr": find_stat([r"+\sMagic\sResist"]),
+........"abilityHaste": int(find_stat([r"+\sAbility\sHaste"]))
 ....}
 ....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
-....description_es = extract_clean_passive(infobox, text)
+....description_es = extract_clean_passive(text)
 ....category = infer_category(item_id, section, stats)
 ....tier = "Activo" if item_id in ACTIVE_IDS else "Mejorado"
 ....ap_mult = 0.30 if "rabadon" in item_id else 0.0
@@ -348,7 +351,7 @@ def new_light_page(context):
 ....return page
 def main():
 ....dd_es_names = load_ddragon_es_names()
-....items_output = []
+....items_output = list()
 ....with sync_playwright() as p:
 ........browser = p.chromium.launch(
 ............headless=True,
@@ -365,7 +368,7 @@ def main():
 ........content = soup.find("div", class_="mw-parser-output") or soup
 ........valid_sections = {"Mid tier items", "Upgraded items", "Boots"}
 ........current_section = ""
-........targets = []
+........targets = list()
 ........seen_urls = set()
 ........for el in content.descendants:
 ............if getattr(el, "name", None) in ("h2", "h3", "dt", "p", "b", "strong", "div"):
@@ -414,8 +417,7 @@ def main():
 ....with open("items_wr.json", "w", encoding="utf-8") as f:
 ........json.dump(items_output, f, ensure_ascii=False, indent=2)
 ....print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
-if name == "main":
-....main()
+main()
 """
 import re
 clean_code = re.sub(r"^.+", lambda m: " " * len(m.group(0)), RAW_CODE, flags=re.MULTILINE)
