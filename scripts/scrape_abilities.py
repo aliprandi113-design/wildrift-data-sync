@@ -1,11 +1,9 @@
 import json
 import re
-import urllib.parse
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 RIOT_WEB_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
-RIOT_PUB_HOST = ".".join(["content", "publishing", "riotgames", "com"])
 RIOT_CHAMPIONS_URL = f"https://{RIOT_WEB_HOST}/es-mx/champions/"
 
 def normalize_id(slug: str) -> str:
@@ -115,27 +113,30 @@ def run_abilities_scraper():
         for slug in sorted(champs.keys()):
             cid = normalize_id(slug)
             name = champs[slug]
-            encoded_path = urllib.parse.quote(f"/champions/{slug}/", safe="")
-            api_url = f"https://{RIOT_PUB_HOST}/publishing-content/v2.0/build/channel/wildrift_website/page/{encoded_path}?locale=es-mx"
+            champ_url = f"{RIOT_CHAMPIONS_URL}{slug}/"
 
             try:
-                resp = context.request.get(api_url, timeout=15000)
-                if resp.ok:
-                    champ_json = resp.json()
+                page.goto(champ_url, wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(900)
+
+                page_soup = BeautifulSoup(page.content(), "html.parser")
+                next_script = page_soup.find("script", id="__NEXT_DATA__")
+                ab_list = []
+                if next_script and next_script.string:
+                    champ_json = json.loads(next_script.string)
                     ab_list = parse_abilities_from_riot_json(champ_json)
-                    if ab_list:
-                        abilities_db[cid] = {
-                            "id": cid,
-                            "slug": slug,
-                            "name": name,
-                            "abilities": ab_list
-                        }
-                        vids = sum(1 for a in ab_list if a.get("videoUrl"))
-                        print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
-                    else:
-                        print(f"[!] Sin habilidades en JSON para {slug}")
+
+                if ab_list:
+                    abilities_db[cid] = {
+                        "id": cid,
+                        "slug": slug,
+                        "name": name,
+                        "abilities": ab_list
+                    }
+                    vids = sum(1 for a in ab_list if a.get("videoUrl"))
+                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
                 else:
-                    print(f"[!] HTTP {resp.status} para {slug}")
+                    print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
             except Exception as e:
                 print(f"[Error] {name} ({cid}): {e}")
 
