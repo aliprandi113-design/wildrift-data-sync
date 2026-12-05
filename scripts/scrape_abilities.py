@@ -1,10 +1,45 @@
 import json
 import re
+import subprocess
+import sys
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
+try:
+    from deep_translator import GoogleTranslator
+except ImportError:
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "deep-translator"])
+    from deep_translator import GoogleTranslator
+
 RIOT_WEB_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
 RIOT_CHAMPIONS_URL = f"https://{RIOT_WEB_HOST}/es-mx/champions/"
+
+WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
+WIKI_BASE = f"https://{WIKI_HOST}"
+
+WIKI_NAME_OVERRIDES = {
+    "aurelionsol": "Aurelion Sol",
+    "bard": "Bard",
+    "belveth": "Bel'Veth",
+    "chogath": "Cho'Gath",
+    "drmundo": "Dr. Mundo",
+    "jarvaniv": "Jarvan IV",
+    "kaisa": "Kai'Sa",
+    "khazix": "Kha'Zix",
+    "kogmaw": "Kog'Maw",
+    "ksante": "K'Sante",
+    "leesin": "Lee Sin",
+    "masteryi": "Master Yi",
+    "missfortune": "Miss Fortune",
+    "monkeyking": "Wukong",
+    "nunu": "Nunu & Willump",
+    "reksai": "Rek'Sai",
+    "renata": "Renata Glasc",
+    "tahmkench": "Tahm Kench",
+    "twistedfate": "Twisted Fate",
+    "velkoz": "Vel'Koz",
+    "xinzhao": "Xin Zhao"
+}
 
 def normalize_id(slug: str) -> str:
     clean = slug.lower().strip()
@@ -21,11 +56,40 @@ def clean_html_text(raw_html: str) -> str:
     text = re.sub(r"\s+([,.])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
-def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
+def translate_stats_text(en_text: str, translator: GoogleTranslator) -> str:
+    if not en_text.strip():
+        return ""
+    try:
+        protected = en_text
+        protected = re.sub(r"\bAD\b", "__AD__", protected)
+        protected = re.sub(r"\bAP\b", "__AP__", protected)
+        protected = re.sub(r"\bHP\b", "__HP__", protected)
+        protected = re.sub(r"\bMR\b", "__MR__", protected)
+        protected = re.sub(r"\bAR\b", "__ARM__", protected)
+
+        lines = [ln.strip() for ln in protected.split("\n") if ln.strip()]
+        translated_lines = []
+        for ln in lines:
+            tr = translator.translate(ln) or ln
+            tr = (tr.replace("__AD__", "AD")
+                    .replace("__AP__", "AP")
+                    .replace("__HP__", "HP")
+                    .replace("__MR__", "RM")
+                    .replace("__ARM__", "ARM")
+                    .replace("STATIC COOLDOWN:", "ENFRIAMIENTO ESTÁTICO:")
+                    .replace("COOLDOWN:", "ENFRIAMIENTO:")
+                    .replace("COST:", "COSTO:")
+                    .replace("CAST TIME:", "LANZAMIENTO:")
+                    .replace("RANGE:", "ALCANCE:"))
+            translated_lines.append(tr)
+        return "\n".join(translated_lines)
+    except Exception:
+        return en_text
+
+def parse_abilities_from_riot_json(data: dict) -> list:
     slots = ["P", "Q", "W", "E", "R"]
     blades = data.get("props", {}).get("pageProps", {}).get("page", {}).get("blades", [])
 
-    # 1. Buscar directamente el blade oficial de habilidades (ignorando characterMasthead)
     target_groups = []
     for blade in blades:
         b_type = str(blade.get("type", "")).lower()
@@ -39,7 +103,6 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
         if target_groups:
             break
 
-    # 2. Respaldo: buscar lista de >= 5 elementos que NO contenga el nombre del campeón como título
     if not target_groups:
         def walk(node):
             nonlocal target_groups
@@ -51,7 +114,6 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
                 for k, v in node.items():
                     if isinstance(v, list) and len(v) >= 5:
                         dump = json.dumps(v)
-                        # Debe tener videos mp4 y al menos 4 thumbnails/iconos distintos
                         mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', dump)
                         imgs = re.findall(r'https://[^"]+\.(?:png|jpg|jpeg|webp)[^"]*', dump)
                         if len(mp4s) >= 4 and len(imgs) >= 4:
@@ -68,9 +130,8 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
         if not isinstance(grp, dict):
             continue
         slot = slots[idx]
-        name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
+        name = (grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}").strip()
 
-        # Extraer icono (thumbnail)
         icon_url = ""
         thumb = grp.get("thumbnail") or grp.get("icon") or {}
         if isinstance(thumb, dict):
@@ -80,7 +141,6 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
             if imgs:
                 icon_url = imgs[0]
 
-        # Extraer video .mp4 y descripción dentro de content
         content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
         mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', json.dumps(content))
         video_url = mp4s[0] if mp4s else ""
@@ -100,7 +160,7 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
         abilities.append({
             "slot": slot,
             "key": slot,
-            "name": name.strip(),
+            "name": name,
             "iconUrl": icon_url,
             "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
             "videoUrl": video_url,
@@ -110,8 +170,55 @@ def parse_abilities_from_riot_json(data: dict, champ_name: str) -> list:
 
     return abilities
 
+def scrape_wiki_abilities_with_stats(html_text: str, translator: GoogleTranslator) -> list:
+    soup = BeautifulSoup(html_text, "html.parser")
+    skill_containers = soup.find_all("div", class_=re.compile(r"skill_wrapper|ability-container|skill-tabs", re.I))
+    if not skill_containers:
+        abilities_h2 = soup.find(["h2", "span"], id=re.compile(r"^Abilities", re.I))
+        if abilities_h2:
+            parent = abilities_h2.find_parent(["h2", "div"])
+            if parent:
+                skill_containers = []
+                curr = parent.find_next_sibling()
+                while curr and curr.name != "h2":
+                    if curr.name == "div" and curr.find("h3"):
+                        skill_containers.append(curr)
+                    curr = curr.find_next_sibling()
+
+    extracted = []
+    for box in skill_containers[:5]:
+        lines = []
+
+        header_stats = box.find_all(["div", "span"], class_=re.compile(r"skill_header|stat|cooldown|cost", re.I))
+        seen_meta = set()
+        for hs in header_stats:
+            txt = re.sub(r"\s+", " ", hs.get_text(" ", strip=True))
+            if any(k in txt.upper() for k in ("COOLDOWN", "COST", "RANGE", "CAST TIME")) and len(txt) < 120:
+                if txt not in seen_meta:
+                    seen_meta.add(txt)
+                    lines.append(txt)
+
+        for p in box.find_all("p"):
+            p_txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True))
+            if len(p_txt) > 12:
+                lines.append(p_txt)
+
+        for dl in box.find_all(["dl", "tr", "div"], class_=re.compile(r"skill_leveling|leveling|data-row", re.I)):
+            row_txt = re.sub(r"\s+", " ", dl.get_text(" ", strip=True))
+            if ":" in row_txt and any(ch.isdigit() for ch in row_txt) and len(row_txt) < 180:
+                if row_txt not in lines:
+                    lines.append(f"• {row_txt}")
+
+        if lines:
+            raw_block = "\n".join(lines)
+            translated = translate_stats_text(raw_block, translator)
+            extracted.append(translated)
+
+    return extracted
+
 def run_abilities_scraper():
     abilities_db = {}
+    translator = GoogleTranslator(source="en", target="es")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -140,39 +247,45 @@ def run_abilities_scraper():
         for slug in sorted(champs.keys()):
             cid = normalize_id(slug)
             name = champs[slug]
-            champ_url = f"{RIOT_CHAMPIONS_URL}{slug}/"
+            riot_url = f"{RIOT_CHAMPIONS_URL}{slug}/"
+            wiki_name = WIKI_NAME_OVERRIDES.get(cid) or " ".join(w.capitalize() for w in slug.replace("-", " ").split())
+            wiki_url = f"{WIKI_BASE}/en-us/WR:{wiki_name.replace(' ', '_')}"
 
             try:
-                page.goto(champ_url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(900)
+                page.goto(riot_url, wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(800)
 
                 page_soup = BeautifulSoup(page.content(), "html.parser")
-                next_script = page_soup.find("script", id="__NEXT_DATA__")
-                ab_list = []
-                if next_script and next_script.string:
-                    champ_json = json.loads(next_script.string)
-                    ab_list = parse_abilities_from_riot_json(champ_json, name)
-
-                if ab_list:
-                    abilities_db[cid] = {
-                        "id": cid,
-                        "slug": slug,
-                        "name": name,
-                        "abilities": ab_list
-                    }
-                    vids = sum(1 for a in ab_list if a.get("videoUrl"))
-                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades | {vids} videos")
-                else:
-                    print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
-            except Exception as e:
-                print(f"[Error] {name} ({cid}): {e}")
-
-        browser.close()
-
-    with open("abilities_wr.json", "w", encoding="utf-8") as f:
-        json.dump(abilities_db, f, ensure_ascii=False, indent=2)
-
-    print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
-
-if __name__ == "__main__":
-    run_abilities_scraper()
+next_script = page_soup.find("script", id="NEXT_DATA")
+ab_list = []
+if next_script and next_script.string:
+champ_json = json.loads(next_script.string)
+ab_list = parse_abilities_from_riot_json(champ_json)
+if ab_list:
+try:
+page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
+page.wait_for_timeout(800)
+wiki_descs = scrape_wiki_abilities_with_stats(page.content(), translator)
+for i in range(min(len(ab_list), len(wiki_descs))):
+if wiki_descs[i].strip():
+ab_list[i]["description"] = wiki_descs[i].strip()
+except Exception as we:
+print(f"[Aviso Wiki] {wiki_name}: {we}")
+abilities_db[cid] = {
+"id": cid,
+"slug": slug,
+"name": name,
+"abilities": ab_list
+}
+vids = sum(1 for a in ab_list if a.get("videoUrl"))
+print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades con stats Wiki | {vids} videos")
+else:
+print(f"[!] Sin habilidades en NEXT_DATA para {slug}")
+except Exception as e:
+print(f"[Error] {name} ({cid}): {e}")
+browser.close()
+with open("abilities_wr.json", "w", encoding="utf-8") as f:
+json.dump(abilities_db, f, ensure_ascii=False, indent=2)
+print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
+if name == "main":
+run_abilities_scraper()
