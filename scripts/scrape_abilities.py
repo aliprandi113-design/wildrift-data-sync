@@ -1,5 +1,4 @@
 import json
-import os
 import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
@@ -23,52 +22,65 @@ def clean_html_text(raw_html: str) -> str:
     text = re.sub(r"\s+([,.])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
-def extract_official_abilities(html_text: str) -> list:
-    soup = BeautifulSoup(html_text, "html.parser")
+def extract_official_abilities(page) -> list:
     abilities = []
     slots = ["P", "Q", "W", "E", "R"]
 
+    # 1. Intentar primero desde __NEXT_DATA__ buscando cualquier blade o lista de habilidades
+    html_text = page.content()
+    soup = BeautifulSoup(html_text, "html.parser")
     next_script = soup.find("script", id="__NEXT_DATA__")
-    if not next_script or not next_script.string:
-        return abilities
+    if next_script and next_script.string:
+        try:
+            data = json.loads(next_script.string)
 
-    try:
-        data = json.loads(next_script.string)
-        blades = data.get("props", {}).get("pageProps", {}).get("page", {}).get("blades", [])
+            def find_abilities_groups(node):
+                if isinstance(node, dict):
+                    if node.get("type") in ("characterAbilities", "abilities") and isinstance(node.get("groups"), list):
+                        return node["groups"]
+                    for v in node.values():
+                        res = find_abilities_groups(v)
+                        if res:
+                            return res
+                elif isinstance(node, list):
+                    for item in node:
+                        res = find_abilities_groups(item)
+                        if res:
+                            return res
+                return None
 
-        for blade in blades:
-            if blade.get("type") == "characterAbilities":
-                groups = blade.get("groups") or []
-                for idx, grp in enumerate(groups[:5]):
-                    slot = slots[idx] if idx < len(slots) else str(idx)
-                    name = grp.get("label") or grp.get("title") or f"Habilidad {slot}"
+            groups = find_abilities_groups(data) or []
+            for idx, grp in enumerate(groups[:5]):
+                slot = slots[idx] if idx < len(slots) else str(idx)
+                name = grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}"
 
-                    # Icono oficial
-                    icon_url = ""
-                    thumb = grp.get("thumbnail") or {}
-                    if isinstance(thumb, dict):
-                        icon_url = thumb.get("url") or thumb.get("src") or ""
+                icon_url = ""
+                thumb = grp.get("thumbnail") or grp.get("icon") or {}
+                if isinstance(thumb, dict):
+                    icon_url = thumb.get("url") or thumb.get("src") or ""
+                elif isinstance(thumb, str):
+                    icon_url = thumb
 
-                    # Video demostrativo .mp4 oficial de la habilidad
-                    video_url = ""
-                    content = grp.get("content") or {}
-                    if isinstance(content, dict):
-                        media = content.get("media") or {}
-                        sources = media.get("sources") or []
-                        if sources and isinstance(sources[0], dict):
-                            video_url = sources[0].get("src") or ""
+                video_url = ""
+                content = grp.get("content") or grp
+                if isinstance(content, dict):
+                    media = content.get("media") or {}
+                    sources = media.get("sources") or []
+                    if sources and isinstance(sources[0], dict):
+                        video_url = sources[0].get("src") or ""
+                    elif isinstance(media.get("url"), str):
+                        video_url = media["url"]
 
-                    # Descripción oficial del juego (corta y directa)
-                    desc_raw = ""
-                    if isinstance(content, dict):
-                        desc_obj = content.get("description") or {}
-                        if isinstance(desc_obj, dict):
-                            desc_raw = desc_obj.get("body") or desc_obj.get("html") or ""
-                        elif isinstance(desc_obj, str):
-                            desc_raw = desc_obj
+                desc_raw = ""
+                if isinstance(content, dict):
+                    desc_obj = content.get("description") or content.get("body") or ""
+                    if isinstance(desc_obj, dict):
+                        desc_raw = desc_obj.get("body") or desc_obj.get("html") or ""
+                    elif isinstance(desc_obj, str):
+                        desc_raw = desc_obj
 
-                    description = clean_html_text(desc_raw)
-
+                description = clean_html_text(desc_raw)
+                if icon_url or description:
                     abilities.append({
                         "slot": slot,
                         "key": slot,
@@ -79,8 +91,52 @@ def extract_official_abilities(html_text: str) -> list:
                         "scaling": "",
                         "description": description
                     })
-    except Exception as e:
-        print(f"Error parseando __NEXT_DATA__: {e}")
+        except Exception:
+            pass
+
+    if len(abilities) >= 4:
+        return abilities
+
+    # 2. Respaldo interactivo: hacer clic en cada botón de habilidad renderizado en pantalla
+    abilities = []
+    try:
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.45)")
+        page.wait_for_timeout(1200)
+
+        buttons = page.locator("section[data-testid*='Abilities'] button, [class*='abilities'] button")
+        count = min(buttons.count(), 5)
+        for idx in range(count):
+            slot = slots[idx]
+            btn = buttons.nth(idx)
+            icon_url = btn.locator("img").first.get_attribute("src") or ""
+            btn.click(force=True)
+            page.wait_for_timeout(500)
+
+            section = page.locator("section[data-testid*='Abilities'], [class*='abilities']").first
+            video_url = ""
+            if section.locator("video source").count() > 0:
+                video_url = section.locator("video source").first.get_attribute("src") or ""
+            elif section.locator("video").count() > 0:
+                video_url = section.locator("video").first.get_attribute("src") or ""
+
+            title_el = section.locator("h2, h3, [class*='title']").first
+            name = title_el.inner_text().strip() if title_el.count() > 0 else f"Habilidad {slot}"
+
+            desc_el = section.locator("p").first
+            description = desc_el.inner_text().strip() if desc_el.count() > 0 else ""
+
+            abilities.append({
+                "slot": slot,
+                "key": slot,
+                "name": name,
+                "iconUrl": icon_url,
+                "iconFile": icon_url.split("/")[-1].split("?")[0] if icon_url else "",
+                "videoUrl": video_url,
+                "scaling": "",
+                "description": description
+            })
+    except Exception:
+        pass
 
     return abilities
 
@@ -118,7 +174,7 @@ def run_abilities_scraper():
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(1200)
-                ab_list = extract_official_abilities(page.content())
+                ab_list = extract_official_abilities(page)
 
                 if ab_list:
                     abilities_db[cid] = {
