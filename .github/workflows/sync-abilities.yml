@@ -1,37 +1,86 @@
-name: Sync Wild Rift Abilities
+def translate_stats_text(en_text: str, translator: GoogleTranslator) -> str:
+    if not en_text.strip():
+        return ""
+    try:
+        protected = en_text
+        protected = re.sub(r"\bAD\b", "__AD__", protected)
+        protected = re.sub(r"\bAP\b", "__AP__", protected)
+        protected = re.sub(r"\bHP\b", "__HP__", protected)
+        protected = re.sub(r"\bMR\b", "__MR__", protected)
+        protected = re.sub(r"\bAR\b", "__ARM__", protected)
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * 1' # Se ejecuta automáticamente todos los lunes a las 08:00 UTC
+        lines = [ln.strip() for ln in protected.split("\n") if ln.strip()]
+        translated_lines = []
+        for ln in lines:
+            tr = translator.translate(ln) or ln
+            tr = (tr.replace("__AD__", "AD")
+                    .replace("__AP__", "AP")
+                    .replace("__HP__", "HP")
+                    .replace("__MR__", "RM")
+                    .replace("__ARM__", "ARM"))
+            tr = re.sub(r"STATIC COOLDOWN\s*:", "ENFRIAMIENTO ESTÁTICO:", tr, flags=re.I)
+            tr = re.sub(r"COOLDOWN\s*:", "ENFRIAMIENTO:", tr, flags=re.I)
+            tr = re.sub(r"COST\s*:", "COSTO:", tr, flags=re.I)
+            tr = re.sub(r"CAST TIME\s*:", "LANZAMIENTO:", tr, flags=re.I)
+            tr = re.sub(r"RANGE\s*:", "ALCANCE:", tr, flags=re.I)
+            translated_lines.append(tr)
+        return "\n".join(translated_lines)
+    except Exception:
+        return en_text
 
-permissions:
-  contents: write
 
-jobs:
-  sync-abilities:
-    runs-on: ubuntu-latest
+def scrape_wiki_abilities_with_stats(html_text: str, translator: GoogleTranslator) -> list:
+    soup = BeautifulSoup(html_text, "html.parser")
+    skill_boxes = soup.find_all("div", class_=re.compile(r"\bskill\b", re.I))
+    # Filtrar solo los contenedores principales de cada habilidad (P, Q, W, E, R)
+    main_boxes = [b for b in skill_boxes if b.find(["h3", "div"], class_=re.compile(r"skill_header|mw-headline", re.I))]
+    if not main_boxes:
+        main_boxes = skill_boxes
 
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+    extracted = []
+    for box in main_boxes[:5]:
+        lines = []
+        seen = set()
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+        # 1. Extraer Enfriamiento, Costo, Alcance (sin el título en inglés)
+        for stat_el in box.find_all(["div", "span", "td"], class_=re.compile(r"stat|cooldown|cost|range", re.I)):
+            txt = re.sub(r"\s+", " ", stat_el.get_text(" ", strip=True))
+            m = re.search(r"((?:STATIC COOLDOWN|COOLDOWN|COST|RANGE|CAST TIME)\s*:\s*[^|•\n]+)", txt, flags=re.I)
+            if m:
+                clean_meta = m.group(1).strip()
+                if clean_meta.lower() not in seen and len(clean_meta) < 90:
+                    seen.add(clean_meta.lower())
+                    lines.append(clean_meta)
 
-      - name: Install dependencies
-        run: |
-          pip install beautifulsoup4 playwright deep-translator
-          playwright install chromium
+        # 2. Extraer párrafos descriptivos reales de la habilidad
+        for p in box.find_all("p"):
+            p_txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True))
+            if len(p_txt) > 15 and p_txt.lower() not in seen:
+                seen.add(p_txt.lower())
+                lines.append(p_txt)
 
-      - name: Run abilities scraper
-        run: python scripts/scrape_abilities.py
+        # 3. Extraer valores por nivel / escalados (ej. FIRST CAST DAMAGE: 15 / 45 / 75 / 105 (+ 75% AD))
+        for row in box.find_all(["dl", "tr", "div"], class_=re.compile(r"skill_leveling|leveling", re.I)):
+            dt_dd = row.find_all(["dt", "dd"])
+            if len(dt_dd) >= 2:
+                for i in range(0, len(dt_dd) - 1, 2):
+                    label = re.sub(r"\s+", " ", dt_dd[i].get_text(" ", strip=True)).rstrip(":")
+                    val = re.sub(r"\s+", " ", dt_dd[i + 1].get_text(" ", strip=True))
+                    entry = f"• {label}: {val}"
+                    if entry.lower() not in seen and len(entry) < 180:
+                        seen.add(entry.lower())
+                        lines.append(entry)
+            else:
+                r_txt = re.sub(r"\s+", " ", row.get_text(" ", strip=True))
+                if ":" in r_txt and any(c.isdigit() for c in r_txt) and r_txt.lower() not in seen and len(r_txt) < 180:
+                    seen.add(r_txt.lower())
+                    lines.append(f"• {r_txt}")
 
-      - name: Commit and push abilities_wr.json
-        run: |
-          git config --local user.email "github-actions[bot]@://github.com"
-          git config --local user.name "github-actions[bot]"
-          git add abilities_wr.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update abilities_wr.json" && git push)
+        if lines:
+            raw_block = "\n".join(lines)
+            translated = translate_stats_text(raw_block, translator)
+            extracted.append(translated)
+        else:
+            extracted.append("")
+
+    return extracted
