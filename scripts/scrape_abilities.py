@@ -272,6 +272,7 @@ def scrape_wiki_abilities_with_stats(html_text: str) -> list:
 ....return list(zip(wiki_titles, translated_blocks))
 def run_abilities_scraper():
 ....abilities_db = {}
+
 ....with sync_playwright() as p:
 ........browser = p.chromium.launch(headless=True)
 ........context = browser.new_context(
@@ -280,33 +281,40 @@ def run_abilities_scraper():
 ............viewport={"width": 1920, "height": 1080}
 ........)
 ........page = context.new_page()
+
 ........print(f"Conectando con {RIOT_CHAMPIONS_URL}...")
 ........page.goto(RIOT_CHAMPIONS_URL, wait_until="domcontentloaded", timeout=40000)
 ........page.wait_for_timeout(2500)
+
 ........soup = BeautifulSoup(page.content(), "html.parser")
 ........champs = {}
 ........for a in soup.find_all("a", href=True):
-............match = re.match(r"^(?:leagueoflegends.com)?/es-mx/champions/([^/]+)/?$", a["href"])
+............match = re.match(r"^(?:https://wildrift\.leagueoflegends\.com)?/es-mx/champions/([^/]+)/?$", a["href"])
 ............if match:
 ................slug = match.group(1).lower()
 ................if slug not in champs:
 ....................champs[slug] = a.get_text(strip=True) or slug.capitalize()
+
 ........print(f"Campeones detectados: {len(champs)}")
+
 ........for slug in sorted(champs.keys()):
 ............cid = normalize_id(slug)
 ............name = champs[slug]
 ............riot_url = f"{RIOT_CHAMPIONS_URL}{slug}/"
 ............wiki_name = WIKI_NAME_OVERRIDES.get(cid) or " ".join(w.capitalize() for w in slug.replace("-", " ").split())
 ............wiki_url = f"{WIKI_BASE}/en-us/WR:{wiki_name.replace(' ', '_')}"
+
 ............try:
 ................page.goto(riot_url, wait_until="domcontentloaded", timeout=25000)
 ................page.wait_for_timeout(800)
+
 ................page_soup = BeautifulSoup(page.content(), "html.parser")
-................next_script = page_soup.find("script", id="NEXT_DATA")
+................next_script = page_soup.find("script", id="__NEXT_DATA__")
 ................ab_list = []
 ................if next_script and next_script.string:
 ....................champ_json = json.loads(next_script.string)
 ....................ab_list = parse_abilities_from_riot_json(champ_json)
+
 ................if ab_list:
 ....................try:
 ........................page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
@@ -320,6 +328,7 @@ def run_abilities_scraper():
 ................................ab_list[i]["description"] = w_desc.strip()
 ....................except Exception as we:
 ........................print(f"[Aviso Wiki] {wiki_name}: {we}")
+
 ....................abilities_db[cid] = {
 ........................"id": cid,
 ........................"slug": slug,
@@ -330,18 +339,24 @@ def run_abilities_scraper():
 ....................print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades en español | {vids} videos")
 ....................time.sleep(0.35)
 ................else:
-....................print(f"[!] Sin habilidades en NEXT_DATA para {slug}")
+....................print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
 ............except Exception as e:
 ................print(f"[Error] {name} ({cid}): {e}")
+
 ........browser.close()
+
 ....with open("abilities_wr.json", "w", encoding="utf-8") as f:
 ........json.dump(abilities_db, f, ensure_ascii=False, indent=2)
+
 ....print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
-if name == "main":
+
+if __name__ == "__main__":
 ....run_abilities_scraper()
 """
+
 clean_lines = []
 for line in RAW_SCRIPT.splitlines():
-dots = len(line) - len(line.lstrip("."))
-clean_lines.append((" " * dots) + line[dots:])
+    dots = len(line) - len(line.lstrip("."))
+    clean_lines.append((" " * dots) + line[dots:])
+
 exec("\n".join(clean_lines))
