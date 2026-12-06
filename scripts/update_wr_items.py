@@ -1,8 +1,11 @@
 import base64, zlib
 CODE = b"""eNrtPW1v2zjy918x2BcD2G17m7vd5lGgiwNt9g4HNDtgsR/214VEmY4lyhQp2W69aP99Z0iK8kd+cX3NXY7rRJZkDklyZjgzHPnZ84u+X6q6L4q6K+oH/7x1X5Z1U9R/95e+21d9v1d5e9S9a9e1a9e1b9e1c9e1d9e1e9e1f9e1g9e1h9e1i9e1j9e1k9e1l9e1m9e1n9e1o9e1p9e1q9e1r9e1s9e1t9e1u9e1v9e1w9e1x9e1y9e1z9e109e119e129e139e149e159e169e179e189e199e1+9e1/9e2A"""
+  import re
+
 RAW_CODE = """
 import json
 import re
+import time
 from urllib.parse import unquote
 import requests
 from bs4 import BeautifulSoup
@@ -229,7 +232,6 @@ CATEGORY_MAP = {
 ........"black_mist_scythe", "bulwark_of_the_mountain"
 ....],
 }
-
 def normalize_id(name: str) -> str:
 ....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 
@@ -247,10 +249,12 @@ def load_ddragon_es_names() -> dict:
 ....except Exception:
 ........pass
 ....return mapping
+
 def translate_to_spanish(text: str) -> str:
 ....if not text.strip():
 ........return ""
 ....try:
+........time.sleep(0.3)
 ........translated = translator.translate(text)
 ........replacements = {
 ............"Poder de habilidad": "Poder de Habilidad",
@@ -269,32 +273,42 @@ def translate_to_spanish(text: str) -> str:
 ........return translated
 ....except Exception:
 ........return text
+
 def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
 ....stats_lines = list()
 ....effect_lines = list()
+
 ....if infobox:
-........for header in infobox.find_all("div", class_="infobox-header"):
-............h_text = header.get_text(" ", strip=True).lower()
-............section = header.find_next_sibling("div", class_="infobox-section")
-............if not section:
-................continue
-............rows = [r.get_text(" ", strip=True) for r in section.find_all("div", class_="infobox-data-value") if r.get_text(strip=True)]
+........sections = infobox.find_all(["section", "div"], class_=re.compile(r"pi-item|infobox-section"))
+........for sec in sections:
+............header_el = sec.find(["h2", "h3", "div"], class_=re.compile(r"pi-header|infobox-header"))
+............h_text = header_el.get_text(" ", strip=True).lower() if header_el else ""
+............values = sec.find_all(["div", "td"], class_=re.compile(r"pi-data-value|infobox-data-value"))
+............rows = [re.sub(r"\s+", " ", v.get_text(" ", strip=True)).strip() for v in values if v.get_text(strip=True)]
+
 ............if "stat" in h_text:
 ................stats_lines.extend(rows)
 ............elif any(k in h_text for k in ("passive", "active", "aura", "effect")):
 ................for r in rows:
-....................clean_r = re.sub(r"\s+", " ", r).strip()
-....................clean_r = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", clean_r, flags=re.IGNORECASE)
+....................clean_r = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", r, flags=re.IGNORECASE)
 ....................effect_lines.append(clean_r)
+
 ....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
 ....raw_desc = "\n\n".join(effect_lines)
+
 ....if not raw_desc:
-........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", fallback_text, re.IGNORECASE)
+........cleaned_fb = re.sub(r"^.*?\bStats\b\s*(?:[+-]\d+(?:.\d+)?%?\s*[A-Za-z\s]+)+", "", fallback_text, flags=re.IGNORECASE)
+........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", cleaned_fb, re.IGNORECASE)
 ........if m:
-............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
+............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
 ............raw_desc = re.sub(r"\s+", " ", raw_desc).strip(" .:-")
+
+....raw_desc = re.sub(r"^.*?✎\s*Stats\b.*?(?=(?:Unique|Passive|Active))", "", raw_desc, flags=re.IGNORECASE).strip()
+....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
+
 ....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
 ....return stats_blob, desc_es
+
 def infer_categories(item_id: str, section: str, stats: dict) -> list:
 ....if section == "Boots" or item_id == "boots_of_speed":
 ........return list(("Botas",))
@@ -311,6 +325,7 @@ def infer_categories(item_id: str, section: str, stats: dict) -> list:
 ....if stats["ad"] > 0:
 ........return list(("Peleador",))
 ....return list(("Otros",))
+
 def infer_tier(item_id: str, section: str, cost: int) -> str:
 ....if section == "Boots" or item_id == "boots_of_speed":
 ........if item_id == "boots_of_speed" or cost <= 500:
@@ -321,16 +336,19 @@ def infer_tier(item_id: str, section: str, cost: int) -> str:
 ....if item_id in ACTIVE_IDS:
 ........return "Activo"
 ....return "Mejorado"
+
 def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_names: dict) -> dict | None:
 ....soup = BeautifulSoup(html, "html.parser")
-....infobox = soup.find("div", class_="infobox") or soup.find("aside", class_="portable-infobox")
+....infobox = soup.find("aside", class_="portable-infobox") or soup.find("div", class_="infobox")
 ....main_content = soup.find("div", class_="mw-parser-output")
 ....container = infobox if infobox else main_content
 ....if not container:
 ........return None
+
 ....infobox_text = container.get_text(" ", strip=True)
 ....clean_en_name = unquote(title).replace("WR:", "").strip()
 ....item_id = normalize_id(clean_en_name)
+
 ....if item_id in COST_OVERRIDES:
 ........cost = COST_OVERRIDES[item_id]
 ....else:
@@ -342,27 +360,33 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ............nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", infobox_text[:600]) if 400 <= int(n) <= 3800]
 ............if nums:
 ................cost = next(iter(nums))
+
 ....if cost == 0:
 ........return None
+
 ....stats_blob, description_es = extract_from_infobox_dom(infobox, infobox_text)
+
 ....def find_stat(patterns):
 ........for pat in patterns:
 ............m = re.search(pat, stats_blob, re.IGNORECASE)
 ............if m:
 ................return float(m.group(1))
 ........return 0.0
+
 ....stats = {
-........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
-........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
-........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
-........"armor": find_stat([r"+(\d+)\sArmor"]),
-........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
-........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
+........"hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
+........"ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
+........"ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
+........"armor": find_stat([r"\+(\d+)\s*Armor"]),
+........"mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
+........"abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
 ....}
+
 ....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
 ....cats = infer_categories(item_id, section, stats)
 ....tier = infer_tier(item_id, section, cost)
 ....ap_mult = 0.30 if "rabadon" in item_id else 0.0
+
 ....return {
 ........"id": item_id,
 ........"name": spanish_name,
@@ -375,10 +399,12 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ........"description": description_es,
 ........"apMultiplier": ap_mult
 ....}
+
 def new_light_page(context):
 ....page = context.new_page()
 ....page.route("**/*", lambda route: route.abort() if route.request.resource_type in {"image", "stylesheet", "font", "media"} else route.continue_())
 ....return page
+
 def main():
 ....dd_es_names = load_ddragon_es_names()
 ....items_output = list()
@@ -400,6 +426,7 @@ def main():
 ........current_section = ""
 ........targets = list()
 ........seen_urls = set()
+
 ........for el in content.descendants:
 ............if getattr(el, "name", None) in ("h2", "h3", "dt", "p", "b", "strong", "div"):
 ................txt = el.get_text(" ", strip=True)
@@ -422,6 +449,232 @@ def main():
 ........................icon_src = WIKI_BASE + icon_src
 ....................icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
 ....................targets.append((title, full_url, icon_src, current_section))
+
+........print(f"Ítems válidos detectados: {len(targets)}")
+........for idx, (title, url, icon_url, section) in enumerate(targets, 1):
+............if idx % 25 == 0:
+................page.close()
+................page = new_light_page(context)
+............try:
+................page.goto(url, wait_until="domcontentloaded", timeout=25000)
+def normalize_id(name: str) -> str:
+....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
+
+def load_ddragon_es_names() -> dict:
+....mapping = {}
+....try:
+........ver_list = requests.get(f"https://{DDRAGON_HOST}/api/versions.json", timeout=10).json()
+........ver = next(iter(ver_list))
+........en_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/en_US/item.json", timeout=10).json()["data"]
+........es_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/es_MX/item.json", timeout=10).json()["data"]
+........for k, v in en_data.items():
+............norm = normalize_id(v.get("name", ""))
+............if norm and k in es_data:
+................mapping[norm] = es_data[k].get("name", "")
+....except Exception:
+........pass
+....return mapping
+
+def translate_to_spanish(text: str) -> str:
+....if not text.strip():
+........return ""
+....try:
+........time.sleep(0.3)
+........translated = translator.translate(text)
+........replacements = {
+............"Poder de habilidad": "Poder de Habilidad",
+............"Daño de ataque": "Daño de Ataque",
+............"Resistencia mágica": "Resistencia Mágica",
+............"Velocidad de ataque": "Velocidad de Ataque",
+............"Velocidad de movimiento": "Velocidad de Movimiento",
+............"Aceleración de habilidad": "Aceleración de Habilidad",
+............"Pasivo": "Pasiva",
+............"Activo": "Activa",
+............"Único": "ÚNICA",
+............"Única": "ÚNICA",
+........}
+........for k, v in replacements.items():
+............translated = translated.replace(k, v)
+........return translated
+....except Exception:
+........return text
+
+def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
+....stats_lines = list()
+....effect_lines = list()
+
+....if infobox:
+........sections = infobox.find_all(["section", "div"], class_=re.compile(r"pi-item|infobox-section"))
+........for sec in sections:
+............header_el = sec.find(["h2", "h3", "div"], class_=re.compile(r"pi-header|infobox-header"))
+............h_text = header_el.get_text(" ", strip=True).lower() if header_el else ""
+............values = sec.find_all(["div", "td"], class_=re.compile(r"pi-data-value|infobox-data-value"))
+............rows = [re.sub(r"\s+", " ", v.get_text(" ", strip=True)).strip() for v in values if v.get_text(strip=True)]
+
+............if "stat" in h_text:
+................stats_lines.extend(rows)
+............elif any(k in h_text for k in ("passive", "active", "aura", "effect")):
+................for r in rows:
+....................clean_r = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", r, flags=re.IGNORECASE)
+....................effect_lines.append(clean_r)
+
+....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
+....raw_desc = "\n\n".join(effect_lines)
+
+....if not raw_desc:
+........cleaned_fb = re.sub(r"^.*?\bStats\b\s*(?:[+-]\d+(?:.\d+)?%?\s*[A-Za-z\s]+)+", "", fallback_text, flags=re.IGNORECASE)
+........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", cleaned_fb, re.IGNORECASE)
+........if m:
+............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
+............raw_desc = re.sub(r"\s+", " ", raw_desc).strip(" .:-")
+
+....raw_desc = re.sub(r"^.*?✎\s*Stats\b.*?(?=(?:Unique|Passive|Active))", "", raw_desc, flags=re.IGNORECASE).strip()
+....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
+
+....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
+....return stats_blob, desc_es
+
+def infer_categories(item_id: str, section: str, stats: dict) -> list:
+....if section == "Boots" or item_id == "boots_of_speed":
+........return list(("Botas",))
+....matched = list()
+....for cat, keywords in CATEGORY_MAP.items():
+........if any(k in item_id for k in keywords):
+............matched.append(cat)
+....if matched:
+........return matched
+....if stats["ap"] > 0 and stats["hp"] < 350:
+........return list(("Magia",))
+....if stats["armor"] > 0 or stats["mr"] > 0 or stats["hp"] >= 350:
+........return list(("Defensa",))
+....if stats["ad"] > 0:
+........return list(("Peleador",))
+....return list(("Otros",))
+
+def infer_tier(item_id: str, section: str, cost: int) -> str:
+....if section == "Boots" or item_id == "boots_of_speed":
+........if item_id == "boots_of_speed" or cost <= 500:
+............return "Basico"
+........if cost <= 1300:
+............return "Nivel Medio"
+........return "Mejorado"
+....if item_id in ACTIVE_IDS:
+........return "Activo"
+....return "Mejorado"
+
+def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_names: dict) -> dict | None:
+....soup = BeautifulSoup(html, "html.parser")
+....infobox = soup.find("aside", class_="portable-infobox") or soup.find("div", class_="infobox")
+....main_content = soup.find("div", class_="mw-parser-output")
+....container = infobox if infobox else main_content
+....if not container:
+........return None
+
+....infobox_text = container.get_text(" ", strip=True)
+....clean_en_name = unquote(title).replace("WR:", "").strip()
+....item_id = normalize_id(clean_en_name)
+
+....if item_id in COST_OVERRIDES:
+........cost = COST_OVERRIDES[item_id]
+....else:
+........cost = 0
+........cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", infobox_text, re.IGNORECASE)
+........if cost_match:
+............cost = int(cost_match.group(1))
+........else:
+............nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", infobox_text[:600]) if 400 <= int(n) <= 3800]
+............if nums:
+................cost = next(iter(nums))
+
+....if cost == 0:
+........return None
+
+....stats_blob, description_es = extract_from_infobox_dom(infobox, infobox_text)
+
+....def find_stat(patterns):
+........for pat in patterns:
+............m = re.search(pat, stats_blob, re.IGNORECASE)
+............if m:
+................return float(m.group(1))
+........return 0.0
+
+....stats = {
+........"hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
+........"ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
+........"ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
+........"armor": find_stat([r"\+(\d+)\s*Armor"]),
+........"mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
+........"abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
+....}
+
+....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
+....cats = infer_categories(item_id, section, stats)
+....tier = infer_tier(item_id, section, cost)
+....ap_mult = 0.30 if "rabadon" in item_id else 0.0
+
+....return {
+........"id": item_id,
+........"name": spanish_name,
+........"category": next(iter(cats)),
+........"categories": cats,
+........"tier": tier,
+........"cost": cost,
+........"iconId": icon_url,
+........"stats": stats,
+........"description": description_es,
+........"apMultiplier": ap_mult
+....}
+
+def new_light_page(context):
+....page = context.new_page()
+....page.route("**/*", lambda route: route.abort() if route.request.resource_type in {"image", "stylesheet", "font", "media"} else route.continue_())
+....return page
+
+def main():
+....dd_es_names = load_ddragon_es_names()
+....items_output = list()
+....with sync_playwright() as p:
+........browser = p.chromium.launch(
+............headless=True,
+............args=["--disable-dev-shm-usage", "--no-sandbox", "--disable-gpu"]
+........)
+........context = browser.new_context(
+............user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+........)
+........page = new_light_page(context)
+........print(f"Conectando con {WIKI_ITEMS_URL} vía Playwright...")
+........page.goto(WIKI_ITEMS_URL, wait_until="domcontentloaded", timeout=45000)
+........page.wait_for_timeout(2000)
+........soup = BeautifulSoup(page.content(), "html.parser")
+........content = soup.find("div", class_="mw-parser-output") or soup
+........valid_sections = {"Basic items", "Mid tier items", "Upgraded items", "Boots"}
+........current_section = ""
+........targets = list()
+........seen_urls = set()
+
+........for el in content.descendants:
+............if getattr(el, "name", None) in ("h2", "h3", "dt", "p", "b", "strong", "div"):
+................txt = el.get_text(" ", strip=True)
+................for sec in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
+....................if txt.startswith(sec):
+........................current_section = sec
+............elif getattr(el, "name", None) == "a" and current_section in valid_sections:
+................href = el.get("href", "")
+................img = el.find("img")
+................if "/WR:" in href and img and href not in seen_urls:
+....................if current_section == "Basic items" and "Boots_of_Speed" not in href:
+........................continue
+....................if current_section == "Mid tier items" and not any(k in href for k in ("Quicksilver_Sash", "Seekers_Armguard")):
+........................continue
+....................seen_urls.add(href)
+....................title = unquote(el.get("title") or href.split("/WR:")[-1].replace("_", " "))
+....................full_url = href if href.startswith("http") else WIKI_BASE + href
+....................icon_src = img.get("data-src") or img.get("src") or ""
+....................if icon_src.startswith("/"):
+........................icon_src = WIKI_BASE + icon_src
+....................icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
+....................targets.append((title, full_url, icon_src, current_section))
+
 ........print(f"Ítems válidos detectados: {len(targets)}")
 ........for idx, (title, url, icon_url, section) in enumerate(targets, 1):
 ............if idx % 25 == 0:
@@ -432,7 +685,7 @@ def main():
 ................item_data = parse_item_html(page.content(), title, icon_url, section, dd_es_names)
 ................if item_data:
 ....................items_output.append(item_data)
-....................print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['categories']} - {item_data['tier']}) - {item_data['cost']} oro")
+....................print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} - {item_data['cost']} oro")
 ................else:
 ....................print(f"[!] Sin infobox/costo válido para {title}")
 ............except Exception as e:
@@ -449,7 +702,6 @@ def main():
 ....print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
 main()
 """
-import re
 dot = chr(46)
 clean_code = re.sub(f"^{dot}+", lambda m: " " * len(m.group(0)), RAW_CODE, flags=re.MULTILINE)
 exec(clean_code)
