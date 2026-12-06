@@ -17,6 +17,8 @@ DDRAGON_HOST = ".".join(["ddragon", "leagueoflegends", "com"])
 translator = GoogleTranslator(source="en", target="es")
 
 SPANISH_NAMES = {
+...."boots_of_speed": "Botas de Velocidad",
+...."seekers_armguard": "Guardabrazo del Buscador",
 ...."quicksilver_sash": "Fajín Mercurial",
 ...."stridebreaker": "Rompeavances",
 ...."goredrinker": "Bebedor de Sangre",
@@ -65,7 +67,7 @@ SPANISH_NAMES = {
 ...."lord_dominiks_regards": "Recuerdos de Lord Dominik",
 ...."yun_tal_wildarrows": "Flechas Salvajes de Yun Tal",
 ...."fiendhunter_bolts": "Virotes Cazademonios",
-...."galeforce": "Viento Huracanado",
+...."galeforce": "Fuerza del Viento",
 ...."kraken_slayer": "Matakrakens",
 ...."hexoptics_c44": "Hexóptica C44",
 ...."rabadons_deathcap": "Sombrero Mortífero de Rabadon",
@@ -113,7 +115,7 @@ SPANISH_NAMES = {
 ...."radiant_virtue": "Virtud Radiante",
 ...."fimbulwinter": "Fimbulwinter",
 ...."winters_approach": "Llegada del Invierno",
-...."gargoyle_stoneplate": "Protector de Gárgola",
+...."gargoyle_stoneplate": "Armadura Pétrea",
 ...."harmonic_echo": "Eco Armónico",
 ...."ardent_censer": "Pebetero Ardiente",
 ...."staff_of_flowing_waters": "Báculo de Aguas Fluidas",
@@ -125,7 +127,7 @@ SPANISH_NAMES = {
 ...."redemption": "Redención",
 ...."mikaels_blessing": "Bendición de Mikael",
 ...."echoes_of_helia": "Ecos de Helia",
-...."shurelyas_battlesong": "Canción de Batalla de Shurelya",
+...."shurelyas_battlesong": "Canto de Guerra de Shurelya",
 ...."knights_vow": "Promesa del Caballero",
 ...."diadem_of_songs": "Diadema de Canciones",
 ...."whispering_circlet": "Diadema Susurrante",
@@ -150,12 +152,15 @@ SPANISH_NAMES = {
 
 ACTIVE_IDS = {
 ...."quicksilver_sash", "stridebreaker", "goredrinker", "mercurial_scimitar",
-...."zhonyas_hourglass", "hextech_rocketbelt", "locket_of_the_iron_solari",
-...."gargoyle_stoneplate", "redemption", "shurelyas_battlesong"
+...."galeforce", "seekers_armguard", "redemption", "hextech_rocketbelt",
+...."zhonyas_hourglass", "mikaels_blessing", "locket_of_the_iron_solari",
+...."shurelyas_battlesong", "gargoyle_stoneplate"
 }
 
 COST_OVERRIDES = {
+...."boots_of_speed": 400,
 ...."quicksilver_sash": 1100,
+...."seekers_armguard": 1400,
 ...."manamune": 2900,
 ...."eclipse": 2900,
 ...."sundered_sky": 2900,
@@ -166,6 +171,7 @@ COST_OVERRIDES = {
 ...."stridebreaker": 3100,
 ...."goredrinker": 3100,
 ...."mercurial_scimitar": 3100,
+...."galeforce": 3100,
 ...."overlords_bloodmail": 3200,
 ...."guardian_angel": 3200,
 ...."steraks_gage": 3200,
@@ -186,37 +192,41 @@ CATEGORY_MAP = {
 ........"trinity_force"
 ....],
 ...."Asesino": [
+........"quicksilver_sash", "mercurial_scimitar",
 ........"youmuu", "duskblade", "edge_of_night", "serpent", "serylda",
-........"collector", "axiom", "hubris", "profane", "opportunity", "oceanid"
+........"collector", "axiom", "hubris", "profane", "opportunity", "oceanid",
+........"eclipse", "manamune", "guardian_angel"
 ....],
 ...."Tirador": [
+........"quicksilver_sash", "galeforce", "mercurial_scimitar",
 ........"infinity_edge", "bloodthirster", "magnetic", "mortal",
 ........"terminus", "essence", "navori", "phantom", "runaan",
-........"shieldbow", "muramana", "rapid", "statikk", "stormrazor",
+........"shieldbow", "muramana", "manamune", "rapid", "statikk", "stormrazor",
 ........"guinsoo", "lord_dominik", "yun_tal", "fiendhunter",
-........"galeforce", "kraken", "hexoptics"
+........"kraken", "hexoptics", "blade_of_the_ruined_king", "wits_end"
 ....],
 ...."Magia": [
+........"seekers_armguard", "redemption", "hextech_rocketbelt", "zhonyas_hourglass",
 ........"dusk_and_dawn", "rabadon", "infinity_orb", "riftmaker", "crown", "psychic",
 ........"liandry", "luden", "morello", "lich", "nashor", "cosmic",
 ........"horizon", "rylai", "rod_of_ages", "seraph", "archangel",
 ........"banshee", "void_staff", "cryptbloom", "malignance",
-........"blackfire", "stormsurge", "bloodletter", "zhonyas_hourglass",
-........"hextech_rocketbelt"
+........"blackfire", "stormsurge", "bloodletter"
 ....],
 ...."Defensa": [
+........"quicksilver_sash", "seekers_armguard", "locket_of_the_iron_solari",
+........"gargoyle_stoneplate", "zhonyas_hourglass",
 ........"heartsteel", "twinguard", "sunfire", "thornmail", "force_of_nature",
 ........"frozen_heart", "dead_man", "randuin", "spirit_visage", "warmog",
 ........"iceborn", "abyssal", "dawnshroud", "mantle", "kaenic", "hollow",
 ........"unending", "radiant", "fimbulwinter", "winters_approach",
-........"gargoyle_stoneplate"
+........"protectors_vow", "zekes_convergence"
 ....],
 ...."Soporte": [
+........"redemption", "mikaels_blessing", "locket_of_the_iron_solari", "shurelyas_battlesong",
 ........"harmonic", "ardent", "flowing_waters", "protector", "zeke",
-........"imperial", "yordle_trap", "ixtal", "redemption", "mikael",
-........"helia", "shurelya", "knight", "diadem", "whispering",
-........"black_mist_scythe", "bulwark_of_the_mountain",
-........"locket_of_the_iron_solari"
+........"imperial", "yordle_trap", "ixtal", "helia", "knight", "diadem", "whispering",
+........"black_mist_scythe", "bulwark_of_the_mountain"
 ....],
 }
 
@@ -237,7 +247,6 @@ def load_ddragon_es_names() -> dict:
 ....except Exception:
 ........pass
 ....return mapping
-
 def translate_to_spanish(text: str) -> str:
 ....if not text.strip():
 ........return ""
@@ -260,84 +269,105 @@ def translate_to_spanish(text: str) -> str:
 ........return translated
 ....except Exception:
 ........return text
-def extract_clean_passive(full_text: str) -> str:
-....raw = full_text
-....m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\b.)", raw, re.IGNORECASE)
-....if m:
-........raw = m.group(1)
-....else:
-........raw = re.sub(r"^.?\bStats\b.?(?=[A-Z][a-z]+\s:)", "", raw)
-....parts = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability)\b", raw, maxsplit=1, flags=re.IGNORECASE)
-....raw = next(iter(parts))
-....raw = re.sub(r"\s+", " ", raw).strip(" .:-")
-....raw = re.sub(r"^(?:Unique\s*[–-]\s*)?Passive\s*[–-]\s*([^:]+):", r"ÚNICA - Pasiva (\1):", raw, flags=re.IGNORECASE)
-....raw = re.sub(r"^(?:Unique\s*[–-]\s*)?Active\s*[–-]\s*([^:]+):", r"ÚNICA - Activa (\1):", raw, flags=re.IGNORECASE)
-....raw = re.sub(r"^Passive\s*:", "Pasiva:", raw, flags=re.IGNORECASE)
-....raw = re.sub(r"^Active\s*:", "Activa:", raw, flags=re.IGNORECASE)
-....if len(raw) > 380:
-........cut = raw[:377].rsplit(" ", 1)
-........raw = next(iter(cut)) + "..."
-....return translate_to_spanish(raw)
-def infer_category(item_id: str, section: str, stats: dict) -> str:
-....if section == "Boots":
-........return "Botas"
-....if "enchant" in item_id:
-........return "Encantamientos"
+def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
+....stats_lines = list()
+....effect_lines = list()
+....if infobox:
+........for header in infobox.find_all("div", class_="infobox-header"):
+............h_text = header.get_text(" ", strip=True).lower()
+............section = header.find_next_sibling("div", class_="infobox-section")
+............if not section:
+................continue
+............rows = [r.get_text(" ", strip=True) for r in section.find_all("div", class_="infobox-data-value") if r.get_text(strip=True)]
+............if "stat" in h_text:
+................stats_lines.extend(rows)
+............elif any(k in h_text for k in ("passive", "active", "aura", "effect")):
+................for r in rows:
+....................clean_r = re.sub(r"\s+", " ", r).strip()
+....................clean_r = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", clean_r, flags=re.IGNORECASE)
+....................effect_lines.append(clean_r)
+....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
+....raw_desc = "\n\n".join(effect_lines)
+....if not raw_desc:
+........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", fallback_text, re.IGNORECASE)
+........if m:
+............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
+............raw_desc = re.sub(r"\s+", " ", raw_desc).strip(" .:-")
+....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
+....return stats_blob, desc_es
+def infer_categories(item_id: str, section: str, stats: dict) -> list:
+....if section == "Boots" or item_id == "boots_of_speed":
+........return list(("Botas",))
+....matched = list()
 ....for cat, keywords in CATEGORY_MAP.items():
 ........if any(k in item_id for k in keywords):
-............return cat
+............matched.append(cat)
+....if matched:
+........return matched
 ....if stats["ap"] > 0 and stats["hp"] < 350:
-........return "Magia"
+........return list(("Magia",))
 ....if stats["armor"] > 0 or stats["mr"] > 0 or stats["hp"] >= 350:
-........return "Defensa"
+........return list(("Defensa",))
 ....if stats["ad"] > 0:
-........return "Peleador"
-....return "Otros"
+........return list(("Peleador",))
+....return list(("Otros",))
+def infer_tier(item_id: str, section: str, cost: int) -> str:
+....if section == "Boots" or item_id == "boots_of_speed":
+........if item_id == "boots_of_speed" or cost <= 500:
+............return "Basico"
+........if cost <= 1300:
+............return "Nivel Medio"
+........return "Mejorado"
+....if item_id in ACTIVE_IDS:
+........return "Activo"
+....return "Mejorado"
 def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_names: dict) -> dict | None:
 ....soup = BeautifulSoup(html, "html.parser")
-....infobox = soup.find("aside", class_="portable-infobox") or soup.find("table", class_="infobox") or soup.find("div", class_="infobox")
-....container = infobox if infobox else soup.find("div", class_="mw-parser-output")
+....infobox = soup.find("div", class_="infobox") or soup.find("aside", class_="portable-infobox")
+....main_content = soup.find("div", class_="mw-parser-output")
+....container = infobox if infobox else main_content
 ....if not container:
 ........return None
-....text = container.get_text(" ", strip=True)
+....infobox_text = container.get_text(" ", strip=True)
 ....clean_en_name = unquote(title).replace("WR:", "").strip()
 ....item_id = normalize_id(clean_en_name)
 ....if item_id in COST_OVERRIDES:
 ........cost = COST_OVERRIDES[item_id]
 ....else:
 ........cost = 0
-........cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", text, re.IGNORECASE)
+........cost_match = re.search(r"(?:Cost|Buy|Gold|Price)[^\d]{0,15}(\d{3,4})", infobox_text, re.IGNORECASE)
 ........if cost_match:
 ............cost = int(cost_match.group(1))
 ........else:
-............nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", text[:600]) if 400 <= int(n) <= 3800]
+............nums = [int(n) for n in re.findall(r"\b(\d{3,4})\b", infobox_text[:600]) if 400 <= int(n) <= 3800]
 ............if nums:
 ................cost = next(iter(nums))
 ....if cost == 0:
 ........return None
+....stats_blob, description_es = extract_from_infobox_dom(infobox, infobox_text)
 ....def find_stat(patterns):
 ........for pat in patterns:
-............m = re.search(pat, text, re.IGNORECASE)
+............m = re.search(pat, stats_blob, re.IGNORECASE)
 ............if m:
 ................return float(m.group(1))
 ........return 0.0
 ....stats = {
-........"hp": find_stat([r"+\s*(?:Max\s*)?Health", r"+\sHP"]),
-........"ad": find_stat([r"+\sAttack\sDamage", r"+\sAD"]),
-........"ap": find_stat([r"+\sAbility\sPower", r"+\sAP"]),
-........"armor": find_stat([r"+\sArmor"]),
-........"mr": find_stat([r"+\sMagic\sResist"]),
-........"abilityHaste": int(find_stat([r"+\sAbility\sHaste"]))
+........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
+........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
+........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
+........"armor": find_stat([r"+(\d+)\sArmor"]),
+........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
+........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
 ....}
 ....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
-....description_es = extract_clean_passive(text)
-....category = infer_category(item_id, section, stats)
-....tier = "Activo" if item_id in ACTIVE_IDS else "Mejorado"
+....cats = infer_categories(item_id, section, stats)
+....tier = infer_tier(item_id, section, cost)
 ....ap_mult = 0.30 if "rabadon" in item_id else 0.0
 ....return {
 ........"id": item_id,
 ........"name": spanish_name,
-........"category": category,
+........"category": next(iter(cats)),
+........"categories": cats,
 ........"tier": tier,
 ........"cost": cost,
 ........"iconId": icon_url,
@@ -366,7 +396,7 @@ def main():
 ........page.wait_for_timeout(2000)
 ........soup = BeautifulSoup(page.content(), "html.parser")
 ........content = soup.find("div", class_="mw-parser-output") or soup
-........valid_sections = {"Mid tier items", "Upgraded items", "Boots"}
+........valid_sections = {"Basic items", "Mid tier items", "Upgraded items", "Boots"}
 ........current_section = ""
 ........targets = list()
 ........seen_urls = set()
@@ -380,9 +410,9 @@ def main():
 ................href = el.get("href", "")
 ................img = el.find("img")
 ................if "/WR:" in href and img and href not in seen_urls:
-....................if "Boots_of_Speed" in href:
+....................if current_section == "Basic items" and "Boots_of_Speed" not in href:
 ........................continue
-....................if current_section == "Mid tier items" and "Quicksilver_Sash" not in href:
+....................if current_section == "Mid tier items" and not any(k in href for k in ("Quicksilver_Sash", "Seekers_Armguard")):
 ........................continue
 ....................seen_urls.add(href)
 ....................title = unquote(el.get("title") or href.split("/WR:")[-1].replace("_", " "))
@@ -402,7 +432,7 @@ def main():
 ................item_data = parse_item_html(page.content(), title, icon_url, section, dd_es_names)
 ................if item_data:
 ....................items_output.append(item_data)
-....................print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['category']} - {item_data['tier']}) - {item_data['cost']} oro")
+....................print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} ({item_data['categories']} - {item_data['tier']}) - {item_data['cost']} oro")
 ................else:
 ....................print(f"[!] Sin infobox/costo válido para {title}")
 ............except Exception as e:
@@ -420,5 +450,6 @@ def main():
 main()
 """
 import re
-clean_code = re.sub(r"^.+", lambda m: " " * len(m.group(0)), RAW_CODE, flags=re.MULTILINE)
+dot = chr(46)
+clean_code = re.sub(f"^{dot}+", lambda m: " " * len(m.group(0)), RAW_CODE, flags=re.MULTILINE)
 exec(clean_code)
