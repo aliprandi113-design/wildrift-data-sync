@@ -290,13 +290,13 @@ def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
 ....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
 ....raw_desc = "\n\n".join(effect_lines)
 ....if not raw_desc:
-........cleaned_fb = re.sub(r"^.?\bStats\b\s(?:[+-]\d+(?:.\d+)?%?\s*[A-Za-z\s]+)+", "", fallback_text, flags=re.IGNORECASE)
+........cleaned_fb = re.sub(r"^.*?\bStats\b\s*(?:[+\-]\d+(?:\.\d+)?%?\s*[A-Za-z\s]+)+", "", fallback_text, flags=re.IGNORECASE)
 ........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", cleaned_fb, re.IGNORECASE)
 ........if m:
 ............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
 ............raw_desc = re.sub(r"\s+", " ", raw_desc).strip(" .:-")
-....raw_desc = re.sub(r"^.?✎\sStats\b.?(?=(?:Unique|Passive|Active))", "", raw_desc, flags=re.IGNORECASE).strip()
-....raw_desc = re.sub(r"^Unique\s[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
+....raw_desc = re.sub(r"^.*?✎\s*Stats\b.*?(?=(?:Unique|Passive|Active))", "", raw_desc, flags=re.IGNORECASE).strip()
+....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
 ....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
 ....return stats_blob, desc_es
 def infer_categories(item_id: str, section: str, stats: dict) -> list:
@@ -356,12 +356,12 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ................return float(m.group(1))
 ........return 0.0
 ....stats = {
-........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
-........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
-........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
-........"armor": find_stat([r"+(\d+)\sArmor"]),
-........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
-........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
+........"hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
+........"ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
+........"ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
+........"armor": find_stat([r"\+(\d+)\s*Armor"]),
+........"mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
+........"abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
 ....}
 ....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
 ....cats = infer_categories(item_id, section, stats)
