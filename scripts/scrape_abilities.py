@@ -264,9 +264,10 @@ def scrape_wiki_abilities_with_stats(html_text: str) -> list:
                         lines.append(f"• {k}: {v}")
 
         raw_blocks.append("\n".join(lines))
-translated_blocks = translate_champion_abilities_batch(raw_blocks)
-return list(zip(wiki_titles, translated_blocks))
-```python
+
+    translated_blocks = translate_champion_abilities_batch(raw_blocks)
+    return list(zip(wiki_titles, translated_blocks))
+
 def run_abilities_scraper():
     abilities_db = {}
 
