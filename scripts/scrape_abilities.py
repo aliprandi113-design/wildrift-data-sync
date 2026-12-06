@@ -96,18 +96,34 @@ def apply_wr_spanish_glossary(text: str) -> str:
 def translate_champion_abilities_batch(en_blocks: list) -> list:
 ....if not en_blocks:
 ........return []
-....combined = "\n===SEP===\n".join(en_blocks)
+....combined = "\n[999]\n".join(en_blocks)
 ....protected = re.sub(r"\bAD\b", "X_AD_X", combined).replace("AP", "X_AP_X").replace("HP", "X_HP_X")
 ....translated_full = None
 ....try:
-........tr = GoogleTranslator(source="en", target="es").translate(protected[:4500])
+........tr = GoogleTranslator(source="en", target="es").translate(protected[:4800])
 ........if tr and tr.strip():
 ............translated_full = tr
 ....except Exception as e:
-........print(f"[Aviso traducción]: {e}")
+........print(f"[Aviso traducción]: {e}", flush=True)
 
 ....if not translated_full:
 ........return [apply_wr_spanish_glossary(b) for b in en_blocks]
+
+....restored = translated_full.replace("X_AD_X", "AD").replace("X_AP_X", "AP").replace("X_HP_X", "HP")
+....parts = [apply_wr_spanish_glossary(p.strip()) for p in re.split(r"\s*\[999\]\s*", restored) if p.strip()]
+....if len(parts) == len(en_blocks):
+........return parts
+....# Si difiere el conteo, traducir individualmente las 5 habilidades
+....indiv = []
+....for b in en_blocks:
+........try:
+............p_b = re.sub(r"\bAD\b", "X_AD_X", b).replace("AP", "X_AP_X").replace("HP", "X_HP_X")
+............t_b = GoogleTranslator(source="en", target="es").translate(p_b[:1500]) or b
+............t_b = t_b.replace("X_AD_X", "AD").replace("X_AP_X", "AP").replace("X_HP_X", "HP")
+............indiv.append(apply_wr_spanish_glossary(t_b))
+........except Exception:
+............indiv.append(apply_wr_spanish_glossary(b))
+....return indiv
 
 ....restored = translated_full.replace("X_AD_X", "AD").replace("X_AP_X", "AP").replace("X_HP_X", "HP")
 ....parts = [apply_wr_spanish_glossary(p.strip()) for p in restored.split("===SEP===")]
