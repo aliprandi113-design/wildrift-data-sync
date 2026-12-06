@@ -5,7 +5,6 @@ import json
 import re
 import subprocess
 import sys
-import time
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
@@ -100,15 +99,12 @@ def translate_champion_abilities_batch(en_blocks: list) -> list:
 ....combined = "\n===SEP===\n".join(en_blocks)
 ....protected = re.sub(r"\bAD\b", "X_AD_X", combined).replace("AP", "X_AP_X").replace("HP", "X_HP_X")
 ....translated_full = None
-....for attempt in range(3):
-........try:
-............tr = GoogleTranslator(source="en", target="es").translate(protected)
-............if tr and tr.strip():
-................translated_full = tr
-................break
-........except Exception as e:
-............print(f"[Reintento traducción {attempt + 1}]: {e}")
-............time.sleep(1.5 * (attempt + 1))
+....try:
+........tr = GoogleTranslator(source="en", target="es").translate(protected[:4500])
+........if tr and tr.strip():
+............translated_full = tr
+....except Exception as e:
+........print(f"[Aviso traducción]: {e}")
 
 ....if not translated_full:
 ........return [apply_wr_spanish_glossary(b) for b in en_blocks]
@@ -320,19 +316,18 @@ def run_abilities_scraper():
 ........................"abilities": ab_list
 ....................}
 ....................vids = sum(1 for a in ab_list if a.get("videoUrl"))
-....................print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades en español | {vids} videos")
-....................time.sleep(0.35)
+....................print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades en español | {vids} videos", flush=True)
 ................else:
-....................print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
+....................print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}", flush=True)
 ............except Exception as e:
-................print(f"[Error] {name} ({cid}): {e}")
+................print(f"[Error] {name} ({cid}): {e}", flush=True)
 
 ........browser.close()
 
 ....with open("abilities_wr.json", "w", encoding="utf-8") as f:
 ........json.dump(abilities_db, f, ensure_ascii=False, indent=2)
 
-....print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.")
+....print(f"Finalizado: {len(abilities_db)} campeones guardados en abilities_wr.json.", flush=True)
 
 if __name__ == "__main__":
 ....run_abilities_scraper()
