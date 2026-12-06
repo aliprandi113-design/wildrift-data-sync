@@ -2,6 +2,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
@@ -56,35 +57,73 @@ def clean_html_text(raw_html: str) -> str:
     text = re.sub(r"\s+([,.])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
-def translate_stats_text(en_text: str, translator: GoogleTranslator) -> str:
-    if not en_text.strip():
-        return ""
-    try:
-        protected = en_text
-        protected = re.sub(r"\bAD\b", "__AD__", protected)
-        protected = re.sub(r"\bAP\b", "__AP__", protected)
-        protected = re.sub(r"\bHP\b", "__HP__", protected)
-        protected = re.sub(r"\bMR\b", "__MR__", protected)
-        protected = re.sub(r"\bAR\b", "__ARM__", protected)
+def apply_wr_spanish_glossary(text: str) -> str:
+    replacements = [
+        (r"\bSTATIC COOLDOWN\s*:", "ENFRIAMIENTO ESTÁTICO:"),
+        (r"\bCOOLDOWN\s*:", "ENFRIAMIENTO:"),
+        (r"\bCOST\s*:", "COSTO:"),
+        (r"\bRANGE\s*:", "ALCANCE:"),
+        (r"\bInnate\s*:", "Innata:"),
+        (r"\bActive\s*:", "Activa:"),
+        (r"\bPassive\s*:", "Pasiva:"),
+        (r"\bFirst Cast\s*:", "Primer lanzamiento:"),
+        (r"\bSecond Cast\s*:", "Segundo lanzamiento:"),
+        (r"\bThird Cast\s*:", "Tercer lanzamiento:"),
+        (r"\bRecast\s*:", "Relanzamiento:"),
+        (r"\bMagic Damage\s*:", "Daño mágico:"),
+        (r"\bPhysical Damage\s*:", "Daño físico:"),
+        (r"\bTrue Damage\s*:", "Daño verdadero:"),
+        (r"\bTotal Single-Target Damage\s*:", "Daño total a un objetivo:"),
+        (r"\bTotal Damage\s*:", "Daño total:"),
+        (r"\bMaximum Champion Damage\s*:", "Daño máximo a campeones:"),
+        (r"\bMinion Damage\s*:", "Daño a súbditos:"),
+        (r"\bBonus Attack Damage\s*:", "Daño de ataque adicional:"),
+        (r"\bBonus Move Speed\s*:", "Velocidad de movimiento adicional:"),
+        (r"\bIncreased Healing\s*:", "Curación aumentada:"),
+        (r"\bHealing\s*:", "Curación:"),
+        (r"\bShield\s*:", "Escudo:"),
+        (r"\bmana\b", "maná"),
+        (r"\bbased on level\b", "según el nivel"),
+        (r"[►▶▸]\s*:\s*", ""),
+    ]
+    out = text
+    for pat, rep in replacements:
+        out = re.sub(pat, rep, out, flags=re.IGNORECASE)
+    return out
 
-        lines = [ln.strip() for ln in protected.split("\n") if ln.strip()]
-        translated_lines = []
-        for ln in lines:
-            tr = translator.translate(ln) or ln
-            tr = (tr.replace("__AD__", "AD")
-                    .replace("__AP__", "AP")
-                    .replace("__HP__", "HP")
-                    .replace("__MR__", "RM")
-                    .replace("__ARM__", "ARM"))
-            tr = re.sub(r"STATIC COOLDOWN\s*:", "ENFRIAMIENTO ESTÁTICO:", tr, flags=re.I)
-            tr = re.sub(r"COOLDOWN\s*:", "ENFRIAMIENTO:", tr, flags=re.I)
-            tr = re.sub(r"COST\s*:", "COSTO:", tr, flags=re.I)
-            tr = re.sub(r"CAST TIME\s*:", "LANZAMIENTO:", tr, flags=re.I)
-            tr = re.sub(r"RANGE\s*:", "ALCANCE:", tr, flags=re.I)
-            translated_lines.append(tr)
-        return "\n".join(translated_lines)
-    except Exception:
-        return en_text
+def translate_champion_abilities_batch(en_blocks: list) -> list:
+    if not en_blocks:
+        return []
+    combined = "\n===SEP===\n".join(en_blocks)
+    protected = (
+        re.sub(r"\bAD\b", "X_AD_X", combined)
+        .replace("AP", "X_AP_X")
+        .replace("HP", "X_HP_X")
+    )
+    translated_full = None
+    for attempt in range(3):
+        try:
+            tr = GoogleTranslator(source="en", target="es").translate(protected)
+            if tr and tr.strip():
+                translated_full = tr
+                break
+        except Exception as e:
+            print(f"[Reintento traducción {attempt + 1}]: {e}")
+            time.sleep(1.5 * (attempt + 1))
+
+    if not translated_full:
+        return [apply_wr_spanish_glossary(b) for b in en_blocks]
+
+    restored = (
+        translated_full
+        .replace("X_AD_X", "AD")
+        .replace("X_AP_X", "AP")
+        .replace("X_HP_X", "HP")
+    )
+    parts = [apply_wr_spanish_glossary(p.strip()) for p in restored.split("===SEP===")]
+    if len(parts) == len(en_blocks):
+        return parts
+    return [apply_wr_spanish_glossary(b) for b in en_blocks]
 
 def parse_abilities_from_riot_json(data: dict) -> list:
     slots = ["P", "Q", "W", "E", "R"]
@@ -130,7 +169,15 @@ def parse_abilities_from_riot_json(data: dict) -> list:
         if not isinstance(grp, dict):
             continue
         slot = slots[idx]
-        name = (grp.get("label") or grp.get("title") or grp.get("name") or f"Habilidad {slot}").strip()
+        content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
+        name = (
+            grp.get("label")
+            or grp.get("title")
+            or grp.get("name")
+            or content.get("title")
+            or content.get("heading")
+            or ""
+        ).strip()
 
         icon_url = ""
         thumb = grp.get("thumbnail") or grp.get("icon") or {}
@@ -141,7 +188,6 @@ def parse_abilities_from_riot_json(data: dict) -> list:
             if imgs:
                 icon_url = imgs[0]
 
-        content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
         mp4s = re.findall(r'https://[^"]+\.mp4[^"]*', json.dumps(content))
         video_url = mp4s[0] if mp4s else ""
 
@@ -170,14 +216,17 @@ def parse_abilities_from_riot_json(data: dict) -> list:
 
     return abilities
 
-def scrape_wiki_abilities_with_stats(html_text: str, translator: GoogleTranslator) -> list:
+def scrape_wiki_abilities_with_stats(html_text: str) -> list:
     soup = BeautifulSoup(html_text, "html.parser")
     skill_boxes = soup.select("div.skill")
 
-    extracted = []
+    raw_blocks = []
+    wiki_titles = []
     for box in skill_boxes[:5]:
-        lines = []
+        title_el = box.select_one(".ability-info-stats__ability")
+        wiki_titles.append(title_el.get_text(" ", strip=True) if title_el else "")
 
+        lines = []
         meta_parts = []
         for stat in box.select(".ability-info-stats__stat"):
             lbl_el = stat.select_one(".ability-info-stats__stat-label")
@@ -210,20 +259,16 @@ def scrape_wiki_abilities_with_stats(html_text: str, translator: GoogleTranslato
                 for dt, dd in zip(dts, dds):
                     k = re.sub(r"\s+", " ", dt.get_text(" ", strip=True)).rstrip(":")
                     v = re.sub(r"\s+", " ", dd.get_text(" ", strip=True))
+                    v = re.sub(r"^[►▶▸]\s*:\s*", "", v).strip()
                     if k and v:
                         lines.append(f"• {k}: {v}")
 
-        if lines:
-            raw_block = "\n".join(lines)
-            translated = translate_stats_text(raw_block, translator)
-            extracted.append(translated)
-        else:
-            extracted.append("")
-
-    return extracted
+        raw_blocks.append("\n".join(lines))
+translated_blocks = translate_champion_abilities_batch(raw_blocks)
+return list(zip(wiki_titles, translated_blocks))
+```python
 def run_abilities_scraper():
     abilities_db = {}
-    translator = GoogleTranslator(source="en", target="es")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -271,10 +316,13 @@ def run_abilities_scraper():
                     try:
                         page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
                         page.wait_for_timeout(800)
-                        wiki_descs = scrape_wiki_abilities_with_stats(page.content(), translator)
-                        for i in range(min(len(ab_list), len(wiki_descs))):
-                            if wiki_descs[i].strip():
-                                ab_list[i]["description"] = wiki_descs[i].strip()
+                        wiki_items = scrape_wiki_abilities_with_stats(page.content())
+                        for i in range(min(len(ab_list), len(wiki_items))):
+                            w_title, w_desc = wiki_items[i]
+                            if not ab_list[i]["name"].strip() and w_title:
+                                ab_list[i]["name"] = w_title
+                            if w_desc.strip():
+                                ab_list[i]["description"] = w_desc.strip()
                     except Exception as we:
                         print(f"[Aviso Wiki] {wiki_name}: {we}")
 
@@ -285,7 +333,8 @@ def run_abilities_scraper():
                         "abilities": ab_list
                     }
                     vids = sum(1 for a in ab_list if a.get("videoUrl"))
-                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades con stats Wiki | {vids} videos")
+                    print(f"[OK] {name} ({cid}) -> {len(ab_list)} habilidades en español | {vids} videos")
+                    time.sleep(0.35)
                 else:
                     print(f"[!] Sin habilidades en __NEXT_DATA__ para {slug}")
             except Exception as e:
