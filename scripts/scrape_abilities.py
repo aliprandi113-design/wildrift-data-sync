@@ -98,11 +98,7 @@ def translate_champion_abilities_batch(en_blocks: list) -> list:
 ....if not en_blocks:
 ........return []
 ....combined = "\n===SEP===\n".join(en_blocks)
-....protected = (
-........re.sub(r"\bAD\b", "X_AD_X", combined)
-........replace("AP", "X_AP_X")
-........replace("HP", "X_HP_X")
-....)
+....protected = re.sub(r"\bAD\b", "X_AD_X", combined).replace("AP", "X_AP_X").replace("HP", "X_HP_X")
 ....translated_full = None
 ....for attempt in range(3):
 ........try:
@@ -117,12 +113,7 @@ def translate_champion_abilities_batch(en_blocks: list) -> list:
 ....if not translated_full:
 ........return [apply_wr_spanish_glossary(b) for b in en_blocks]
 
-....restored = (
-........translated_full
-........replace("X_AD_X", "AD")
-........replace("X_AP_X", "AP")
-........replace("X_HP_X", "HP")
-....)
+....restored = translated_full.replace("X_AD_X", "AD").replace("X_AP_X", "AP").replace("X_HP_X", "HP")
 ....parts = [apply_wr_spanish_glossary(p.strip()) for p in restored.split("===SEP===")]
 ....if len(parts) == len(en_blocks):
 ........return parts
@@ -173,14 +164,7 @@ def parse_abilities_from_riot_json(data: dict) -> list:
 ............continue
 ........slot = slots[idx]
 ........content = grp.get("content") if isinstance(grp.get("content"), dict) else grp
-........name = (
-............grp.get("label")
-............or grp.get("title")
-............or grp.get("name")
-............or content.get("title")
-............or content.get("heading")
-............or ""
-........).strip()
+........name = (grp.get("label") or grp.get("title") or grp.get("name") or content.get("title") or content.get("heading") or "").strip()
 
 ........icon_url = ""
 ........thumb = grp.get("thumbnail") or grp.get("icon") or {}
@@ -218,7 +202,6 @@ def parse_abilities_from_riot_json(data: dict) -> list:
 ........})
 
 ....return abilities
-
 def scrape_wiki_abilities_with_stats(html_text: str) -> list:
 ....soup = BeautifulSoup(html_text, "html.parser")
 ....skill_boxes = soup.select("div.skill")
@@ -270,6 +253,7 @@ def scrape_wiki_abilities_with_stats(html_text: str) -> list:
 
 ....translated_blocks = translate_champion_abilities_batch(raw_blocks)
 ....return list(zip(wiki_titles, translated_blocks))
+
 def run_abilities_scraper():
 ....abilities_db = {}
 
