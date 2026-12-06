@@ -75,12 +75,12 @@ def translate_stats_text(en_text: str, translator: GoogleTranslator) -> str:
                     .replace("__AP__", "AP")
                     .replace("__HP__", "HP")
                     .replace("__MR__", "RM")
-                    .replace("__ARM__", "ARM")
-                    .replace("STATIC COOLDOWN:", "ENFRIAMIENTO ESTÁTICO:")
-                    .replace("COOLDOWN:", "ENFRIAMIENTO:")
-                    .replace("COST:", "COSTO:")
-                    .replace("CAST TIME:", "LANZAMIENTO:")
-                    .replace("RANGE:", "ALCANCE:"))
+                    .replace("__ARM__", "ARM"))
+            tr = re.sub(r"STATIC COOLDOWN\s*:", "ENFRIAMIENTO ESTÁTICO:", tr, flags=re.I)
+            tr = re.sub(r"COOLDOWN\s*:", "ENFRIAMIENTO:", tr, flags=re.I)
+            tr = re.sub(r"COST\s*:", "COSTO:", tr, flags=re.I)
+            tr = re.sub(r"CAST TIME\s*:", "LANZAMIENTO:", tr, flags=re.I)
+            tr = re.sub(r"RANGE\s*:", "ALCANCE:", tr, flags=re.I)
             translated_lines.append(tr)
         return "\n".join(translated_lines)
     except Exception:
@@ -172,50 +172,55 @@ def parse_abilities_from_riot_json(data: dict) -> list:
 
 def scrape_wiki_abilities_with_stats(html_text: str, translator: GoogleTranslator) -> list:
     soup = BeautifulSoup(html_text, "html.parser")
-    skill_containers = soup.find_all("div", class_=re.compile(r"skill_wrapper|ability-container|skill-tabs", re.I))
-    if not skill_containers:
-        abilities_h2 = soup.find(["h2", "span"], id=re.compile(r"^Abilities", re.I))
-        if abilities_h2:
-            parent = abilities_h2.find_parent(["h2", "div"])
-            if parent:
-                skill_containers = []
-                curr = parent.find_next_sibling()
-                while curr and curr.name != "h2":
-                    if curr.name == "div" and curr.find("h3"):
-                        skill_containers.append(curr)
-                    curr = curr.find_next_sibling()
+    skill_boxes = soup.select("div.skill")
 
     extracted = []
-    for box in skill_containers[:5]:
+    for box in skill_boxes[:5]:
         lines = []
 
-        header_stats = box.find_all(["div", "span"], class_=re.compile(r"skill_header|stat|cooldown|cost", re.I))
-        seen_meta = set()
-        for hs in header_stats:
-            txt = re.sub(r"\s+", " ", hs.get_text(" ", strip=True))
-            if any(k in txt.upper() for k in ("COOLDOWN", "COST", "RANGE", "CAST TIME")) and len(txt) < 120:
-                if txt not in seen_meta:
-                    seen_meta.add(txt)
-                    lines.append(txt)
+        meta_parts = []
+        for stat in box.select(".ability-info-stats__stat"):
+            lbl_el = stat.select_one(".ability-info-stats__stat-label")
+            val_el = stat.select_one(".ability-info-stats__stat-value")
+            if lbl_el and val_el:
+                lbl = re.sub(r"\s+", " ", lbl_el.get_text(" ", strip=True)).rstrip(":")
+                val = re.sub(r"\s+", " ", val_el.get_text(" ", strip=True))
+                if lbl.upper() in ("STATIC COOLDOWN", "COOLDOWN", "COST", "RANGE"):
+                    meta_parts.append(f"{lbl.upper()}: {val}")
+        if meta_parts:
+            lines.append(" • ".join(meta_parts))
 
-        for p in box.find_all("p"):
-            p_txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True))
-            if len(p_txt) > 12:
-                lines.append(p_txt)
+        for row in box.select(".ability-info-row"):
+            desc_el = row.select_one(".ability-info-description")
+            if desc_el:
+                for sm in desc_el.find_all("small"):
+                    sm.replace_with(sm.get_text(strip=True))
+                desc_txt = re.sub(r"\s+", " ", desc_el.get_text(" ", strip=True))
+                desc_txt = re.sub(r"\s+([,.;:)])", r"\1", desc_txt)
+                desc_txt = re.sub(r"(\()\s+", r"\1", desc_txt)
+                if desc_txt:
+                    lines.append(desc_txt)
 
-        for dl in box.find_all(["dl", "tr", "div"], class_=re.compile(r"skill_leveling|leveling|data-row", re.I)):
-            row_txt = re.sub(r"\s+", " ", dl.get_text(" ", strip=True))
-            if ":" in row_txt and any(ch.isdigit() for ch in row_txt) and len(row_txt) < 180:
-                if row_txt not in lines:
-                    lines.append(f"• {row_txt}")
+            stats_el = row.select_one(".ability-info-stats")
+            if stats_el:
+                for sm in stats_el.find_all("small"):
+                    sm.replace_with(sm.get_text(strip=True))
+                dts = stats_el.find_all("dt")
+                dds = stats_el.find_all("dd")
+                for dt, dd in zip(dts, dds):
+                    k = re.sub(r"\s+", " ", dt.get_text(" ", strip=True)).rstrip(":")
+                    v = re.sub(r"\s+", " ", dd.get_text(" ", strip=True))
+                    if k and v:
+                        lines.append(f"• {k}: {v}")
 
         if lines:
             raw_block = "\n".join(lines)
             translated = translate_stats_text(raw_block, translator)
             extracted.append(translated)
+        else:
+            extracted.append("")
 
     return extracted
-
 def run_abilities_scraper():
     abilities_db = {}
     translator = GoogleTranslator(source="en", target="es")
@@ -255,7 +260,6 @@ def run_abilities_scraper():
                 page.goto(riot_url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(800)
 
-                page_soup = BeautifulSoup(page.content(), "html.parser")
                 page_soup = BeautifulSoup(page.content(), "html.parser")
                 next_script = page_soup.find("script", id="__NEXT_DATA__")
                 ab_list = []
