@@ -125,12 +125,6 @@ def translate_champion_abilities_batch(en_blocks: list) -> list:
 ............indiv.append(apply_wr_spanish_glossary(b))
 ....return indiv
 
-....restored = translated_full.replace("X_AD_X", "AD").replace("X_AP_X", "AP").replace("X_HP_X", "HP")
-....parts = [apply_wr_spanish_glossary(p.strip()) for p in restored.split("===SEP===")]
-....if len(parts) == len(en_blocks):
-........return parts
-....return [apply_wr_spanish_glossary(b) for b in en_blocks]
-
 def parse_abilities_from_riot_json(data: dict) -> list:
 ....slots = ["P", "Q", "W", "E", "R"]
 ....blades = data.get("props", {}).get("pageProps", {}).get("page", {}).get("blades", [])
