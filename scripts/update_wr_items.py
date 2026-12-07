@@ -162,27 +162,50 @@ ACTIVE_IDS = {
 }
 
 COST_OVERRIDES = {
-    "boots_of_speed": 400,
-    "quicksilver_sash": 1100,
-    "seekers_armguard": 1400,
-    "manamune": 2900,
-    "eclipse": 2900,
-    "sundered_sky": 2900,
-    "blade_of_the_ruined_king": 3100,
-    "dusk_and_dawn": 3100,
-    "spear_of_shojin": 3100,
-    "hullbreaker": 3100,
-    "stridebreaker": 3100,
-    "goredrinker": 3100,
-    "mercurial_scimitar": 3100,
-    "galeforce": 3100,
-    "overlords_bloodmail": 3200,
-    "guardian_angel": 3200,
-    "steraks_gage": 3200,
-    "titanic_hydra": 3200,
-    "divine_sunderer": 3300,
-    "deaths_dance": 3300,
-    "trinity_force": 3333,
+    "boots_of_speed": 400, "black_mist_scythe": 500, "bulwark_of_the_mountain": 500,
+    "ionian_boots_of_lucidity": 1000, "gluttonous_greaves": 1000, "quicksilver_sash": 1100,
+    "boots_of_mana": 1200, "boots_of_dynamism": 1200, "plated_steelcaps": 1200,
+    "mercurys_treads": 1200, "berserkers_greaves": 1200, "seekers_armguard": 1400,
+    "crimson_lucidity": 2000, "immortal_treads": 2000, "armored_advance": 2200,
+    "chainlaced_crushers": 2200, "gunmetal_greaves": 2200, "spellslingers_shoes": 2200,
+    "armorcrusher_boots": 2200, "abyssal_mask": 2400, "ardent_censer": 2400,
+    "staff_of_flowing_waters": 2400, "zekes_convergence": 2400, "yordle_trap": 2400,
+    "ixtali_seedjar": 2400, "echoes_of_helia": 2400, "diadem_of_songs": 2400,
+    "whispering_circlet": 2400, "redemption": 2450, "knights_vow": 2450,
+    "harmonic_echo": 2500, "protectors_vow": 2700, "mikaels_blessing": 2500,
+    "shurelyas_battlesong": 2500, "locket_of_the_iron_solari": 2500, "frozen_heart": 2550,
+    "morellonomicon": 2550, "mantle_of_the_twelfth_hour": 2550, "rod_of_ages": 2600,
+    "imperial_mandate": 2600, "oceanids_trident": 2600, "fimbulwinter": 2600,
+    "winters_approach": 2600, "hextech_rocketbelt": 2650, "navori_quickblades": 2650,
+    "phantom_dancer": 2650, "runaans_hurricane": 2650, "rapid_firecannon": 2650,
+    "fiendhunter_bolts": 2650, "radiant_virtue": 2650, "horizon_focus": 2700,
+    "rylais_crystal_scepter": 2700, "malignance": 2700, "dawnshroud": 2700,
+    "spirit_visage": 2800, "muramana": 2700, "force_of_nature": 2750,
+    "chempunk_chainsword": 2800, "wits_end": 2800, "serpents_fang": 2800,
+    "ludens_echo": 2800, "lich_bane": 2800, "blackfire_torch": 2800,
+    "stormsurge": 2800, "heartsteel": 2800, "dead_mans_plate": 2800,
+    "randuins_omen": 2800, "kaenic_rookern": 2800, "hollow_radiance": 2800,
+    "thornmail": 2850, "warmogs_armor": 2850, "manamune": 2900,
+    "eclipse": 2900, "sundered_sky": 2900, "youmuus_ghostblade": 2900,
+    "magnetic_blaster": 3000, "statikk_shiv": 2900, "kraken_slayer": 2900,
+    "hexoptics_c44": 2900, "nashors_tooth": 2900, "bloodletters_curse": 2900,
+    "sunfire_aegis": 2900, "gargoyle_stoneplate": 2900, "experimental_hexplate": 3000,
+    "maw_of_malmortius": 3000, "black_cleaver": 3000, "duskblade_of_draktharr": 3000,
+    "edge_of_night": 3000, "the_collector": 3000, "mortal_reminder": 3000,
+    "terminus": 3000, "essence_reaver": 3000, "immortal_shieldbow": 3000,
+    "stormrazor": 3000, "guinsoos_rageblade": 3000, "yun_tal_wildarrows": 3000,
+    "crown_of_the_shattered_queen": 3000, "cosmic_drive": 3000, "archangels_staff": 3000,
+    "seraphs_embrace": 3000, "banshees_veil": 3000, "void_staff": 3000,
+    "cryptbloom": 3000, "unending_despair": 3000, "blade_of_the_ruined_king": 3100,
+    "dusk_and_dawn": 3100, "spear_of_shojin": 3100, "hullbreaker": 3100,
+    "stridebreaker": 3100, "goredrinker": 3100, "mercurial_scimitar": 3100,
+    "galeforce": 3100, "seryldas_grudge": 3100, "infinity_orb": 3100,
+    "riftmaker": 3100, "iceborn_gauntlet": 3100, "overlords_bloodmail": 3200,
+    "guardian_angel": 3200, "steraks_gage": 3200, "titanic_hydra": 3200,
+    "bloodthirster": 3200, "psychic_projector": 3200, "amaranths_twinguard": 3200,
+    "divine_sunderer": 3300, "deaths_dance": 3300, "lord_dominiks_regards": 3300,
+    "zhonyas_hourglass": 3300, "trinity_force": 3333, "infinity_edge": 3400,
+    "rabadons_deathcap": 3400,
 }
 
 CATEGORY_MAP = {
@@ -236,6 +259,34 @@ CATEGORY_MAP = {
 
 def normalize_id(name: str) -> str:
     return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
+    
+def translate_stat_line(stat_en: str) -> str:
+    s = re.sub(r"\s+", " ", stat_en).strip()
+    replacements = [
+        (r"attack damage", "Daño de Ataque"),
+        (r"ability power", "Poder de Habilidad"),
+        (r"ability haste", "Aceleración de Habilidad"),
+        (r"attack speed", "Velocidad de Ataque"),
+        (r"critical strike chance", "Probabilidad de Crítico"),
+        (r"critical strike damage", "Daño Crítico"),
+        (r"life steal", "Robo de Vida"),
+        (r"physical vamp", "Vampirismo Físico"),
+        (r"omnivamp", "Omnivampirismo"),
+        (r"armor penetration", "Penetración de Armadura"),
+        (r"magic penetration", "Penetración Mágica"),
+        (r"magic resistance|magic resist", "Resistencia Mágica"),
+        (r"armor", "Armadura"),
+        (r"max health|health", "Vida Máxima"),
+        (r"max mana|mana", "Maná Máximo"),
+        (r"movement speed|move speed", "Velocidad de Movimiento"),
+        (r"heal and shield power", "Poder de Curación y Escudos"),
+        (r"tenacity", "Tenacidad"),
+        (r"base health regeneration", "Regeneración de Vida Base"),
+        (r"base mana regeneration", "Regeneración de Maná Base"),
+    ]
+    for pat, es in replacements:
+        s = re.sub(pat, es, s, flags=re.IGNORECASE)
+    return s
 
 def translate_to_spanish(text: str) -> str:
     if not text.strip():
