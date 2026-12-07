@@ -282,7 +282,7 @@ def extract_from_infobox(infobox, fallback_text: str) -> tuple:
 ....raw_desc = "\n\n".join(effect_lines)
 ....if not raw_desc:
 ........before_footer = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", fallback_text, maxsplit=1, flags=re.IGNORECASE)[0]
-................m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", before_footer, re.IGNORECASE)
+........m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", before_footer, re.IGNORECASE)
 ........if m:
 ............raw_desc = re.sub(r"\s+", " ", m.group(1)).strip(" .:-")
 ....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
