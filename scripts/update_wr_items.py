@@ -238,7 +238,7 @@ CATEGORY_MAP = {
 ....],
 }
 def normalize_id(name: str) -> str:
-....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "").replace("-", ""))
+....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 def translate_to_spanish(text: str) -> str:
 ....if not text.strip():
 ........return ""
@@ -282,10 +282,10 @@ def extract_from_infobox(infobox, fallback_text: str) -> tuple:
 ....raw_desc = "\n\n".join(effect_lines)
 ....if not raw_desc:
 ........before_footer = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", fallback_text, maxsplit=1, flags=re.IGNORECASE)[0]
-........m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.)", before_footer, re.IGNORECASE)
+................m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", before_footer, re.IGNORECASE)
 ........if m:
 ............raw_desc = re.sub(r"\s+", " ", m.group(1)).strip(" .:-")
-....raw_desc = re.sub(r"^Unique\s[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
+....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
 ....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
 ....return stats_blob, desc_es
 def infer_categories(item_id: str, is_boot: bool, stats: dict) -> list:
@@ -351,12 +351,12 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
 ................return float(m.group(1))
 ........return 0.0
 ....stats = {
-........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
-........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
-........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
-........"armor": find_stat([r"+(\d+)\sArmor"]),
-........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
-........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
+........"hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
+........"ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
+........"ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
+........"armor": find_stat([r"\+(\d+)\s*Armor"]),
+........"mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
+........"abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
 ....}
 ....is_boot = slug in BOOTS_SLUGS
 ....cats = infer_categories(item_id, is_boot, stats)
