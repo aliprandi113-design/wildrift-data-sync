@@ -1,100 +1,958 @@
 [
   {
-    "id": "boots_of_speed",
-    "name": "Botas de Velocidad",
-    "category": "Botas",
+    "id": "bulwark_of_the_mountain",
+    "name": "Baluarte de la Montaña",
+    "category": "Soporte",
     "categories": [
-      "Botas"
+      "Soporte"
     ],
-    "tier": "Basico",
-    "cost": 400,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Speed_WR_item.png/80px-Boots_of_Speed_WR_item.png?15e7e",
+    "tier": "Mejorado",
+    "cost": 500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bulwark_of_the_Mountain_WR_item.png/80px-Bulwark_of_the_Mountain_WR_item.png?db2c2",
+    "stats": {
+      "hp": 175.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Sentry ): You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . ÚNICA (Soulcast ): Generates a stack every 60 seconds, granting 60 , 25 bonus health , and 2 bonus attack damage or 4 ability power (Adaptive). This stacks up to 10 times for 750 , 250 bonus health , and 20 bonus attack damage or 40 ability power (Adaptive). ÚNICA (Tribute ): The ally with the most Tribute stacks is deemed the Perfect Partner . You gain 10% bonus move speed out of combat while facing Perfect Partner , increased to 30% while over 2500-range.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "black_mist_scythe",
+    "name": "Guadaña de Niebla Negra",
+    "category": "Soporte",
+    "categories": [
+      "Soporte"
+    ],
+    "tier": "Mejorado",
+    "cost": 500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Mist_Scythe_WR_item.png/80px-Black_Mist_Scythe_WR_item.png?f971f",
     "stats": {
       "hp": 0.0,
       "ad": 0.0,
       "ap": 0.0,
       "armor": 0.0,
       "mr": 0.0,
-      "abilityHaste": 0
+      "abilityHaste": 10
     },
-    "extraStats": [
-      "+25 Velocidad de Movimiento"
-    ],
-    "description": "",
+    "extraStats": [],
+    "description": "ÚNICA (Sentry ): You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . ÚNICA (Versatile ): Gain 14 bonus attack damage or 28 ability power (Adaptive). ÚNICA (Soulcast ): Generates a stack every 60 seconds, granting 60 , 25 bonus health , and 2 bonus attack damage or 4 ability power (Adaptive). This stacks up to 10 times for 750 , 250 bonus health , and 20 bonus attack damage or 40 ability power (Adaptive). ÚNICA (Tribute ): The ally with the most Tribute stacks is deemed the Perfect Partner . You gain 10% bonus move speed out of combat while facing Perfect Partner , increased to 30% while over 2500-range.",
     "apMultiplier": 0.0
   },
   {
-    "id": "boots_of_dynamism",
-    "name": "Botas de Dinamismo",
-    "category": "Botas",
+    "id": "quicksilver_sash",
+    "name": "Fajín Mercurial",
+    "category": "Peleador",
     "categories": [
-      "Botas"
+      "Peleador",
+      "Asesino",
+      "Tirador",
+      "Defensa"
     ],
-    "tier": "Nivel Medio",
-    "cost": 1200,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Dynamism_WR_item.png/80px-Boots_of_Dynamism_WR_item.png?80d18",
+    "tier": "Activo",
+    "cost": 1100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Quicksilver_Sash_WR_item.png/80px-Quicksilver_Sash_WR_item.png?69cfa",
     "stats": {
       "hp": 0.0,
-      "ad": 15.0,
-      "ap": 0.0,
-      "armor": 10.0,
-      "mr": 0.0,
-      "abilityHaste": 0
-    },
-    "extraStats": [
-      "+10 Penetración de Armadura",
-      "+45 Velocidad de Movimiento"
-    ],
-    "description": "",
-    "apMultiplier": 0.0
-  },
-  {
-    "id": "mercurys_treads",
-    "name": "Botas de Mercurio",
-    "category": "Botas",
-    "categories": [
-      "Botas"
-    ],
-    "tier": "Nivel Medio",
-    "cost": 1200,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercury%27s_Treads_WR_item.png/80px-Mercury%27s_Treads_WR_item.png?58c0e",
-    "stats": {
-      "hp": 150.0,
       "ad": 0.0,
       "ap": 0.0,
       "armor": 0.0,
+      "mr": 30.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Quicksilver ): Cleanse all crowd control (except Airborne ) effects, and gain Cc-immunity for 0. 25 seconds (60 second cooldown). ÚNICA (Perseverance ): After Quicksilver ends, gain 30% Tenacity and 30% slow resist for 1. 5 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "seekers_armguard",
+    "name": "Guardabrazo del Buscador",
+    "category": "Magia",
+    "categories": [
+      "Magia",
+      "Defensa"
+    ],
+    "tier": "Activo",
+    "cost": 1400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Seeker%27s_Armguard_WR_item.png/80px-Seeker%27s_Armguard_WR_item.png?2b5e1",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 35.0,
+      "armor": 20.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Stasis ): Enter stasis for 2. 5 seconds (150 second cooldown). Stasis: The target becomes invulnerable and untargetable while losing control of their movement, attacks, abilities, items, and spells.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "zekes_convergence",
+    "name": "Convergencia de Zeke",
+    "category": "Defensa",
+    "categories": [
+      "Defensa",
+      "Soporte"
+    ],
+    "tier": "Mejorado",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zeke%27s_Convergence_WR_item.png/80px-Zeke%27s_Convergence_WR_item.png?92652",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 25.0,
       "mr": 25.0,
-      "abilityHaste": 0
+      "abilityHaste": 10
     },
-    "extraStats": [
-      "+45 Velocidad de Movimiento",
-      "+30% Tenacidad"
-    ],
-    "description": "",
+    "extraStats": [],
+    "description": "ÚNICA (Converge ): +10 Ultimate haste ÚNICA (Frostfire Tempest ): Casting your ultimate ability will create an aura around you that lasts for 5s. if an enemy is within its range of 350 units, the aura will summon a storm that damage nearby enemies within, dealing 150 magic damage every 0. 5 seconds over 5 seconds and slowing them by 30% (30 (on-cast) second cooldown).",
     "apMultiplier": 0.0
   },
   {
-    "id": "void_staff",
-    "name": "Báculo del Vacío",
+    "id": "abyssal_mask",
+    "name": "Máscara Abisal",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Abyssal_Mask_WR_item.png/80px-Abyssal_Mask_WR_item.png?52589",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Unmake ): Magic damage against enemy champions within 650 units of you is increased by 12% .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "yordle_trap",
+    "name": "Trampa Yordle",
+    "category": "Soporte",
+    "categories": [
+      "Soporte"
+    ],
+    "tier": "Mejorado",
+    "cost": 2400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Yordle_Trap_WR_item.png/80px-Yordle_Trap_WR_item.png?3771c",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 20.0,
+      "mr": 20.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Catcher ): Upon slowing or immobilizing an enemy champion , you become empowered for ( 8 / 4 ) seconds, gaining 20 bonus move speed . While empowered , you and nearby allied champions gain ( 30% / 20% ) attack speed . If an enemy champion dies while empowered , you gain 20 bonus gold .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "locket_of_the_iron_solari",
+    "name": "Relicario de los Solari de Hierro",
+    "category": "Defensa",
+    "categories": [
+      "Defensa",
+      "Soporte"
+    ],
+    "tier": "Activo",
+    "cost": 2500,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Locket_of_the_Iron_Solari_WR_item.png/80px-Locket_of_the_Iron_Solari_WR_item.png?3e77a",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 30.0,
+      "mr": 30.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Locket ): shield yourself and nearby allied champions for 250 – 370 (based on target's level) lasting 2. 5 seconds (1000-range) (60 second cooldown). This effect is reduced to 50% strength if the target has been affected by another Locket within 20 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "mantle_of_the_twelfth_hour",
+    "name": "Manto de la Duodécima Hora",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2550,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mantle_of_the_Twelfth_Hour_WR_item.png/80px-Mantle_of_the_Twelfth_Hour_WR_item.png?23017",
+    "stats": {
+      "hp": 600.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Lifeline ): Upon taking damage that would reduce you below 30% maximum health , you gain base health equal to 200 – 300 (based on level) bonus health over 5 seconds, as well as 20% tenacity and 10% bonus move speed (70 second cooldown). Over the same duration, restore health equal to 200 – 400 (based on level) (+120% bonus armor) (+120% bonus magic resist) (+15% maximum health) .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "morellonomicon",
+    "name": "Morellonomicón",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 2550,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Morellonomicon_WR_item.png/80px-Morellonomicon_WR_item.png?50903",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 75.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Affliction ): Dealing magic damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "oceanids_trident",
+    "name": "Tridente de Oceánide",
+    "category": "Asesino",
+    "categories": [
+      "Asesino"
+    ],
+    "tier": "Mejorado",
+    "cost": 2600,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Oceanid%27s_Trident_WR_item_HD.png/80px-Oceanid%27s_Trident_WR_item_HD.png?7f81b",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Lethal Weapon ): Dealing ability damage to an enemy champion afflicts them for 3 seconds, reducing their active shields strength as well as any others they gain. Single-target abilities inflict 40% (+ 5% per 100 AP ) reduction, capped at 60%. Area-of-effect abilities inflict 25% (+ 5% per 100 AP ) reduction, capped at 45%.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hextech_rocketbelt",
+    "name": "Protocinturón Hextech",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Activo",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hextech_Rocketbelt_WR_item.png/80px-Hextech_Rocketbelt_WR_item.png?710e8",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 70.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Protobelt ): Dash forward and unleash a cone of missiles that deals 100 (+15% ap) magic damage (1075-range) (30 second cooldown; 325 range). Subsequent missiles deal 10% damage against the same champion or monster .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "radiant_virtue",
+    "name": "Virtud Radiante",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2650,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Radiant_Virtue_WR_item.png/80px-Radiant_Virtue_WR_item.png?e983e",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 30.0,
+      "mr": 30.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Guiding Light ): Upon casting your ultimate, you enter Transcended for 6 seconds, increasing your maximum health by 10% . You also emit an aura that heals nearby allied champions equal to 「 17. 5 % of your maximum health over the duration. 」 「 2. 5 % of your maximum health every second. 」 Ranged champions take 50% reduced healing (60 second cooldown; 1200 range).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rylais_crystal_scepter",
+    "name": "Cetro de Cristal de Rylai",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rylai%27s_Crystal_Scepter_WR_item.png/80px-Rylai%27s_Crystal_Scepter_WR_item.png?67324",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 65.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Icy ): Your damaging active abilities and empowered attacks slow enemies hit by 30% for 0. 75 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "horizon_focus",
+    "name": "Enfoque al Horizonte",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Horizon_Focus_WR_item.png/80px-Horizon_Focus_WR_item.png?8d61d",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Hypershot ): Your ability damage against champions will inflict them with Hypershot if it was cast from at least 600 units away. The target is revealed and you deal 10% increased damage against them for 8 seconds. ÚNICA (Focus ): Inflicting Hypershot will reveal surrounding enemy champions within 1200 units for 3 seconds (12 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "dawnshroud",
+    "name": "Manto del Ocaso",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Dawnshroud_WR_item_HD.png/80px-Dawnshroud_WR_item_HD.png?8d694",
+    "stats": {
+      "hp": 250.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 50.0,
+      "mr": 30.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Dawnbringer ): If you are within 400 units of an enemy champion when you immobilize an enemy champion or are immobilized by enemy champions, you deal 40 (+ 2. 5 % bonus health) magic damage to nearby enemy champions and reveal them for 3 seconds. For the same duration, you gain 20% bonus armor and magic resist (3 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "protectors_vow",
+    "name": "Promesa del Protector",
+    "category": "Defensa",
+    "categories": [
+      "Defensa",
+      "Soporte"
+    ],
+    "tier": "Mejorado",
+    "cost": 2700,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Protector%27s_Vow_WR_item.png/80px-Protector%27s_Vow_WR_item.png?d41a3",
+    "stats": {
+      "hp": 250.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 40.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Protector ): While near an allied champion, if either of you take damage from a champion , monster , or turret , then both of you gain a shield equal to 100 (+ 35% bonus health) for 1. 5 seconds (20 second cooldown; 200 range). Shield prioritizes the most wounded ally, else the nearest ally. Taking damage from enemy champions will reduce the cooldown by 1 second.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "chempunk_chainsword",
+    "name": "Espada Sierra Quimopunk",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chempunk_Chainsword_WR_item.png/80px-Chempunk_Chainsword_WR_item.png?8a5cb",
+    "stats": {
+      "hp": 400.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Punishment ): Dealing physical damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "randuins_omen",
+    "name": "Presagio de Randuin",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Randuin%27s_Omen_WR_item.png/80px-Randuin%27s_Omen_WR_item.png?007a7",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 75.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Resilience ): Reduce incoming damage from critical strikes by 30%. ÚNICA (Countercurrent ): Being critically struck by physical damage will generate a stack for 5 seconds, refreshing on subsequent hits and stacking up to 4 times. Each stack grants 5% bonus move speed and 5% Slow resist , up to a maximum of 20% bonus move speed and 20% Slow resist",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "hollow_radiance",
+    "name": "Resplandor Vacío",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2800,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Hollow_Radiance_WR_item.png/80px-Hollow_Radiance_WR_item.png?b9020",
+    "stats": {
+      "hp": 400.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 40.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Immolate ): While in combat, deal 20 – 30 (based on level) (+ 1% bonus health) magic damage every second to nearby enemies, increased to 130% against monsters and 200% against minions (325 range). ÚNICA (Desolate ): Killing an enemy will cause them to explode dealing 30 (+ 2% bonus health) magic damage to nearby enemies (350 range).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "thornmail",
+    "name": "Cota de Espinas",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2850,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Thornmail_WR_item.png/80px-Thornmail_WR_item.png?b771e",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 75.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Thorns ): When struck by a basic attack on-hit , deal 20 (+ 6% bonus armor) (+ 1% bonus health) magic damage to the attacker. ÚNICA (Entwine ): When struck by an enemy champion's basic attack, or dealing any damage to them, you inflict them with 50% Grievous Wounds for 3 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "gargoyle_stoneplate",
+    "name": "Armadura Pétrea",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Activo",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gargoyle_Stoneplate_WR_item.png/80px-Gargoyle_Stoneplate_WR_item.png?699e2",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Stoneplate ): Gain a shield equal to 100 (+9% bonus health) decaying over 2.5 seconds (60 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "sundered_sky",
+    "name": "Cielo Desgarrado",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sundered_Sky_WR_item_HD.png/80px-Sundered_Sky_WR_item_HD.png?41726",
+    "stats": {
+      "hp": 350.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Lightshield Strike ): Your next basic attack against a champion will critically strike for 160% damage and heal you equal to 125% base AD (+ 6% missing health) (6 (per target) second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "category": "Peleador",
+    "categories": [
+      "Peleador",
+      "Asesino"
+    ],
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Eclipse_WR_item_HD.png/80px-Eclipse_WR_item_HD.png?25d4e",
+    "stats": {
+      "hp": 0.0,
+      "ad": 60.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Ever Rising Moon ): Hitting an enemy champion will inflict a stack for 1. 8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will consume them all to deal bonus physical damage equal to ( 6% / 3% ) target's maximum health and grant you a shield equal to ( 140 / 70 ) (+ ( 35% / 18% ) bonus AD) lasting 2 seconds (6 second cooldown). Hits include damaging basic attacks, abilities, item effects, and spells, as well as inflicting crowd control and damage over time effects.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "bloodletters_curse",
+    "name": "Maldición del Hemomante",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Bloodletter%27s_Curse_WR_item.png/80px-Bloodletter%27s_Curse_WR_item.png?b0bc2",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 65.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Vile Decay ): Dealing magic damage to an enemy champion with abilities applies a stack of Vile Decay to them for 6 seconds, stacking up to 4 times and up to once per basic attack or ability per cast instance every 0. 3 seconds. Each stack inflicts 7. 5 % magic resistance reduction, up to 30% at 4 stacks.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "sunfire_aegis",
+    "name": "Égida de Fuego Solar",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 2900,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sunfire_Aegis_WR_item.png/80px-Sunfire_Aegis_WR_item.png?6936e",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Immolate ): While in combat, deal (+ 1. 5 % bonus health) magic damage per second to nearby enemies, increased to 130% against monsters , and 175% – 250% (based on level) against minions (325 range).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "black_cleaver",
+    "name": "Cuchilla Oscura",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Black_Cleaver_WR_item.png/80px-Black_Cleaver_WR_item.png?c29a6",
+    "stats": {
+      "hp": 400.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 20
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Sunder ): Dealing physical damage to an enemy champion inflicts 6% armor reduction for 6 seconds, refreshing on subsequent hits and stacking up to 5 times for 30% reduction . ÚNICA (Chase ): Basic attacks on-hit grant ( 20 / 10 ) bonus move speed for 2 seconds. You also gain ( 40 / 20 ) bonus move speed toward enemies with maximum stacks of Sunder .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "unending_despair",
+    "name": "Desesperación Eterna",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Unending_Despair_WR_item.png/80px-Unending_Despair_WR_item.png?22b2d",
+    "stats": {
+      "hp": 200.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 45.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Anguish ): Every 4 seconds in champion combat, you sap nearby enemy champions, dealing magic damage equal to 3% of your bonus health and healing for 250% of the post-mitigation damage dealt.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "maw_of_malmortius",
+    "name": "Fauces de Malmortius",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Maw_of_Malmortius_WR_item.png/80px-Maw_of_Malmortius_WR_item.png?71700",
+    "stats": {
+      "hp": 0.0,
+      "ad": 55.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 45.0,
+      "abilityHaste": 10
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Lifeline ): If you would take magic damage that would reduce you below 35% health , you first gain a shield that absorbs 220 – 530 (based on level) magic damage for 3 seconds. You also gain 10% omnivamp until the end of combat (70 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "liandrys_torment",
+    "name": "Tormento de Liandry",
     "category": "Magia",
     "categories": [
       "Magia"
     ],
     "tier": "Mejorado",
     "cost": 3000,
-    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Void_Staff_WR_item.png/80px-Void_Staff_WR_item.png?1bac5",
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Liandry%27s_Torment_WR_item.png/80px-Liandry%27s_Torment_WR_item.png?54a6e",
     "stats": {
-      "hp": 0.0,
+      "hp": 300.0,
       "ad": 0.0,
-      "ap": 95.0,
+      "ap": 60.0,
       "armor": 0.0,
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "extraStats": [
-      "+40% Penetración Mágica"
-    ],
-    "description": "",
+    "extraStats": [],
+    "description": "ÚNICA (Torment ): Ability damage and empowered attacks inflict a burn dealing magic damage equal to 2% of target's maximum health over 3 seconds. ÚNICA (Madness ): Deal 2% more damage for each second in combat against enemy champions, capped at 6% after 3 seconds.",
     "apMultiplier": 0.0
+  },
+  {
+    "id": "banshees_veil",
+    "name": "Velo de la Banshee",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 3000,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Banshee%27s_Veil_WR_item.png/80px-Banshee%27s_Veil_WR_item.png?4cf8b",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 105.0,
+      "armor": 0.0,
+      "mr": 40.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Annul ): Grants a spell shield that blocks the next enemy champion ability (30 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "riftmaker",
+    "name": "Agrietador",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Riftmaker_WR_item.png/80px-Riftmaker_WR_item.png?9e1c7",
+    "stats": {
+      "hp": 350.0,
+      "ad": 0.0,
+      "ap": 80.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Void Corruption ): For each second in combat with champions, deal 2% increased damage, stacking up to 4 times for a total of 8% increased damage. At maximum stacks, gain ( 10% / 6% ) omnivamp . ÚNICA (Void Infusion ): Gain ability power equal to 2% bonus Health .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "goredrinker",
+    "name": "Bebedor de Sangre",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Activo",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Goredrinker_WR_item.png/80px-Goredrinker_WR_item.png?c3fbf",
+    "stats": {
+      "hp": 400.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Thirsting Slash ): Deal 175% base AD physical damage to nearby enemies, healing for 20% AD (+ 10% missing health) for each champion hit (12 second cooldown; 400 range). ÚNICA (Goredrink ): +8% omnivamp .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "spear_of_shojin",
+    "name": "Lanza de Shojin",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3100,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spear_of_Shojin_WR_item.png/80px-Spear_of_Shojin_WR_item.png?55442",
+    "stats": {
+      "hp": 450.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Dragonforce ): +20 basic ability haste . ÚNICA (Focused Will ): Dealing damage against enemy champions or monsters will increase your ability and passive damage by 3% for 6 seconds, stacking up to 12%.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "overlords_bloodmail",
+    "name": "Cota de Sangre del Señor Supremo",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Overlord%27s_Bloodmail_WR_item.png/80px-Overlord%27s_Bloodmail_WR_item.png?6f151",
+    "stats": {
+      "hp": 450.0,
+      "ad": 30.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Tyranny ): Gain bonus attack damage equal to 2. 5 % bonus health . ÚNICA (Retribution ): Gain bonus attack damage equal to 0% – 9% (based on missing health) of your total AD from other sources.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "amaranths_twinguard",
+    "name": "Guardia Gemela de Amaranto",
+    "category": "Defensa",
+    "categories": [
+      "Defensa"
+    ],
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Amaranth%27s_Twinguard_WR_item_HD.png/80px-Amaranth%27s_Twinguard_WR_item_HD.png?a666c",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 0.0,
+      "armor": 50.0,
+      "mr": 50.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Endurance ): Gain a stack of endurance for each second in combat with enemy champions, stacking up to 5 times. At maximum stacks, you gain 20% size , 20% tenacity , and 30% bonus armor and magic resist until the end of combat.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "titanic_hydra",
+    "name": "Hidra Titánica",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Titanic_Hydra_WR_item.png/80px-Titanic_Hydra_WR_item.png?290f0",
+    "stats": {
+      "hp": 450.0,
+      "ad": 40.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Cleave ): Your next basic attack on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health) , and 80 (+ 10% bonus health) physical damage to other enemies in a 550-range cone in the direction of the primary target. Ranged users deal 75% damage (1. 75 second cooldown).",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "psychic_projector",
+    "name": "Proyector Psíquico",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Psychic_Projector_WR_item_HD.png/80px-Psychic_Projector_WR_item_HD.png?804da",
+    "stats": {
+      "hp": 300.0,
+      "ad": 0.0,
+      "ap": 70.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Conversion ): Gain ability power equal to 3. 5 % bonus health , up to 400 . ÚNICA (Projection ): When you have at least 950 bonus health , gain bonus armor equal to 20% AP , and bonus magic resist equal to 10% AP , stacking up to 80 AR and 40 MR .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "guardian_angel",
+    "name": "Ángel Guardián",
+    "category": "Peleador",
+    "categories": [
+      "Peleador",
+      "Asesino"
+    ],
+    "tier": "Mejorado",
+    "cost": 3200,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Guardian_Angel_WR_item.png/80px-Guardian_Angel_WR_item.png?5a3eb",
+    "stats": {
+      "hp": 0.0,
+      "ad": 45.0,
+      "ap": 0.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Resurrect ): Upon taking lethal damage, you enter resurrection for 4 seconds, undergoing stasis (180 second cooldown). Afterwards, you heal for 50% base health and restore 100% maximum mana .",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "divine_sunderer",
+    "name": "Cercenador Divino",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Divine_Sunderer_WR_item.png/80px-Divine_Sunderer_WR_item.png?668b1",
+    "stats": {
+      "hp": 425.0,
+      "ad": 25.0,
+      "ap": 0.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 25
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Spellblade ): After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to ( 10% / 7% ) target's maximum health , with a minimum damage equal to 125% base AD and a maximum damage against monsters equal to 225% base AD (1. 5 (post-effect) second cooldown). Against champions , you also heal for ( 6% / 2. 5 % ) target's maximum health , with a minimum heal equal to ( 90% / 50% ) base AD . The damage is reduced by 50% against structures.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "deaths_dance",
+    "name": "Danza de la Muerte",
+    "category": "Peleador",
+    "categories": [
+      "Peleador"
+    ],
+    "tier": "Mejorado",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Death%27s_Dance_WR_item.png/80px-Death%27s_Dance_WR_item.png?e80bb",
+    "stats": {
+      "hp": 0.0,
+      "ad": 50.0,
+      "ap": 0.0,
+      "armor": 45.0,
+      "mr": 0.0,
+      "abilityHaste": 15
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Cauterize ): ( 30% / 12% ) of physical and magic damage taken from champions is instead dealt as true damage over 3 seconds, dealing a portion of the stored damage every second. ÚNICA (Defy ): Champion takedowns remove Cauterize's remaining stored damage and heal you for 90% bonus AD over 2 seconds.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "zhonyas_hourglass",
+    "name": "Reloj de Arena de Zhonya",
+    "category": "Magia",
+    "categories": [
+      "Magia",
+      "Defensa"
+    ],
+    "tier": "Activo",
+    "cost": 3300,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Zhonya%27s_Hourglass_WR_item.png/80px-Zhonya%27s_Hourglass_WR_item.png?bb0ff",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 110.0,
+      "armor": 40.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Stasis ): Enter stasis for 2. 5 seconds (90 second cooldown). Stasis: The target becomes invulnerable and untargetable while losing control of their movement, attacks, abilities, items, and spells.",
+    "apMultiplier": 0.0
+  },
+  {
+    "id": "rabadons_deathcap",
+    "name": "Sombrero Mortífero de Rabadon",
+    "category": "Magia",
+    "categories": [
+      "Magia"
+    ],
+    "tier": "Mejorado",
+    "cost": 3400,
+    "iconId": "https://wiki.leagueoflegends.com/en-us/images/thumb/Rabadon%27s_Deathcap_WR_item.png/80px-Rabadon%27s_Deathcap_WR_item.png?b97f1",
+    "stats": {
+      "hp": 0.0,
+      "ad": 0.0,
+      "ap": 130.0,
+      "armor": 0.0,
+      "mr": 0.0,
+      "abilityHaste": 0
+    },
+    "extraStats": [],
+    "description": "ÚNICA (Overkill ): Increases ability power by 30% .",
+    "apMultiplier": 0.3
   }
 ]
