@@ -12,11 +12,9 @@ from playwright.sync_api import sync_playwright
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
-DDRAGON_HOST = ".".join(["ddragon", "leagueoflegends", "com"])
 
 translator = GoogleTranslator(source="en", target="es")
 
-# (Slug en la Wiki, Nombre en Español)
 ITEMS_CATALOG = [
 ....("Boots_of_Speed", "Botas de Velocidad"),
 ....("Seeker's_Armguard", "Guardabrazo del Buscador"),
@@ -237,8 +235,10 @@ CATEGORY_MAP = {
 ........"black_mist_scythe", "bulwark_of_the_mountain"
 ....],
 }
+```python
 def normalize_id(name: str) -> str:
 ....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
+
 def translate_to_spanish(text: str) -> str:
 ....if not text.strip():
 ........return ""
@@ -262,7 +262,8 @@ def translate_to_spanish(text: str) -> str:
 ........return translated
 ....except Exception:
 ........return text
-def extract_from_infobox(infobox, fallback_text: str) -> tuple:
+
+def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
 ....stats_lines = list()
 ....effect_lines = list()
 ....if infobox:
@@ -281,13 +282,16 @@ def extract_from_infobox(infobox, fallback_text: str) -> tuple:
 ....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
 ....raw_desc = "\n\n".join(effect_lines)
 ....if not raw_desc:
-........before_footer = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", fallback_text, maxsplit=1, flags=re.IGNORECASE)[0]
+........main_body = soup.find("div", class_="mw-parser-output")
+........body_text = main_body.get_text(" ", strip=True) if main_body else fallback_text
+........before_footer = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu|Patch history)\b", body_text, maxsplit=1, flags=re.IGNORECASE)[0]
 ........m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", before_footer, re.IGNORECASE)
 ........if m:
 ............raw_desc = re.sub(r"\s+", " ", m.group(1)).strip(" .:-")
 ....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
 ....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
 ....return stats_blob, desc_es
+
 def infer_categories(item_id: str, is_boot: bool, stats: dict) -> list:
 ....if is_boot:
 ........return list(("Botas",))
@@ -304,6 +308,7 @@ def infer_categories(item_id: str, is_boot: bool, stats: dict) -> list:
 ....if stats["ad"] > 0:
 ........return list(("Peleador",))
 ....return list(("Otros",))
+
 def infer_tier(item_id: str, is_boot: bool, cost: int) -> str:
 ....if is_boot:
 ........if item_id == "boots_of_speed" or cost <= 500:
@@ -314,6 +319,7 @@ def infer_tier(item_id: str, is_boot: bool, cost: int) -> str:
 ....if item_id in ACTIVE_IDS:
 ........return "Activo"
 ....return "Mejorado"
+
 def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
 ....soup = BeautifulSoup(html, "html.parser")
 ....infobox = soup.find("aside", class_="portable-infobox") or soup.find("div", class_="infobox")
@@ -343,7 +349,7 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
 ............if icon_url.startswith("/"):
 ................icon_url = WIKI_BASE + icon_url
 ............icon_url = re.sub(r"/\d+px-", "/80px-", icon_url)
-....stats_blob, description_es = extract_from_infobox(infobox, infobox_text)
+....stats_blob, description_es = extract_from_infobox(soup, infobox, infobox_text)
 ....def find_stat(patterns):
 ........for pat in patterns:
 ............m = re.search(pat, stats_blob, re.IGNORECASE)
@@ -374,10 +380,12 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
 ........"description": description_es,
 ........"apMultiplier": ap_mult
 ....}
+
 def new_light_page(context):
 ....page = context.new_page()
 ....page.route("**/*", lambda route: route.abort() if route.request.resource_type in {"image", "stylesheet", "font", "media"} else route.continue_())
 ....return page
+
 def main():
 ....items_output = list()
 ....with sync_playwright() as p:
@@ -390,7 +398,7 @@ def main():
 ........)
 ........page = new_light_page(context)
 ........total = len(ITEMS_CATALOG)
-........print(f"Descargando {total} ítems directos desde la Wiki...")
+........print(f"Descargando {total} ítems directos desde la Wiki...", flush=True)
 ........for idx, (slug, spanish_name) in enumerate(ITEMS_CATALOG, 1):
 ............if idx % 25 == 0:
 ................page.close()
@@ -401,11 +409,11 @@ def main():
 ................item_data = parse_item_html(page.content(), slug, spanish_name)
 ................if item_data:
 ....................items_output.append(item_data)
-....................print(f"[OK] ({idx}/{total}) {item_data['name']} - {item_data['cost']} oro")
+....................print(f"[OK] ({idx}/{total}) {item_data['name']} - {item_data['cost']} oro", flush=True)
 ................else:
-....................print(f"[!] Sin infobox/costo válido para {slug}")
+....................print(f"[!] Sin infobox/costo válido para {slug}", flush=True)
 ............except Exception as e:
-................print(f"[Error] Saltando {slug}: {e}")
+................print(f"[Error] Saltando {slug}: {e}", flush=True)
 ................try:
 ....................page.close()
 ................except Exception:
@@ -416,9 +424,11 @@ def main():
 ........items_output.sort(key=lambda x: (x["cost"], x["name"]))
 ........with open("items_wr.json", "w", encoding="utf-8") as f:
 ............json.dump(items_output, f, ensure_ascii=False, indent=2)
-........print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
+........print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json", flush=True)
+
 main()
 """
+
 dot = chr(46)
 clean_code = re.sub(f"^{dot}+", lambda m: " " * len(m.group(0)), RAW_CODE, flags=re.MULTILINE)
 exec(clean_code)
