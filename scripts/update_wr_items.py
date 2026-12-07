@@ -262,7 +262,7 @@ def translate_to_spanish(text: str) -> str:
         return text
 
 def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
-    """Extrae estadísticas y la descripción más completa disponible."""
+    """Extrae estadísticas y busca efectos en infobox y cuerpo sin descartar ninguno."""
     stats_lines = []
     effect_lines = []
 
@@ -286,7 +286,6 @@ def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
                 for value in values
                 if value.get_text(strip=True)
             ]
-
             if "stat" in h_text:
                 stats_lines.extend(rows)
             elif any(key in h_text for key in ("passive", "active", "aura", "effect")):
@@ -294,59 +293,62 @@ def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
 
     stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
 
-    def clean_description(text: str) -> str:
+    def extract_effect(text: str) -> str:
         text = re.sub(r"\s+", " ", text or "").strip()
-        text = re.sub(
-            r"^(?:Passive|Active)\s+Unique\s*[–-]\s*([^:]+):",
-            r"ÚNICA (\1):",
+        # Busca los formatos de encabezado usados por la Wiki de Wild Rift.
+        marker = re.search(
+            r"(?:Passive\s+Unique|Active\s+Unique|Unique\s+(?:Passive|Active)|Unique)\s*[–—-]\s*[^:]{1,100}:?\s*",
             text,
             flags=re.IGNORECASE,
         )
-        text = re.sub(
-            r"^Unique\s+(?:Passive|Active)\s*[–-]\s*([^:]+):",
-            r"ÚNICA (\1):",
-            text,
-            flags=re.IGNORECASE,
-        )
-        text = re.sub(
-            r"^Unique\s*[–-]\s*([^:]+):",
-            r"ÚNICA (\1):",
-            text,
-            flags=re.IGNORECASE,
-        )
-        return text.strip(" .:-")
+        if not marker:
+            return ""
 
-    # La descripción del cuerpo principal suele estar completa incluso cuando
-    # el texto del infobox aparece recortado.
-    body_description = ""
-    main_body = soup.find("div", class_="mw-parser-output")
-    if main_body:
-        # Quitamos el infobox del texto del artículo para no concatenar dos veces
-        # una misma pasiva ni arrancar desde una versión truncada.
-        body_copy = BeautifulSoup(str(main_body), "html.parser")
-        for box in body_copy.select("aside.portable-infobox, div.infobox"):
-            box.decompose()
-        body_text = re.sub(r"\s+", " ", body_copy.get_text(" ", strip=True)).strip()
-        before_footer = re.split(
-            r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu|Patch history)\b",
-            body_text,
+        effect = text[marker.start():]
+        # Evita incorporar recetas, costos, navegación y secciones ajenas al efecto.
+        effect = re.split(
+            r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu|Patch history|Stats)\b",
+            effect,
             maxsplit=1,
             flags=re.IGNORECASE,
         )[0]
-        match = re.search(
-            r"((?:Passive\s+Unique|Active\s+Unique|Unique\s+(?:Passive|Active)|Unique)\s*[–-]\s*[^:]{1,80}:\s*.*)",
-            before_footer,
-            flags=re.IGNORECASE,
-        )
-        if match:
-            body_description = clean_description(match.group(1))
+        return effect.strip(" .:-")
 
-    infobox_description = clean_description(" ".join(effect_lines))
+    # No eliminamos el infobox: en varias páginas es la única fuente de la pasiva.
+    sources = []
+    if infobox:
+        sources.append(infobox.get_text(" ", strip=True))
+    main_body = soup.find("div", class_="mw-parser-output")
+    if main_body:
+        sources.append(main_body.get_text(" ", strip=True))
+    if fallback_text:
+        sources.append(fallback_text)
+    sources.append(soup.get_text(" ", strip=True))
 
-    # Conservamos la extracción más extensa para no sustituir una pasiva
-    # completa por una versión resumida del infobox.
-    candidates = [value for value in (body_description, infobox_description) if value]
+    candidates = [extract_effect(source) for source in sources]
+    candidates.extend(extract_effect(line) for line in effect_lines)
+    candidates = [candidate for candidate in candidates if candidate]
     raw_desc = max(candidates, key=len) if candidates else ""
+
+    # Normaliza los encabezados sin alterar el contenido del efecto.
+    raw_desc = re.sub(
+        r"^(?:Passive|Active)\s+Unique\s*[–—-]\s*([^:]+):?\s*",
+        r"ÚNICA (\1): ",
+        raw_desc,
+        flags=re.IGNORECASE,
+    )
+    raw_desc = re.sub(
+        r"^Unique\s+(?:Passive|Active)\s*[–—-]\s*([^:]+):?\s*",
+        r"ÚNICA (\1): ",
+        raw_desc,
+        flags=re.IGNORECASE,
+    )
+    raw_desc = re.sub(
+        r"^Unique\s*[–—-]\s*([^:]+):?\s*",
+        r"ÚNICA (\1): ",
+        raw_desc,
+        flags=re.IGNORECASE,
+    )
 
     desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
     return stats_blob, desc_es
