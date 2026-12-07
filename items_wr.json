@@ -17,7 +17,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Sprint Removed. V3.2b Total): ",
     "apMultiplier": 0.0
   },
   {
@@ -38,7 +38,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Sentry ): You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . Unique – Soulcast : Generates a stack every 60 seconds, granting 60 , 25 bonus health , and 2 bonus attack damage or 4 ability power (Adaptive). This stacks up to 10 times for 750 , 250 bonus health , and 20 bonus attack damage or 40 ability power (Adaptive). Unique – Tribute : The ally with the most Tribute stacks is deemed the Perfect Partner . You gain 10% bonus move speed out of combat while facing Perfect Partner , increased to 30% while over 2500-range",
     "apMultiplier": 0.0
   },
   {
@@ -59,7 +59,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Sentry ): You deal 2 bonus damage against Warding Totem revealed by Sweeping Lens , Control Ward , or Scryer's Bloom . Unique – Versatile : Gain 14 bonus attack damage or 28 ability power (Adaptive). Unique – Soulcast : Generates a stack every 60 seconds, granting 60 , 25 bonus health , and 2 bonus attack damage or 4 ability power (Adaptive). This stacks up to 10 times for 750 , 250 bonus health , and 20 bonus attack damage or 40 ability power (Adaptive). Unique – Tribute : The ally with the most Tribute stacks is deemed the Perfect Partner . You gain 10% bonus move speed out of combat while facing Perfect Partner , increased to 30% while over 2500-range",
     "apMultiplier": 0.0
   },
   {
@@ -80,7 +80,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Summoned ): Reduces spell cooldowns by 15%",
     "apMultiplier": 0.0
   },
   {
@@ -101,7 +101,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Balance of Power ): +12 attack damage or +20 ability power . Unique – Conversion : +5% omnivamp . champion takedowns grant 0.5% omnivamp up to 5%",
     "apMultiplier": 0.0
   },
   {
@@ -125,7 +125,7 @@
       "mr": 30.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Quicksilver ): Cleanse all crowd control (except Airborne ) effects, and gain Cc-immunity for 0. 25 seconds (60 second cooldown). Passive Unique – Perseverance : After Quicksilver ends, gain 30% Tenacity and 30% slow resist for 1. 5 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -146,7 +146,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Strike Armor penetration reduced from 10 to 8. V4.3d Total): ",
     "apMultiplier": 0.0
   },
   {
@@ -167,7 +167,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Big Bully ): Your attacks and abilities deal 18 bonus true damage against minions. Unique – Equilibrium : Gain +50% base health regeneration if you do not use mana",
     "apMultiplier": 0.0
   },
   {
@@ -188,7 +188,7 @@
       "mr": 25.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Dissolve Removed. V6.3e Unique passive - Dissolve Incoming magic damage reduction reduced from 3% – 12% (based on level) to 3% – 10% (based on level) . V6.3 Unique passive - Dissolve Incoming magic damage reduction reduced from 7% – 12% (based on level) to 3% – 12% (based on level) . V6.2 Unique Passive - Dissolve New effect): Incoming damage reduction applies only to damage from champions. V5.2 Unique passive - Dissolve Magic damage reduction reduced from 12% to 7% – 12% (based on level) . V4.3d Health increased from 150 to 200. Unique passive - Dissolve Incoming magic damage reduction reduced from 15% to 12%. V4.3 New",
     "apMultiplier": 0.0
   },
   {
@@ -209,7 +209,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Blessed Blade ): Basic attacks heal for 10 on-hit",
     "apMultiplier": 0.0
   },
   {
@@ -230,7 +230,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Block ): Reduces damage from champion attacks by 10%",
     "apMultiplier": 0.0
   },
   {
@@ -252,7 +252,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Stasis ): Enter stasis for 2. 5 seconds (150 second cooldown). Stasis: The target becomes invulnerable and untargetable while losing control of their movement, attacks, abilities, items, and spells",
     "apMultiplier": 0.0
   },
   {
@@ -273,7 +273,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Balance of Power ): +12 attack damage or +20 ability power . Unique – Conversion : +5% omnivamp . champion takedowns grant 0.5% omnivamp up to 5% . Unique – Now and Forever : While above 50% of your maximum health , you deal 5% increased damage. While below 50% of your maximum health , you gain 12% increased healing and shielding",
     "apMultiplier": 0.0
   },
   {
@@ -294,7 +294,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Summoned ): Reduces spell cooldowns by 20%. Unique – Noxian Haste : Healing , shielding or buffing an ally, damaging abilities against champions, and using summoner spells grants you ( 10% / 8% ) bonus movement speed for 4 seconds. This can be triggered from the same cast instance only once every 4 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -315,7 +315,7 @@
       "mr": 35.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Noxian Persistance ): Taking magic damage from champions grants you a shield that absorbs 20 – 140 (based on level) (+ 5% maximum health) magic damage for 5 seconds (12 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -336,7 +336,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Block ): Reduces damage from champion attacks by 10% Unique – Noxian Endurance : Taking physical damage from champions grants you a shield that absorbs 20 – 140 (based on level) (+ 5% maximum health) physical damage for 5 seconds (12 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -357,7 +357,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Cloudwalker ): Gain 20 bonus movement speed out of combat",
     "apMultiplier": 0.0
   },
   {
@@ -378,7 +378,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Noxian Gait ): Basic attacks against enemy champions grant a decaying ( 10% / 8% ) bonus movement speed over 2 seconds. Unique – Blessed Blade : Basic attacks heal for 12 on-hit",
     "apMultiplier": 0.0
   },
   {
@@ -399,7 +399,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Big Bully ): Your attacks and abilities deal 18 bonus true damage against minions. Unique – Equilibrium : Gain +50% base health regeneration if you do not use mana",
     "apMultiplier": 0.0
   },
   {
@@ -420,7 +420,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Rapids ): Healing or shielding another allied champion grants both of you 15 ability haste and 40 ability power for 6 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -442,7 +442,7 @@
       "mr": 25.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Converge ): +10 Ultimate haste Unique – Frostfire Tempest : Casting your ultimate ability will create an aura around you that lasts for 5s. if an enemy is within its range of 350 units, the aura will summon a storm that damage nearby enemies within, dealing 150 magic damage every 0. 5 seconds over 5 seconds and slowing them by 30% (30 (on-cast) second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -463,7 +463,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Harmony ): Grants heal and shield power equal to 0. 25 % maximum mana . Refunds 25% of mana spent . Unique – Mana Charge : Generates a charge every 3. 3 seconds, up to 3 charges. Each mana expenditure consumes a charge and grants +14 mana , stacking up to 700 mana . Transforms into Diadem of Songs at 700 bonus mana",
     "apMultiplier": 0.0
   },
   {
@@ -484,7 +484,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Harmony ): Grants heal and shield power equal to 0. 25 % maximum mana . Refunds 25% of mana spent . Unique – Diadem : While you or an ally you have Healed or shielded in the last 3 seconds is in combat with enemy champion, each second, heal the nearest and most wounded allied champion within 800 units for 0. 8 % of your maximum mana",
     "apMultiplier": 0.0
   },
   {
@@ -505,7 +505,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Soul Siphon ): Gain 30% of pre-mitigation damage dealt to champions as Soul Charges , up to 80 – 250 (based on level) . Healing or shielding an allied champion (excluding yourself) consumes all charges to heal them equal to the consumed amount",
     "apMultiplier": 0.0
   },
   {
@@ -526,7 +526,7 @@
       "mr": 45.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Unmake ): Magic damage against enemy champions within 650 units of you is increased by 12%",
     "apMultiplier": 0.0
   },
   {
@@ -547,7 +547,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Censer ): when you heal or shield an allied champion other than yourself, for the next 6 seconds, you and the ally gain 30% bonus attack speed and deal 25 bonus magic damage whenever you attack",
     "apMultiplier": 0.0
   },
   {
@@ -568,7 +568,7 @@
       "mr": 20.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Catcher ): Upon slowing or immobilizing an enemy champion , you become empowered for ( 8 / 4 ) seconds, gaining 20 bonus move speed . While empowered , you and nearby allied champions gain ( 30% / 20% ) attack speed . If an enemy champion dies while empowered , you gain 20 bonus gold",
     "apMultiplier": 0.0
   },
   {
@@ -589,7 +589,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Pledge ): Upon purchase, you can elect an ally champion deemed Worthy , forming a tether between you and them. Champions can be under one Pledge at a time. Unique – Sacrifice : While the Worthy is tethered to you and you are above 30% health , redirect 12% of the pre-mitigation physical and magic damage they take to you as the respective damage type. Additionally, you heal for 10% of the post-mitigation damage dealt by the Worthy against champions (1200 range)",
     "apMultiplier": 0.0
   },
   {
@@ -611,7 +611,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Intervention ): Call upon as beam of light to strike upon the target location after 2. 5 seconds, granting sight of the area for the duration. Allies within the area are healed for 150 – 350 (based on ally's level) , while enemy champions within take 10% of target's maximum health as true damage . Can be cast while dead . (60 second cooldown; 3000 range)",
     "apMultiplier": 0.0
   },
   {
@@ -632,7 +632,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Purify ): Remove all crowd control debuffs (except Airborne and Suppression ) from the target allied champion and heal the target for 150 – 250 (based on target's level) (75 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -653,7 +653,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Inspiring Speech ): Grant you and nearby allies within 800 units 30% bonus movement speed for 4 seconds (60 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -674,7 +674,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Harmonic Echo ): Healing or shielding an allied champion chains the effect to the other nearest and most wounded allied champion within 800 units of them ( excluding yourself ), granting them 30% of the heal or 35% of the shield's initial strength. If no other allied champions are in the radius, grant the same target an additional 30% of the heal or 35% of the shield",
     "apMultiplier": 0.0
   },
   {
@@ -696,7 +696,7 @@
       "mr": 30.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Locket ): shield yourself and nearby allied champions for 250 – 370 (based on target's level) lasting 2. 5 seconds (1000-range) (60 second cooldown). This effect is reduced to 50% strength if the target has been affected by another Locket within 20 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -717,7 +717,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Winter's Caress ): Reduce attack speed of enemy champions within 650 units by 25%",
     "apMultiplier": 0.0
   },
   {
@@ -738,7 +738,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Lifeline ): Upon taking damage that would reduce you below 30% maximum health , you gain base health equal to 200 – 300 (based on level) bonus health over 5 seconds, as well as 20% tenacity and 10% bonus move speed (70 second cooldown). Over the same duration, restore health equal to 200 – 400 (based on level) (+120% bonus armor) (+120% bonus magic resist) (+15% maximum health)",
     "apMultiplier": 0.0
   },
   {
@@ -759,7 +759,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Affliction ): Dealing magic damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -780,7 +780,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants bonus health equal to 10% maximum mana . Refunds 15% of mana spent . Unique – Frozen Colossus : When you Immobilize or slow an enemy champion, gain a shield for ( 120 (+ 4. 5 % maximum mana) \\ 60 (+ 2. 25 % maximum mana) ) lasting 3 seconds. The shield strength is increased to 180% if 2 or more enemy champions were nearby (8 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -801,7 +801,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants bonus health equal to 15% maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every 3. 3 seconds, stacking up to 3 charges. Each basic attack on-hit , mana expenditure, or taking damage from champions , epic monsters , or turrets consumes a charge and grants +30 max mana , stacking up to 700 mana . Transforms into Fimbulwinter at +700 mana",
     "apMultiplier": 0.0
   },
   {
@@ -822,7 +822,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Control ): your crowd control abilities gain 20 ability haste . Unique – Command : Abilities that immobilize an enemy champion mark them for 4 seconds. causing them to take 7% increased damage",
     "apMultiplier": 0.0
   },
   {
@@ -843,7 +843,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Lethal Weapon ): Dealing ability damage to an enemy champion afflicts them for 3 seconds, reducing their active shields strength as well as any others they gain. Single-target abilities inflict 40% (+ 5% per 100 AP ) reduction, capped at 60%. Area-of-effect abilities inflict 25% (+ 5% per 100 AP ) reduction, capped at 45%",
     "apMultiplier": 0.0
   },
   {
@@ -864,7 +864,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Eternity ): Restore mana equal to 20% of incoming damage from champions, and heal for an amount equal to 20% of mana spent , up to 25 per cast; toggle abilities can only heal for up to 25 per second. Unique – Veteran : This item gains 20 bonus health , 40 bonus mana and 4 ability power every 15 seconds, stacking up to 10 times for a maximum of 150 bonus health , 300 bonus mana and 40 ability power",
     "apMultiplier": 0.0
   },
   {
@@ -885,7 +885,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Spectral Waltz ): Your next basic attack against a champion will grant stack of Spectral Waltz for 6 seconds, up to 5 stacks. For each stack, gain 6% bonus attack speed and 1% bonus move speed , for a total of 30% bonus attack speed and 5% bonus movement speed",
     "apMultiplier": 0.0
   },
   {
@@ -906,7 +906,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Sharpshooter ): Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum stacks,your next basic attack will consume them all to deal 80 bonus magic damage and activate all Energized effects. Energized attacks gain 150 bonus attack range",
     "apMultiplier": 0.0
   },
   {
@@ -927,7 +927,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Deft Strikes ): Basic attacks on-attack reduce the remaining cooldowns your basic abilities by 15%",
     "apMultiplier": 0.0
   },
   {
@@ -948,7 +948,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Wind's Fury ): Basic attacks on-attack fire additional bolts at up to 2 enemies in front of you (180°), each dealing 55% AD physical damage . Bolts apply on-hit effects at 100% effectiveness and are affected by critical strike modifiers",
     "apMultiplier": 0.0
   },
   {
@@ -969,7 +969,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Protobelt ): Dash forward and unleash a cone of missiles that deals 100 (+15% ap) magic damage (1075-range) (30 second cooldown; 325 range). Subsequent missiles deal 10% damage against the same champion or monster",
     "apMultiplier": 0.0
   },
   {
@@ -990,7 +990,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Night Vigil ): +20 ultimate haste . Unique – Opening Barrage : After casting your ultimate ability, your next 3 basic attacks on-attack within 8 seconds gain 50% bonus attack speed and are empowered to critically strike for 「 (70% + 25. 5 % ) bonus damage. 」 「 85% total critical damage . 」 If an attack would have already critically struck, it instead critically strikes for 「 (100% + 30% ) bonus damage 」 「 100% total critical damage 」 and deals bonus true damage equal to 17. 5 % of the triggering attack's damage pre-mitigation (45 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1011,7 +1011,7 @@
       "mr": 30.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Guiding Light ): Upon casting your ultimate, you enter Transcended for 6 seconds, increasing your maximum health by 10% . You also emit an aura that heals nearby allied champions equal to 「 17. 5 % of your maximum health over the duration. 」 「 2. 5 % of your maximum health every second. 」 Ranged champions take 50% reduced healing (60 second cooldown; 1200 range)",
     "apMultiplier": 0.0
   },
   {
@@ -1032,7 +1032,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Icy ): Your damaging active abilities and empowered attacks slow enemies hit by 30% for 0. 75 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -1053,7 +1053,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Hypershot ): Your ability damage against champions will inflict them with Hypershot if it was cast from at least 600 units away. The target is revealed and you deal 10% increased damage against them for 8 seconds. Unique – Focus : Inflicting Hypershot will reveal surrounding enemy champions within 1200 units for 3 seconds (12 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1074,7 +1074,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Scorn ): +20 ultimate haste . Unique – Hatefog : Your ultimate ability damage against champions will scorch the ground beneath them for 3 seconds, inflicting a burn to enemies within that deals 「 180 (+ 15% AP) total magic damage over the duration 」 「 15 (+ 1. 25 % AP) magic damage every 0. 25 seconds 」 and reduces their magic resistance by 10 (3 (per target, starts on zone creation) second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1095,7 +1095,7 @@
       "mr": 30.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Dawnbringer ): If you are within 400 units of an enemy champion when you immobilize an enemy champion or are immobilized by enemy champions, you deal 40 (+ 2. 5 % bonus health) magic damage to nearby enemy champions and reveal them for 3 seconds. For the same duration, you gain 20% bonus armor and magic resist (3 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1116,7 +1116,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants bonus attack damage equal to 2% maximum mana . Refunds 15% of mana spent . Unique – Shock : Your basic attacks against champions deal bonus physical damage equal to 1. 5 % of maximum mana and consume the same mana. Your ability damage against champions deal bonus physical damage equal to 3.5% of maximum mana and consume the same mana. This effect occurs once per instance",
     "apMultiplier": 0.0
   },
   {
@@ -1138,7 +1138,7 @@
       "mr": 40.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Protector ): While near an allied champion, if either of you take damage from a champion , monster , or turret , then both of you gain a shield equal to 100 (+ 35% bonus health) for 1. 5 seconds (20 second cooldown; 200 range). Shield prioritizes the most wounded ally, else the nearest ally. Taking damage from enemy champions will reduce the cooldown by 1 second",
     "apMultiplier": 0.0
   },
   {
@@ -1159,7 +1159,7 @@
       "mr": 60.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Absorb ): Taking ability damage will generate a stack of Steadfast lasting 7 seconds, which stacks up to 4 times. Subsequent hits and dealing damage against champions will refresh the stacks. At maximum stacks, you gain 6% bonus move speed and 70 bonus magic resist",
     "apMultiplier": 0.0
   },
   {
@@ -1180,7 +1180,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Baleful Blaze ): Dealing ability damage burns enemies, causing them to take 「 10 (+1% AP) bonus magic damage every 0. 5 seconds over 3 seconds. bonus magic damage is increased to 20 against monsters. 」 「 60 (+ 6% AP) total magic damage over 3 seconds, total magic damage is increased to 120 against monsters. 」 Unique – Blackfire : For each champion, and epic monster afflicted with your Baleful Blaze , increase your ability power by 4%",
     "apMultiplier": 0.0
   },
   {
@@ -1201,7 +1201,7 @@
       "mr": 50.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Blessed ): Increases all healing , shielding , health regeneration , and drain effects on yourself by 30%",
     "apMultiplier": 0.0
   },
   {
@@ -1222,7 +1222,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Shield Reaver ): Dealing damage to an enemy champion afflicts them for 3 seconds, reducing their active shield strength as well as any others they gain. Melee champions inflict 40% (+ 10% per 100 bonus AD ) reduction, capped at 60%. Ranged champions inflict 25% (+ 10% per 100 bonus AD ) reduction, capped at 45%",
     "apMultiplier": 0.0
   },
   {
@@ -1243,7 +1243,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Momentum ): Your movement generates stacks of Momentum , which is all expended by basic attacks and decays while movement is impaired . Each stack grants 0. 4 bonus move speed , stacking up to 100 times for 40 bonus move speed . Unique – Crushing Blow : Your basic attacks deal bonus magic damage equal to expended Momentum . Melee basic attacks that expend maximum Momentum also slow by 75% for 1 second",
     "apMultiplier": 0.0
   },
   {
@@ -1264,7 +1264,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Colossal Consumption ): Enemy champions within 700 units will generate stacks over 2. 5 seconds, stacking up to 6 times. Your next basic attack against a target with maximum stacks will consume them all to deal 140 (+ 3. 5 % maximum health) bonus physical damage on-hit and grant you permanent bonus health equal to 「 15% amount 」 「 21 (+ 0. 525 % maximum health) 」 (20 second cooldown per target)",
     "apMultiplier": 0.0
   },
   {
@@ -1285,7 +1285,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Echo ): your next damaging ability or empowered attacks deal 80 (+ 9% AP) magic damage to the primary target and up to 4 surrounding enemies (9 second cooldown). For each secondary target fewer than the maximum it hits, deal another 22. 2 (+ 1.4% AP) magic damage to the primary target",
     "apMultiplier": 0.0
   },
   {
@@ -1306,7 +1306,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Punishment ): Dealing physical damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -1328,7 +1328,7 @@
       "mr": 45.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (At Wit's End ): Your basic attacks deal 40 bonus magic damage on-hit",
     "apMultiplier": 0.0
   },
   {
@@ -1349,7 +1349,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): After using an ability, your next basic attack within 10 seconds deals bonus magic damage on-hit equal to 75% base AD (+ 50% AP) (1. 5 (post-effect) second cooldown). The damage is reduced to 50% against structures",
     "apMultiplier": 0.0
   },
   {
@@ -1370,7 +1370,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Resilience ): Reduce incoming damage from critical strikes by 30%. Unique – Countercurrent : Being critically struck by physical damage will generate a stack for 5 seconds, refreshing on subsequent hits and stacking up to 4 times. Each stack grants 5% bonus move speed and 5% Slow resist , up to a maximum of 20% bonus move speed and 20% Slow resist",
     "apMultiplier": 0.0
   },
   {
@@ -1391,7 +1391,7 @@
       "mr": 40.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Immolate ): While in combat, deal 20 – 30 (based on level) (+ 1% bonus health) magic damage every second to nearby enemies, increased to 130% against monsters and 200% against minions (325 range). Unique – Desolate : Killing an enemy will cause them to explode dealing 30 (+ 2% bonus health) magic damage to nearby enemies (350 range)",
     "apMultiplier": 0.0
   },
   {
@@ -1412,7 +1412,7 @@
       "mr": 75.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Magebane ): After 12 seconds without taking magic damage , you gain a magic damage shield equal to 70 – 180 (based on level) (+ 10% maximum health) lasting until destroyed",
     "apMultiplier": 0.0
   },
   {
@@ -1433,7 +1433,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Stormraider ): Dealing damage to an enemy champion equal to 25% of their maximum health within 2. 5 seconds will inflict them with Squall and grant you 25% bonus move speed for 2.5 seconds (25 (starts on application) second cooldown). Unique – Squall : After 2 seconds of having applied Squall , strike the target with lightning, dealing 125 (+ 10% AP) magic damage to them. If the target dies before being struck, they emit an electric field instantly that shocks nearby enemy champions, dealing the same damage and granting you 25",
     "apMultiplier": 0.0
   },
   {
@@ -1454,7 +1454,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Warmog's Heart ): After 5 seconds without taking damage, you regenerate 3. 5 % maximum health every second. Unique – Blessed : Incoming healing , shielding , health regeneration , and drain effects are increased by 30%",
     "apMultiplier": 0.0
   },
   {
@@ -1475,7 +1475,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Thorns ): When struck by a basic attack on-hit , deal 20 (+ 6% bonus armor) (+ 1% bonus health) magic damage to the attacker. Unique – Entwine : When struck by an enemy champion's basic attack, or dealing any damage to them, you inflict them with 50% Grievous Wounds for 3 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -1496,7 +1496,7 @@
       "mr": 45.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Stoneplate ): Gain a shield equal to 100 (+9% bonus health) decaying over 2.5 seconds (60 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1517,7 +1517,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Lightshield Strike ): Your next basic attack against a champion will critically strike for 160% damage and heal you equal to 125% base AD (+ 6% missing health) (6 (per target) second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1538,7 +1538,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Electroshock ): basic attacks grant 7 extra Energized stacks. Unique – Electrospark : Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum stacks, your next basic attack will consume them all to fire a chain of lightning to 4 / 5 / 6 / 7 (based on level) targets, dealing 60 bonus magic damage (increased to 90 bonus magic damage against minions and monsters) and applying on-hit effects to secondary bounce targets",
     "apMultiplier": 0.0
   },
   {
@@ -1559,7 +1559,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Gnaw ): Basic attacks against champions deal 15 (+ 20% AP) bonus magic damage",
     "apMultiplier": 0.0
   },
   {
@@ -1581,7 +1581,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Ever Rising Moon ): Hitting an enemy champion will inflict a stack for 1. 8 seconds, up to one per attack or cast per champion. Inflicting 2 stacks will consume them all to deal bonus physical damage equal to ( 6% / 3% ) target's maximum health and grant you a shield equal to ( 140 / 70 ) (+ ( 35% / 18% ) bonus AD) lasting 2 seconds (6 second cooldown). Hits include damaging basic attacks, abilities, item effects, and spells, as well as inflicting crowd control and damage over time effects",
     "apMultiplier": 0.0
   },
   {
@@ -1602,7 +1602,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Momentum ): Gain ( 30 / 20 ) movement speed out of combat",
     "apMultiplier": 0.0
   },
   {
@@ -1623,7 +1623,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Magnification ): Deal 0% – 10% (based on distance to target) increased basic damage . The distance is calculated from the edge of your current position to edge of the target's position at the time they are damaged. Unique – Arcane Aim : Scoring a takedown against an enemy champion within 3 seconds of damaging them grants you 100 bonus attack range for 8 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -1644,7 +1644,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Vile Decay ): Dealing magic damage to an enemy champion with abilities applies a stack of Vile Decay to them for 6 seconds, stacking up to 4 times and up to once per basic attack or ability per cast instance every 0. 3 seconds. Each stack inflicts 7. 5 % magic resistance reduction, up to 30% at 4 stacks",
     "apMultiplier": 0.0
   },
   {
@@ -1667,7 +1667,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants bonus attack damage equal to 1. 5 % maximum mana . Refunds 15% of mana spent . Unique – Mana Charge : Generates a charge every 3. 3 seconds, stacking up to 3 charges. Each basic attack on-hit or mana expenditure consumes a charge and grants +20 mana , stacking up to 700 mana . Transforms into Muramana at +700 mana",
     "apMultiplier": 0.0
   },
   {
@@ -1688,7 +1688,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Bring it Down ): Basic attacks on-hit grant a stack for 3 seconds, stacking up to 3 times upon which they are consumed to deal ( 150 – 210 / 120 – 168 ) (based on level) bonus physical damage on-hit , increased by 0% – 75% (based on target's missing health) , for up to ( 255 – 357 / 204 – 285. 6 ) (based on level) bonus physical damage",
     "apMultiplier": 0.0
   },
   {
@@ -1709,7 +1709,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Immolate ): While in combat, deal (+ 1. 5 % bonus health) magic damage per second to nearby enemies, increased to 130% against monsters , and 175% – 250% (based on level) against minions (325 range)",
     "apMultiplier": 0.0
   },
   {
@@ -1730,7 +1730,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants ability power equal to 2% maximum mana . Refunds 25% of mana spent . Unique – Lifeline : If you would take damage that would reduce you below 35% maximum health , you first gain a shield equal to (16% current mana) lasting 2 seconds, which consumes 15% current mana (70 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1751,7 +1751,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Lifeline ): If you take damage that would reduce you below 35% maximum health , you first gain a shield for ( 350 – 650 / 300 – 550 ) (based on level) lasting 3 seconds (70 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1772,7 +1772,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Awe ): Grants bonus ability power equal to 1% maximum mana . Refunds 25% of mana spent . Unique – Mana Charge : Generates a charge every 3. 3 seconds, up to 3 charges. Each mana expenditure consumes a charge and grants +14 mana , stacking up to 700 mana . Transforms into Seraph's Embrace at +700 mana",
     "apMultiplier": 0.0
   },
   {
@@ -1793,7 +1793,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Dissolve Removed. Limited to 1 anti-magic resist item. V6.3 - Re-added Available in AAA Aram): ",
     "apMultiplier": 0.0
   },
   {
@@ -1814,7 +1814,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Safeguard ): Grants a spell shield that blocks the next hostile ability. When the shield is broken, gain 40% incoming damage reduction for 1 second (40 second cooldown). Unique – Poise : While Safeguard is not on cooldown, gain 20 ability power . Your damaging active abilities against champions will reduce Safeguard's remaining cooldown by 4 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -1835,7 +1835,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Life from Death ): When a champion that you damaged within 3 seconds dies, a nova spread from their corpse that restores 100 (+ 20% AP) health to allies (60 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1856,7 +1856,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Sunder ): Dealing physical damage to an enemy champion inflicts 6% armor reduction for 6 seconds, refreshing on subsequent hits and stacking up to 5 times for 30% reduction . Unique – Chase : Basic attacks on-hit grant ( 20 / 10 ) bonus move speed for 2 seconds. You also gain ( 40 / 20 ) bonus move speed toward enemies with maximum stacks of Sunder",
     "apMultiplier": 0.0
   },
   {
@@ -1877,7 +1877,7 @@
       "mr": 45.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Anguish ): Every 4 seconds in champion combat, you sap nearby enemy champions, dealing magic damage equal to 3% of your bonus health and healing for 250% of the post-mitigation damage dealt",
     "apMultiplier": 0.0
   },
   {
@@ -1898,7 +1898,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Wrath ): Basic attacks deal 30 bonus magic damage on-hit . Unique – Seething Strike : Basic attacks grant 8% bonus attack speed for 3 seconds, stacking up to 32%. At maximum stacks, basic attacks on-attack also generate a Phantom stack for 6 seconds, stacking up to 3 times upon which they are consumed on-attack to trigger a Phantom Hit that applies on-hit effects to the target after a 0. 15 -second delay",
     "apMultiplier": 0.0
   },
   {
@@ -1919,7 +1919,7 @@
       "mr": 45.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Lifeline ): If you would take magic damage that would reduce you below 35% health , you first gain a shield that absorbs 220 – 530 (based on level) magic damage for 3 seconds. You also gain 10% omnivamp until the end of combat (70 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -1940,7 +1940,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Annul ): Grants a spell shield that blocks the next enemy ability",
     "apMultiplier": 0.0
   },
   {
@@ -1961,7 +1961,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Practice Makes Lethal ): Basic attacks on-attack grant ( 0. 4 % / 0. 2 % ) critical strike chance permanently, stacking up to ( 63 / 125 ) times (capped at 25% critical strike chance ). Unique – Flurry : Launching a basic attack against an enemy champion grants you 35% bonus attack speed for 6 seconds (25 second cooldown, reduced by 1 second on-hit and 2 seconds if the attack critically strikes )",
     "apMultiplier": 0.0
   },
   {
@@ -1982,7 +1982,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Hexcharged ): +20 ultimate haste . Unique – Overdrive : Upon casting your ultimate ability, enter Overdrive to gain 40% bonus attack speed and 20% bonus move speed for 8 seconds ( 30 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -2003,7 +2003,7 @@
       "mr": 0.0,
       "abilityHaste": 10
     },
-    "description": "",
+    "description": "ÚNICA (Nightstalker ): Your next basic attack against an enemy champion deals 60 – 160 (based on level) bonus physical damage and slows by 99% for 0. 35 seconds (10 second cooldown). Scoring a champion takedown will reset the cooldown",
     "apMultiplier": 0.0
   },
   {
@@ -2024,7 +2024,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Spelldance ): Dealing magic or true damage to champions grants 30 bonus move speed for 4 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2045,7 +2045,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Death and Taxes ): When you deal damage that would reduce a champion below 5% of their maximum health , you execute them. Champion kills grant you an additional 25 and permanently increase the execution threshold by 0.1%",
     "apMultiplier": 0.0
   },
   {
@@ -2066,7 +2066,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Bolt ): Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum Energy stacks, your next basic attack will consume them all to deal 100 bonus magic damage and grant you 35% bonus move speed for 1. 5 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2087,7 +2087,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Overdrive ): +5% move speed . Unique – Power Blitz : Your movement and basic attacks will generate stacks of Energy , stacking up to 100. At maximum stacks, your next basic attack will consume them all to activate all Energized effects. Energy stacks charge 25% faster. Energized attacks gain ( 50 / 100 ) bonus attack range, deal 40 – 100 (based on level) bonus magic damage , and grant 60 bonus move speed for 0. 75 seconds. The damage is affected by critical strike modifiers, and will bounce to the nearest enemy within 500 range, repeating up to 4 other targets. Power Blitz deals 150% – 180% (based on level) damage against minions",
     "apMultiplier": 0.0
   },
   {
@@ -2108,7 +2108,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Sepsis ): Dealing physical damage to enemy champions inflicts 50% Grievous Wounds for 3 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2129,7 +2129,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): Using an ability causes your next attack to deal 135% base AD (+ 0 – 80 based on critical strike chance) bonus physical damage and restores mana equal to 「 50% of that amount 」 「 67. 5 % base AD (+ 0 – 25 based on critical strike chance) 」 (1.5 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -2150,7 +2150,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Shadow ): Basic attack deal 30 bonus magic damage on-hit . Unique – Juxtaposition : Basic attacks on-hit against champions alternate between Light and Dark hits, each granting a bonus for 5 seconds that stacks up to 3 times. Light hits grant 5 – 8 (based on level) bonus armor and bonus magic resist while Dark hits grant 10% armor penetration and magic penetration , for a total of 15 – 24 (based on level) bonus resistances and 30% penetration at maximum stacks of each",
     "apMultiplier": 0.0
   },
   {
@@ -2171,7 +2171,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Torment ): Ability damage and empowered attacks inflict a burn dealing magic damage equal to 2% of target's maximum health over 3 seconds. Unique – Madness : Deal 2% more damage for each second in combat against enemy champions, capped at 6% after 3 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2192,7 +2192,7 @@
       "mr": 40.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Annul ): Grants a spell shield that blocks the next enemy champion ability (30 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -2213,7 +2213,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Void Corruption ): For each second in combat with champions, deal 2% increased damage, stacking up to 4 times for a total of 8% increased damage. At maximum stacks, gain ( 10% / 6% ) omnivamp . Unique – Void Infusion : Gain ability power equal to 2% bonus Health",
     "apMultiplier": 0.0
   },
   {
@@ -2234,7 +2234,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Thirsting Slash ): Deal 175% base AD physical damage to nearby enemies, healing for 20% AD (+ 10% missing health) for each champion hit (12 second cooldown; 400 range). Passive Unique – Goredrink : +8% omnivamp",
     "apMultiplier": 0.0
   },
   {
@@ -2257,7 +2257,7 @@
       "mr": 30.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Quicksilver ): Cleanse all crowd control (except Airborne ) effects, and gain Cc-immunity for 0. 25 seconds (60 second cooldown). Passive Unique – Perseverance : After Quicksilver ends, gain 30% Tenacity and 30% slow resist for 1. 5 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2279,7 +2279,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Ruined Strikes ): Basic attacks deal bonus physical damage on-hit equal to ( 8% / 6% ) target's current health , with a minimum of 15 against all units, and a maximum of 100 against monsters . Unique – Drain : Hitting a champion with 3 basic attacks or abilities within 2 seconds slows the target by 30% for 1.5 seconds (30 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -2300,7 +2300,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Cloudburst ): Dash in the target direction (325-range), firing three missiles to the most wounded enemy, prioritizing enemy champions (600-range) (60 second cooldown). Each missile deals 13 – 42 (based on level) (+ 35% bonus AD) physical damage , for a total of 40 – 120 (based on level) (+ 35% bonus AD)",
     "apMultiplier": 0.0
   },
   {
@@ -2321,7 +2321,7 @@
       "mr": 0.0,
       "abilityHaste": 30
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to 100% base AD (+ 25% bonus armor) , and the same damage to surrounding enemies within 180 range. It also creates a 180 (+ 55% bonus armor) radius frost field under them for 2 seconds, which slows enemies within by 30% (1. 5 (post effect) second cooldown). The damage is reduced by 50% against structures",
     "apMultiplier": 0.0
   },
   {
@@ -2342,7 +2342,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Dragonforce ): +20 basic ability haste . Unique – Focused Will : Dealing damage against enemy champions or monsters will increase your ability and passive damage by 3% for 6 seconds, stacking up to 12%",
     "apMultiplier": 0.0
   },
   {
@@ -2363,7 +2363,7 @@
       "mr": 0.0,
       "abilityHaste": 20
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): After using an ability , your next basic attack within 10 seconds deals 75% base AD (+ 10% AP) bonus magic damage and heals you for 10% AP (+ 3% bonus health) on-hit, and applies on-hit effects to the target again after a 0. 2 -second delay, starts after using the empowered attack) (1. 5 (post-effect) second cooldown). The damage is reduced to 50% against structures",
     "apMultiplier": 0.0
   },
   {
@@ -2384,7 +2384,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Inevitable Demise ): Abilities and empowered attacks will critically strike for 20% bonus damage against enemies below 40% health",
     "apMultiplier": 0.0
   },
   {
@@ -2405,7 +2405,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Icy ): Your ability damage and empowered attacks slow affected units below 60% of your maximum health by 30% for 1 second",
     "apMultiplier": 0.0
   },
   {
@@ -2426,7 +2426,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Breaking Shockwave ): Dash in the target direction (200-range), dealing 100% AD physical damage and slowing nearby enemies by 40% for 3 seconds (25 second cooldown; 400 range). Passive Unique – Stride : Gain 20 bonus movement speed for 2 seconds when you deal physical damage",
     "apMultiplier": 0.0
   },
   {
@@ -2447,7 +2447,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Skipper ): Basic attacks against a certain target will generate a stack up to 4 times, upon which they are all consumed to deal bonus physical damage , reduced to 40% on ranged users. Champions or epic monsters : 160% base AD (+ 5% maximum health) . Turrets : 240% base AD (+ 9% maximum health) . Unique – Boarding Party : Nearby allied siege and super minions gain 20 – 130 (based on level) AR and 10 – 120 (based on level) MR , reduced to 「 25% of that amount 」 「 20 – 130 (based on level) AR and 10 – 120 (based on level) MR 」 on ranged users",
     "apMultiplier": 0.0
   },
   {
@@ -2468,7 +2468,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Tyranny ): Gain bonus attack damage equal to 2. 5 % bonus health . Unique – Retribution : Gain bonus attack damage equal to 0% – 9% (based on missing health) of your total AD from other sources",
     "apMultiplier": 0.0
   },
   {
@@ -2489,7 +2489,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Heavy Handed ): Gain bonus attack damage equal to 50% base AD . Unique – Lifeline : If you would take damage that would reduce you below 35% maximum health , you first gain a shield equal to 75% bonus health decaying over 5 seconds (70 second cooldown). Unique – Sterak's Fury : Triggering Lifeline will increase size and empowers you for 8 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2510,7 +2510,7 @@
       "mr": 50.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Endurance ): Gain a stack of endurance for each second in combat with enemy champions, stacking up to 5 times. At maximum stacks, you gain 20% size , 20% tenacity , and 30% bonus armor and magic resist until the end of combat",
     "apMultiplier": 0.0
   },
   {
@@ -2531,7 +2531,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Cleave ): Your next basic attack on-hit will deal bonus physical damage equal to 25 (+ 3% bonus health) , and 80 (+ 10% bonus health) physical damage to other enemies in a 550-range cone in the direction of the primary target. Ranged users deal 75% damage (1. 75 second cooldown)",
     "apMultiplier": 0.0
   },
   {
@@ -2552,7 +2552,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Conversion ): Gain ability power equal to 3. 5 % bonus health , up to 400 . Unique – Projection : When you have at least 950 bonus health , gain bonus armor equal to 20% AP , and bonus magic resist equal to 10% AP , stacking up to 80 AR and 40 MR",
     "apMultiplier": 0.0
   },
   {
@@ -2573,7 +2573,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Ichorshield ): Convert excess healing from your lifesteal to a shield that absorbs up to 165 – 345 (based on level) damage",
     "apMultiplier": 0.0
   },
   {
@@ -2595,7 +2595,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Resurrect ): Upon taking lethal damage, you enter resurrection for 4 seconds, undergoing stasis (180 second cooldown). Afterwards, you heal for 50% base health and restore 100% maximum mana",
     "apMultiplier": 0.0
   },
   {
@@ -2616,7 +2616,7 @@
       "mr": 0.0,
       "abilityHaste": 25
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to ( 10% / 7% ) target's maximum health , with a minimum damage equal to 125% base AD and a maximum damage against monsters equal to 225% base AD (1. 5 (post-effect) second cooldown). Against champions , you also heal for ( 6% / 2. 5 % ) target's maximum health , with a minimum heal equal to ( 90% / 50% ) base AD . The damage is reduced by 50% against structures",
     "apMultiplier": 0.0
   },
   {
@@ -2637,7 +2637,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Cauterize ): ( 30% / 12% ) of physical and magic damage taken from champions is instead dealt as true damage over 3 seconds, dealing a portion of the stored damage every second. Unique – Defy : Champion takedowns remove Cauterize's remaining stored damage and heal you for 90% bonus AD over 2 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2658,7 +2658,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Giant Slayer ): Deal 0% – 12% (based on target's bonus health) increased damage against enemy champions",
     "apMultiplier": 0.0
   },
   {
@@ -2680,7 +2680,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Stasis ): Enter stasis for 2. 5 seconds (90 second cooldown). Stasis: The target becomes invulnerable and untargetable while losing control of their movement, attacks, abilities, items, and spells",
     "apMultiplier": 0.0
   },
   {
@@ -2701,7 +2701,7 @@
       "mr": 0.0,
       "abilityHaste": 15
     },
-    "description": "",
+    "description": "ÚNICA (Spellblade ): After using an ability, your next basic attack within 10 seconds deals bonus physical damage on-hit equal to 200% base AD (1. 5 (post-effect) second cooldown). The damage is reduced to 50% against structures. Unique – Valor : Basic attacks on-hit grant ( 20 / 10 ) bonus move speed for 2 seconds",
     "apMultiplier": 0.0
   },
   {
@@ -2722,7 +2722,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Infinity ): +30% critical strike damage",
     "apMultiplier": 0.0
   },
   {
@@ -2743,7 +2743,7 @@
       "mr": 0.0,
       "abilityHaste": 0
     },
-    "description": "",
+    "description": "ÚNICA (Overkill ): Increases ability power by 30%",
     "apMultiplier": 0.3
   }
 ]
