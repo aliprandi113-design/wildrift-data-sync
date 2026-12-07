@@ -237,61 +237,66 @@ CATEGORY_MAP = {
 def normalize_id(name: str) -> str:
     return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 
-def translate_to_spanish(text: str) -> str:
-    if not text.strip():
-        return ""
-    try:
-        time.sleep(0.25)
-        translated = translator.translate(text)
-        replacements = {
-            "Poder de habilidad": "Poder de Habilidad",
-            "Daño de ataque": "Daño de Ataque",
-            "Resistencia mágica": "Resistencia Mágica",
-            "Velocidad de ataque": "Velocidad de Ataque",
-            "Velocidad de movimiento": "Velocidad de Movimiento",
-            "Aceleración de habilidad": "Aceleración de Habilidad",
-            "Pasivo": "Pasiva",
-            "Activo": "Activa",
-            "Único": "ÚNICA",
-            "Única": "ÚNICA",
-        }
-        for k, v in replacements.items():
-            translated = translated.replace(k, v)
-        return translated
-    except Exception:
-        return text
+def translate_stat_line(stat_en: str) -> str:
+    s = re.sub(r"\s+", " ", stat_en).strip()
+    replacements = [
+        (r"attack damage", "Daño de Ataque"),
+        (r"ability power", "Poder de Habilidad"),
+        (r"ability haste", "Aceleración de Habilidad"),
+        (r"attack speed", "Velocidad de Ataque"),
+        (r"critical strike chance", "Probabilidad de Crítico"),
+        (r"critical strike damage", "Daño Crítico"),
+        (r"life steal", "Robo de Vida"),
+        (r"physical vamp", "Vampirismo Físico"),
+        (r"omnivamp", "Omnivampirismo"),
+        (r"armor penetration", "Penetración de Armadura"),
+        (r"magic penetration", "Penetración Mágica"),
+        (r"magic resistance|magic resist", "Resistencia Mágica"),
+        (r"armor", "Armadura"),
+        (r"max health|health", "Vida Máxima"),
+        (r"max mana|mana", "Maná Máximo"),
+        (r"movement speed|move speed", "Velocidad de Movimiento"),
+        (r"heal and shield power", "Poder de Curación y Escudos"),
+        (r"tenacity", "Tenacidad"),
+        (r"base health regeneration", "Regeneración de Vida Base"),
+        (r"base mana regeneration", "Regeneración de Maná Base"),
+    ]
+    for pat, es in replacements:
+        s = re.sub(pat, es, s, flags=re.IGNORECASE)
+    return s
 
 def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
-    """Extrae estadísticas y busca efectos en infobox y cuerpo sin descartar ninguno."""
     stats_lines = []
     effect_lines = []
 
     if infobox:
-        sections = infobox.find_all(
-            ["section", "div"],
-            class_=re.compile(r"pi-item|infobox-section")
-        )
-        for sec in sections:
-            header_el = sec.find(
-                ["h2", "h3", "div"],
-                class_=re.compile(r"pi-header|infobox-header")
-            )
-            h_text = header_el.get_text(" ", strip=True).lower() if header_el else ""
-            values = sec.find_all(
-                ["div", "td"],
-                class_=re.compile(r"pi-data-value|infobox-data-value")
-            )
-            rows = [
-                re.sub(r"\s+", " ", value.get_text(" ", strip=True)).strip()
-                for value in values
-                if value.get_text(strip=True)
+        headers = infobox.find_all("div", class_="infobox-header")
+        for h in headers:
+            h_text = h.get_text(" ", strip=True).lower()
+            sec = h.find_next_sibling("div", class_="infobox-section")
+            if not sec:
+                continue
+            vals = [
+                re.sub(r"\s+", " ", v.get_text(" ", strip=True)).strip()
+                for v in sec.find_all("div", class_="infobox-data-value")
+                if v.get_text(strip=True)
             ]
             if "stat" in h_text:
-                stats_lines.extend(rows)
-            elif any(key in h_text for key in ("passive", "active", "aura", "effect")):
-                effect_lines.extend(rows)
+                stats_lines.extend(vals)
+            elif any(k in h_text for k in ("passive", "active", "aura", "effect")):
+                effect_lines.extend(vals)
 
-    stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
+    stats_blob = " | ".join(stats_lines) if stats_lines else fallback_text
+    raw_desc = " ".join(effect_lines).strip()
+
+    # Normaliza encabezados antes de traducir
+    raw_desc = re.sub(r"(?:Passive|Active)\s+Unique\s*[–—-]\s*([^:]+):", r"Unique (\1):", raw_desc, flags=re.IGNORECASE)
+    raw_desc = re.sub(r"Unique\s+(?:Passive|Active)\s*[–—-]\s*([^:]+):", r"Unique (\1):", raw_desc, flags=re.IGNORECASE)
+    raw_desc = re.sub(r"Unique\s*[–—-]\s*([^:]+):", r"Unique (\1):", raw_desc, flags=re.IGNORECASE)
+
+    desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
+    desc_es = re.sub(r"\bUnique\s*\(", "ÚNICA (", desc_es, flags=re.IGNORECASE)
+    return stats_lines, stats_blob, desc_es
 
     def extract_effect(text: str) -> str:
         text = re.sub(r"\s+", " ", text or "").strip()
@@ -410,7 +415,7 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
             if icon_url.startswith("/"):
                 icon_url = WIKI_BASE + icon_url
             icon_url = re.sub(r"/\d+px-", "/80px-", icon_url)
-    stats_blob, description_es = extract_from_infobox(soup, infobox, infobox_text)
+        stats_lines, stats_blob, description_es = extract_from_infobox(soup, infobox, infobox_text)
     def find_stat(patterns):
         for pat in patterns:
             m = re.search(pat, stats_blob, re.IGNORECASE)
@@ -425,6 +430,10 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
         "mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
         "abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
     }
+    # Filtramos los stats que ya tienen su propia línea de color en la app
+    base_stat_regex = re.compile(r"^\+\d+\s*(?:max\s*)?(?:health|hp|attack damage|ad|ability power|ap|armor|magic resist(?:ance)?|ability haste)$", re.I)
+    extra_stats = [translate_stat_line(s) for s in stats_lines if not base_stat_regex.match(s)]
+
     is_boot = slug in BOOTS_SLUGS
     cats = infer_categories(item_id, is_boot, stats)
     tier = infer_tier(item_id, is_boot, cost)
@@ -438,6 +447,7 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
         "cost": cost,
         "iconId": icon_url,
         "stats": stats,
+        "extraStats": extra_stats,
         "description": description_es,
         "apMultiplier": ap_mult
     }
