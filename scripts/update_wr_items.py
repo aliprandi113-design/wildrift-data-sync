@@ -12,143 +12,150 @@ from playwright.sync_api import sync_playwright
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE = f"https://{WIKI_HOST}"
-WIKI_ITEMS_URL = f"https://{WIKI_HOST}/en-us/WR:Item"
 DDRAGON_HOST = ".".join(["ddragon", "leagueoflegends", "com"])
 
 translator = GoogleTranslator(source="en", target="es")
 
-SPANISH_NAMES = {
-...."boots_of_speed": "Botas de Velocidad",
-...."seekers_armguard": "Guardabrazo del Buscador",
-...."quicksilver_sash": "Fajín Mercurial",
-...."stridebreaker": "Rompeavances",
-...."goredrinker": "Bebedor de Sangre",
-...."mercurial_scimitar": "Cimitarra Mercurial",
-...."chempunk_chainsword": "Espada Sierra Quimopunk",
-...."manamune": "Manamune",
-...."muramana": "Muramana",
-...."eclipse": "Eclipse",
-...."sundered_sky": "Cielo Desgarrado",
-...."experimental_hexplate": "Hexoplaca Experimental",
-...."maw_of_malmortius": "Fauces de Malmortius",
-...."black_cleaver": "Cuchilla Oscura",
-...."wits_end": "Final del Ingenio",
-...."blade_of_the_ruined_king": "Espada del Rey Arruinado",
-...."dusk_and_dawn": "Ocaso y Alba",
-...."spear_of_shojin": "Lanza de Shojin",
-...."hullbreaker": "Rompecascos",
-...."deaths_dance": "Danza de la Muerte",
-...."guardian_angel": "Ángel Guardián",
-...."steraks_gage": "Guantelete de Sterak",
-...."titanic_hydra": "Hidra Titánica",
-...."divine_sunderer": "Cercenador Divino",
-...."overlords_bloodmail": "Cota de Sangre del Señor Supremo",
-...."trinity_force": "Fuerza de la Trinidad",
-...."youmuus_ghostblade": "Filo Fantasma de Youmuu",
-...."duskblade_of_draktharr": "Hoja Crepuscular de Draktharr",
-...."edge_of_night": "Filo de la Noche",
-...."serpents_fang": "Colmillo de Serpiente",
-...."seryldas_grudge": "Rencor de Serylda",
-...."the_collector": "La Recaudadora",
-...."oceanids_trident": "Tridente de Oceánide",
-...."infinity_edge": "Filo del Infinito",
-...."bloodthirster": "Sanguinaria",
-...."magnetic_blaster": "Proyector Magnético",
-...."mortal_reminder": "Recordatorio Mortal",
-...."terminus": "Terminus",
-...."essence_reaver": "Segadora de Esencia",
-...."navori_quickblades": "Cuchillas Rápidas de Navori",
-...."phantom_dancer": "Bailarín Espectral",
-...."runaans_hurricane": "Huracán de Runaan",
-...."immortal_shieldbow": "Arcoescudo Inmortal",
-...."rapid_firecannon": "Cañón de Fuego Rápido",
-...."statikk_shiv": "Daga de Statikk",
-...."stormrazor": "Navaja de Asalto",
-...."guinsoos_rageblade": "Espadafuria de Guinsoo",
-...."lord_dominiks_regards": "Recuerdos de Lord Dominik",
-...."yun_tal_wildarrows": "Flechas Salvajes de Yun Tal",
-...."fiendhunter_bolts": "Virotes Cazademonios",
-...."galeforce": "Fuerza del Viento",
-...."kraken_slayer": "Matakrakens",
-...."hexoptics_c44": "Hexóptica C44",
-...."rabadons_deathcap": "Sombrero Mortífero de Rabadon",
-...."infinity_orb": "Orbe del Infinito",
-...."riftmaker": "Agrietador",
-...."crown_of_the_shattered_queen": "Corona de la Reina Fragmentada",
-...."psychic_projector": "Proyector Psíquico",
-...."liandrys_torment": "Tormento de Liandry",
-...."ludens_echo": "Eco de Luden",
-...."morellonomicon": "Morellonomicón",
-...."lich_bane": "Perdición del Liche",
-...."nashors_tooth": "Diente de Nashor",
-...."cosmic_drive": "Impulso Cósmico",
-...."horizon_focus": "Enfoque al Horizonte",
-...."rylais_crystal_scepter": "Cetro de Cristal de Rylai",
-...."rod_of_ages": "Vara de las Edades",
-...."archangels_staff": "Báculo del Arcángel",
-...."seraphs_embrace": "Abrazo del Serafín",
-...."banshees_veil": "Velo de la Banshee",
-...."void_staff": "Báculo del Vacío",
-...."cryptbloom": "Criptoflora",
-...."malignance": "Malignidad",
-...."blackfire_torch": "Antorcha de Fuego Negro",
-...."stormsurge": "Sobrecarga Tormentosa",
-...."bloodletters_curse": "Maldición del Hemomante",
-...."zhonyas_hourglass": "Reloj de Arena de Zhonya",
-...."hextech_rocketbelt": "Protocinturón Hextech",
-...."heartsteel": "Corazón de Acero",
-...."amaranths_twinguard": "Guardia Gemela de Amaranto",
-...."sunfire_aegis": "Égida de Fuego Solar",
-...."thornmail": "Cota de Espinas",
-...."force_of_nature": "Fuerza de la Naturaleza",
-...."frozen_heart": "Corazón de Hielo",
-...."dead_mans_plate": "Coraza del Muerto",
-...."randuins_omen": "Presagio de Randuin",
-...."spirit_visage": "Apariencia Espiritual",
-...."warmogs_armor": "Armadura de Warmog",
-...."iceborn_gauntlet": "Guantelete de Hijo del Hielo",
-...."abyssal_mask": "Máscara Abisal",
-...."dawnshroud": "Manto del Ocaso",
-...."mantle_of_the_twelfth_hour": "Manto de la Duodécima Hora",
-...."kaenic_rookern": "Rookern Kaénico",
-...."hollow_radiance": "Resplandor Vacío",
-...."unending_despair": "Desesperación Eterna",
-...."radiant_virtue": "Virtud Radiante",
-...."fimbulwinter": "Fimbulwinter",
-...."winters_approach": "Llegada del Invierno",
-...."gargoyle_stoneplate": "Armadura Pétrea",
-...."harmonic_echo": "Eco Armónico",
-...."ardent_censer": "Pebetero Ardiente",
-...."staff_of_flowing_waters": "Báculo de Aguas Fluidas",
-...."protectors_vow": "Promesa del Protector",
-...."zekes_convergence": "Convergencia de Zeke",
-...."imperial_mandate": "Mandato Imperial",
-...."yordle_trap": "Trampa Yordle",
-...."ixtali_seedjar": "Semillero de Ixtal",
-...."redemption": "Redención",
-...."mikaels_blessing": "Bendición de Mikael",
-...."echoes_of_helia": "Ecos de Helia",
-...."shurelyas_battlesong": "Canto de Guerra de Shurelya",
-...."knights_vow": "Promesa del Caballero",
-...."diadem_of_songs": "Diadema de Canciones",
-...."whispering_circlet": "Diadema Susurrante",
-...."black_mist_scythe": "Guadaña de Niebla Negra",
-...."bulwark_of_the_mountain": "Baluarte de la Montaña",
-...."locket_of_the_iron_solari": "Relicario de los Solari de Hierro",
-...."boots_of_mana": "Botas de Maná",
-...."boots_of_dynamism": "Botas de Dinamismo",
-...."plated_steelcaps": "Punteras de Acero Revestidas",
-...."armored_advance": "Avance Blindado",
-...."mercurys_treads": "Botas de Mercurio",
-...."chainlaced_crushers": "Aplastadores Encadenados",
-...."berserkers_greaves": "Grebas de Berserker",
-...."gunmetal_greaves": "Grebas de Acero Oscuro",
-...."ionian_boots_of_lucidity": "Botas Jonias de la Lucidez",
-...."crimson_lucidity": "Lucidez Carmesí",
-...."gluttonous_greaves": "Grebas Glotonas",
-...."spellslingers_shoes": "Zapatos de Hechicero",
-...."immortal_treads": "Botas Inmortales",
-...."armorcrusher_boots": "Botas Rompearmaduras"
+# (Slug en la Wiki, Nombre en Español)
+ITEMS_CATALOG = [
+....("Boots_of_Speed", "Botas de Velocidad"),
+....("Seeker's_Armguard", "Guardabrazo del Buscador"),
+....("Quicksilver_Sash", "Fajín Mercurial"),
+....("Stridebreaker", "Rompeavances"),
+....("Goredrinker", "Bebedor de Sangre"),
+....("Mercurial_Scimitar", "Cimitarra Mercurial"),
+....("Chempunk_Chainsword", "Espada Sierra Quimopunk"),
+....("Manamune", "Manamune"),
+....("Muramana", "Muramana"),
+....("Eclipse", "Eclipse"),
+....("Sundered_Sky", "Cielo Desgarrado"),
+....("Experimental_Hexplate", "Hexoplaca Experimental"),
+....("Maw_of_Malmortius", "Fauces de Malmortius"),
+....("Black_Cleaver", "Cuchilla Oscura"),
+....("Wit's_End", "Final del Ingenio"),
+....("Blade_of_the_Ruined_King", "Espada del Rey Arruinado"),
+....("Dusk_and_Dawn", "Ocaso y Alba"),
+....("Spear_of_Shojin", "Lanza de Shojin"),
+....("Hullbreaker", "Rompecascos"),
+....("Death's_Dance", "Danza de la Muerte"),
+....("Guardian_Angel", "Ángel Guardián"),
+....("Sterak's_Gage", "Guantelete de Sterak"),
+....("Titanic_Hydra", "Hidra Titánica"),
+....("Divine_Sunderer", "Cercenador Divino"),
+....("Overlord's_Bloodmail", "Cota de Sangre del Señor Supremo"),
+....("Trinity_Force", "Fuerza de la Trinidad"),
+....("Youmuu's_Ghostblade", "Filo Fantasma de Youmuu"),
+....("Duskblade_of_Draktharr", "Hoja Crepuscular de Draktharr"),
+....("Edge_of_Night", "Filo de la Noche"),
+....("Serpent's_Fang", "Colmillo de Serpiente"),
+....("Serylda's_Grudge", "Rencor de Serylda"),
+....("The_Collector", "La Recaudadora"),
+....("Oceanid's_Trident", "Tridente de Oceánide"),
+....("Infinity_Edge", "Filo del Infinito"),
+....("Bloodthirster", "Sanguinaria"),
+....("Magnetic_Blaster", "Proyector Magnético"),
+....("Mortal_Reminder", "Recordatorio Mortal"),
+....("Terminus", "Terminus"),
+....("Essence_Reaver", "Segadora de Esencia"),
+....("Navori_Quickblades", "Cuchillas Rápidas de Navori"),
+....("Phantom_Dancer", "Bailarín Espectral"),
+....("Runaan's_Hurricane", "Huracán de Runaan"),
+....("Immortal_Shieldbow", "Arcoescudo Inmortal"),
+....("Rapid_Firecannon", "Cañón de Fuego Rápido"),
+....("Statikk_Shiv", "Daga de Statikk"),
+....("Stormrazor", "Navaja de Asalto"),
+....("Guinsoo's_Rageblade", "Espadafuria de Guinsoo"),
+....("Lord_Dominik's_Regards", "Recuerdos de Lord Dominik"),
+....("Yun_Tal_Wildarrows", "Flechas Salvajes de Yun Tal"),
+....("Fiendhunter_Bolts", "Virotes Cazademonios"),
+....("Galeforce", "Fuerza del Viento"),
+....("Kraken_Slayer", "Matakrakens"),
+....("Hexoptics_C44", "Hexóptica C44"),
+....("Rabadon's_Deathcap", "Sombrero Mortífero de Rabadon"),
+....("Infinity_Orb", "Orbe del Infinito"),
+....("Riftmaker", "Agrietador"),
+....("Crown_of_the_Shattered_Queen", "Corona de la Reina Fragmentada"),
+....("Psychic_Projector", "Proyector Psíquico"),
+....("Liandry's_Torment", "Tormento de Liandry"),
+....("Luden's_Echo", "Eco de Luden"),
+....("Morellonomicon", "Morellonomicón"),
+....("Lich_Bane", "Perdición del Liche"),
+....("Nashor's_Tooth", "Diente de Nashor"),
+....("Cosmic_Drive", "Impulso Cósmico"),
+....("Horizon_Focus", "Enfoque al Horizonte"),
+....("Rylai's_Crystal_Scepter", "Cetro de Cristal de Rylai"),
+....("Rod_of_Ages", "Vara de las Edades"),
+....("Archangel's_Staff", "Báculo del Arcángel"),
+....("Seraph's_Embrace", "Abrazo del Serafín"),
+....("Banshee's_Veil", "Velo de la Banshee"),
+....("Void_Staff", "Báculo del Vacío"),
+....("Cryptbloom", "Criptoflora"),
+....("Malignance", "Malignidad"),
+....("Blackfire_Torch", "Antorcha de Fuego Negro"),
+....("Stormsurge", "Sobrecarga Tormentosa"),
+....("Bloodletter's_Curse", "Maldición del Hemomante"),
+....("Zhonya's_Hourglass", "Reloj de Arena de Zhonya"),
+....("Hextech_Rocketbelt", "Protocinturón Hextech"),
+....("Heartsteel", "Corazón de Acero"),
+....("Amaranth's_Twinguard", "Guardia Gemela de Amaranto"),
+....("Sunfire_Aegis", "Égida de Fuego Solar"),
+....("Thornmail", "Cota de Espinas"),
+....("Force_of_Nature", "Fuerza de la Naturaleza"),
+....("Frozen_Heart", "Corazón de Hielo"),
+....("Dead_Man's_Plate", "Coraza del Muerto"),
+....("Randuin's_Omen", "Presagio de Randuin"),
+....("Spirit_Visage", "Apariencia Espiritual"),
+....("Warmog's_Armor", "Armadura de Warmog"),
+....("Iceborn_Gauntlet", "Guantelete de Hijo del Hielo"),
+....("Abyssal_Mask", "Máscara Abisal"),
+....("Dawnshroud", "Manto del Ocaso"),
+....("Mantle_of_the_Twelfth_Hour", "Manto de la Duodécima Hora"),
+....("Kaenic_Rookern", "Rookern Kaénico"),
+....("Hollow_Radiance", "Resplandor Vacío"),
+....("Unending_Despair", "Desesperación Eterna"),
+....("Radiant_Virtue", "Virtud Radiante"),
+....("Fimbulwinter", "Fimbulwinter"),
+....("Winter's_Approach", "Llegada del Invierno"),
+....("Gargoyle_Stoneplate", "Armadura Pétrea"),
+....("Harmonic_Echo", "Eco Armónico"),
+....("Ardent_Censer", "Pebetero Ardiente"),
+....("Staff_of_Flowing_Waters", "Báculo de Aguas Fluidas"),
+....("Protector's_Vow", "Promesa del Protector"),
+....("Zeke's_Convergence", "Convergencia de Zeke"),
+....("Imperial_Mandate", "Mandato Imperial"),
+....("Yordle_Trap", "Trampa Yordle"),
+....("Ixtali_Seedjar", "Semillero de Ixtal"),
+....("Redemption", "Redención"),
+....("Mikael's_Blessing", "Bendición de Mikael"),
+....("Echoes_of_Helia", "Ecos de Helia"),
+....("Shurelya's_Battlesong", "Canto de Guerra de Shurelya"),
+....("Knight's_Vow", "Promesa del Caballero"),
+....("Diadem_of_Songs", "Diadema de Canciones"),
+....("Whispering_Circlet", "Diadema Susurrante"),
+....("Black_Mist_Scythe", "Guadaña de Niebla Negra"),
+....("Bulwark_of_the_Mountain", "Baluarte de la Montaña"),
+....("Locket_of_the_Iron_Solari", "Relicario de los Solari de Hierro"),
+....("Boots_of_Mana", "Botas de Maná"),
+....("Boots_of_Dynamism", "Botas de Dinamismo"),
+....("Plated_Steelcaps", "Punteras de Acero Revestidas"),
+....("Armored_Advance", "Avance Blindado"),
+....("Mercury's_Treads", "Botas de Mercurio"),
+....("Chainlaced_Crushers", "Aplastadores Encadenados"),
+....("Berserker's_Greaves", "Grebas de Berserker"),
+....("Gunmetal_Greaves", "Grebas de Acero Oscuro"),
+....("Ionian_Boots_of_Lucidity", "Botas Jonias de la Lucidez"),
+....("Crimson_Lucidity", "Lucidez Carmesí"),
+....("Gluttonous_Greaves", "Grebas Glotonas"),
+....("Spellslinger's_Shoes", "Zapatos de Hechicero"),
+....("Immortal_Treads", "Botas Inmortales"),
+....("Armorcrusher_Boots", "Botas Rompearmaduras")
+]
+
+BOOTS_SLUGS = {
+...."Boots_of_Speed", "Boots_of_Mana", "Boots_of_Dynamism", "Plated_Steelcaps",
+...."Armored_Advance", "Mercury's_Treads", "Chainlaced_Crushers", "Berserker's_Greaves",
+...."Gunmetal_Greaves", "Ionian_Boots_of_Lucidity", "Crimson_Lucidity",
+...."Gluttonous_Greaves", "Spellslinger's_Shoes", "Immortal_Treads", "Armorcrusher_Boots"
 }
 
 ACTIVE_IDS = {
@@ -230,29 +237,13 @@ CATEGORY_MAP = {
 ........"black_mist_scythe", "bulwark_of_the_mountain"
 ....],
 }
-
 def normalize_id(name: str) -> str:
-....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
-
-def load_ddragon_es_names() -> dict:
-....mapping = {}
-....try:
-........ver_list = requests.get(f"https://{DDRAGON_HOST}/api/versions.json", timeout=10).json()
-........ver = next(iter(ver_list))
-........en_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/en_US/item.json", timeout=10).json()["data"]
-........es_data = requests.get(f"https://{DDRAGON_HOST}/cdn/{ver}/data/es_MX/item.json", timeout=10).json()["data"]
-........for k, v in en_data.items():
-............norm = normalize_id(v.get("name", ""))
-............if norm and k in es_data:
-................mapping[norm] = es_data[k].get("name", "")
-....except Exception:
-........pass
-....return mapping
+....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "").replace("-", ""))
 def translate_to_spanish(text: str) -> str:
 ....if not text.strip():
 ........return ""
 ....try:
-........time.sleep(0.3)
+........time.sleep(0.25)
 ........translated = translator.translate(text)
 ........replacements = {
 ............"Poder de habilidad": "Poder de Habilidad",
@@ -271,7 +262,7 @@ def translate_to_spanish(text: str) -> str:
 ........return translated
 ....except Exception:
 ........return text
-def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
+def extract_from_infobox(infobox, fallback_text: str) -> tuple:
 ....stats_lines = list()
 ....effect_lines = list()
 ....if infobox:
@@ -290,17 +281,15 @@ def extract_from_infobox_dom(infobox, fallback_text: str) -> tuple:
 ....stats_blob = " ".join(stats_lines) if stats_lines else fallback_text
 ....raw_desc = "\n\n".join(effect_lines)
 ....if not raw_desc:
-........cleaned_fb = re.sub(r"^.*?\bStats\b\s*(?:[+\-]\d+(?:\.\d+)?%?\s*[A-Za-z\s]+)+", "", fallback_text, flags=re.IGNORECASE)
-........m = re.search(r"((?:Unique\s*[–-]\s*)?(?:Passive|Active)\s*(?:[–-]\s*[^:]{1,40})?:\s*.*)", cleaned_fb, re.IGNORECASE)
+........before_footer = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", fallback_text, maxsplit=1, flags=re.IGNORECASE)[0]
+........m = re.search(r"((?:Passive|Active|Unique)\s*(?:Unique)?\s*(?:[–-]\s*[^:]{1,40})?:\s*.)", before_footer, re.IGNORECASE)
 ........if m:
-............raw_desc = re.split(r"\b(?:Limitations|Recipe|Builds into|Cost|Sell|Availability|Menu)\b", m.group(1), maxsplit=1, flags=re.IGNORECASE)[0]
-............raw_desc = re.sub(r"\s+", " ", raw_desc).strip(" .:-")
-....raw_desc = re.sub(r"^.*?✎\s*Stats\b.*?(?=(?:Unique|Passive|Active))", "", raw_desc, flags=re.IGNORECASE).strip()
-....raw_desc = re.sub(r"^Unique\s*[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
+............raw_desc = re.sub(r"\s+", " ", m.group(1)).strip(" .:-")
+....raw_desc = re.sub(r"^Unique\s[–-]\s*([^:]+):", r"ÚNICA (\1):", raw_desc, flags=re.IGNORECASE)
 ....desc_es = translate_to_spanish(raw_desc) if raw_desc else ""
 ....return stats_blob, desc_es
-def infer_categories(item_id: str, section: str, stats: dict) -> list:
-....if section == "Boots" or item_id == "boots_of_speed":
+def infer_categories(item_id: str, is_boot: bool, stats: dict) -> list:
+....if is_boot:
 ........return list(("Botas",))
 ....matched = list()
 ....for cat, keywords in CATEGORY_MAP.items():
@@ -315,8 +304,8 @@ def infer_categories(item_id: str, section: str, stats: dict) -> list:
 ....if stats["ad"] > 0:
 ........return list(("Peleador",))
 ....return list(("Otros",))
-def infer_tier(item_id: str, section: str, cost: int) -> str:
-....if section == "Boots" or item_id == "boots_of_speed":
+def infer_tier(item_id: str, is_boot: bool, cost: int) -> str:
+....if is_boot:
 ........if item_id == "boots_of_speed" or cost <= 500:
 ............return "Basico"
 ........if cost <= 1300:
@@ -325,16 +314,14 @@ def infer_tier(item_id: str, section: str, cost: int) -> str:
 ....if item_id in ACTIVE_IDS:
 ........return "Activo"
 ....return "Mejorado"
-def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_names: dict) -> dict | None:
+def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
 ....soup = BeautifulSoup(html, "html.parser")
 ....infobox = soup.find("aside", class_="portable-infobox") or soup.find("div", class_="infobox")
-....main_content = soup.find("div", class_="mw-parser-output")
-....container = infobox if infobox else main_content
+....container = infobox if infobox else soup.find("div", class_="mw-parser-output")
 ....if not container:
 ........return None
 ....infobox_text = container.get_text(" ", strip=True)
-....clean_en_name = unquote(title).replace("WR:", "").strip()
-....item_id = normalize_id(clean_en_name)
+....item_id = normalize_id(slug)
 ....if item_id in COST_OVERRIDES:
 ........cost = COST_OVERRIDES[item_id]
 ....else:
@@ -348,7 +335,15 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ................cost = next(iter(nums))
 ....if cost == 0:
 ........return None
-....stats_blob, description_es = extract_from_infobox_dom(infobox, infobox_text)
+....icon_url = ""
+....if infobox:
+........img = infobox.find("img")
+........if img:
+............icon_url = img.get("data-src") or img.get("src") or ""
+............if icon_url.startswith("/"):
+................icon_url = WIKI_BASE + icon_url
+............icon_url = re.sub(r"/\d+px-", "/80px-", icon_url)
+....stats_blob, description_es = extract_from_infobox(infobox, infobox_text)
 ....def find_stat(patterns):
 ........for pat in patterns:
 ............m = re.search(pat, stats_blob, re.IGNORECASE)
@@ -356,16 +351,16 @@ def parse_item_html(html: str, title: str, icon_url: str, section: str, dd_es_na
 ................return float(m.group(1))
 ........return 0.0
 ....stats = {
-........"hp": find_stat([r"\+(\d+)\s*(?:Max\s*)?Health", r"\+(\d+)\s*HP"]),
-........"ad": find_stat([r"\+(\d+)\s*Attack\s*Damage", r"\+(\d+)\s*AD"]),
-........"ap": find_stat([r"\+(\d+)\s*Ability\s*Power", r"\+(\d+)\s*AP"]),
-........"armor": find_stat([r"\+(\d+)\s*Armor"]),
-........"mr": find_stat([r"\+(\d+)\s*Magic\s*Resist"]),
-........"abilityHaste": int(find_stat([r"\+(\d+)\s*Ability\s*Haste"]))
+........"hp": find_stat([r"+(\d+)\s*(?:Max\s*)?Health", r"+(\d+)\sHP"]),
+........"ad": find_stat([r"+(\d+)\sAttack\sDamage", r"+(\d+)\sAD"]),
+........"ap": find_stat([r"+(\d+)\sAbility\sPower", r"+(\d+)\sAP"]),
+........"armor": find_stat([r"+(\d+)\sArmor"]),
+........"mr": find_stat([r"+(\d+)\sMagic\sResist"]),
+........"abilityHaste": int(find_stat([r"+(\d+)\sAbility\sHaste"]))
 ....}
-....spanish_name = SPANISH_NAMES.get(item_id) or dd_es_names.get(item_id) or translate_to_spanish(clean_en_name)
-....cats = infer_categories(item_id, section, stats)
-....tier = infer_tier(item_id, section, cost)
+....is_boot = slug in BOOTS_SLUGS
+....cats = infer_categories(item_id, is_boot, stats)
+....tier = infer_tier(item_id, is_boot, cost)
 ....ap_mult = 0.30 if "rabadon" in item_id else 0.0
 ....return {
 ........"id": item_id,
@@ -384,7 +379,6 @@ def new_light_page(context):
 ....page.route("**/*", lambda route: route.abort() if route.request.resource_type in {"image", "stylesheet", "font", "media"} else route.continue_())
 ....return page
 def main():
-....dd_es_names = load_ddragon_es_names()
 ....items_output = list()
 ....with sync_playwright() as p:
 ........browser = p.chromium.launch(
@@ -395,62 +389,34 @@ def main():
 ............user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
 ........)
 ........page = new_light_page(context)
-........print(f"Conectando con {WIKI_ITEMS_URL} vía Playwright...")
-........page.goto(WIKI_ITEMS_URL, wait_until="domcontentloaded", timeout=45000)
-........page.wait_for_timeout(2000)
-........soup = BeautifulSoup(page.content(), "html.parser")
-........content = soup.find("div", class_="mw-parser-output") or soup
-........valid_sections = {"Basic items", "Mid tier items", "Upgraded items", "Boots"}
-........current_section = ""
-........targets = list()
-........seen_urls = set()
-........for el in content.descendants:
-............if getattr(el, "name", None) in ("h2", "h3", "dt", "p", "b", "strong", "div"):
-................txt = el.get_text(" ", strip=True)
-................for sec in ("Basic items", "Mid tier items", "Upgraded items", "Trinkets", "Boots", "Special Game Mode Items", "Removed items"):
-....................if txt.startswith(sec):
-........................current_section = sec
-............elif getattr(el, "name", None) == "a" and current_section in valid_sections:
-................href = el.get("href", "")
-................img = el.find("img")
-................if "/WR:" in href and img and href not in seen_urls:
-....................if current_section == "Basic items" and "Boots_of_Speed" not in href:
-........................continue
-....................if current_section == "Mid tier items" and not any(k in href for k in ("Quicksilver_Sash", "Seekers_Armguard")):
-........................continue
-....................seen_urls.add(href)
-....................title = unquote(el.get("title") or href.split("/WR:")[-1].replace("_", " "))
-....................full_url = href if href.startswith("http") else WIKI_BASE + href
-....................icon_src = img.get("data-src") or img.get("src") or ""
-....................if icon_src.startswith("/"):
-........................icon_src = WIKI_BASE + icon_src
-....................icon_src = re.sub(r"/\d+px-", "/80px-", icon_src)
-....................targets.append((title, full_url, icon_src, current_section))
-........print(f"Ítems válidos detectados: {len(targets)}")
-........for idx, (title, url, icon_url, section) in enumerate(targets, 1):
+........total = len(ITEMS_CATALOG)
+........print(f"Descargando {total} ítems directos desde la Wiki...")
+........for idx, (slug, spanish_name) in enumerate(ITEMS_CATALOG, 1):
 ............if idx % 25 == 0:
 ................page.close()
 ................page = new_light_page(context)
+............url = f"{WIKI_BASE}/en-us/WR:{slug}"
 ............try:
 ................page.goto(url, wait_until="domcontentloaded", timeout=25000)
-................item_data = parse_item_html(page.content(), title, icon_url, section, dd_es_names)
+................item_data = parse_item_html(page.content(), slug, spanish_name)
 ................if item_data:
 ....................items_output.append(item_data)
-....................print(f"[OK] ({idx}/{len(targets)}) {item_data['name']} - {item_data['cost']} oro")
+....................print(f"[OK] ({idx}/{total}) {item_data['name']} - {item_data['cost']} oro")
 ................else:
-....................print(f"[!] Sin infobox/costo válido para {title}")
+....................print(f"[!] Sin infobox/costo válido para {slug}")
 ............except Exception as e:
-................print(f"[Error] Saltando {title}: {e}")
+................print(f"[Error] Saltando {slug}: {e}")
 ................try:
 ....................page.close()
 ................except Exception:
 ....................pass
 ................page = new_light_page(context)
 ........browser.close()
-....items_output.sort(key=lambda x: (x["cost"], x["name"]))
-....with open("items_wr.json", "w", encoding="utf-8") as f:
-........json.dump(items_output, f, ensure_ascii=False, indent=2)
-....print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
+....if items_output:
+........items_output.sort(key=lambda x: (x["cost"], x["name"]))
+........with open("items_wr.json", "w", encoding="utf-8") as f:
+............json.dump(items_output, f, ensure_ascii=False, indent=2)
+........print(f"Proceso finalizado: {len(items_output)} ítems guardados en items_wr.json")
 main()
 """
 dot = chr(46)
