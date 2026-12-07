@@ -415,7 +415,7 @@ def parse_item_html(html: str, slug: str, spanish_name: str) -> dict | None:
             if icon_url.startswith("/"):
                 icon_url = WIKI_BASE + icon_url
             icon_url = re.sub(r"/\d+px-", "/80px-", icon_url)
-        stats_lines, stats_blob, description_es = extract_from_infobox(soup, infobox, infobox_text)
+    stats_lines, stats_blob, description_es = extract_from_infobox(soup, infobox, infobox_text)
     def find_stat(patterns):
         for pat in patterns:
             m = re.search(pat, stats_blob, re.IGNORECASE)
