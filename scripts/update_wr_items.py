@@ -237,33 +237,29 @@ CATEGORY_MAP = {
 def normalize_id(name: str) -> str:
     return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 
-def translate_stat_line(stat_en: str) -> str:
-    s = re.sub(r"\s+", " ", stat_en).strip()
-    replacements = [
-        (r"attack damage", "Daño de Ataque"),
-        (r"ability power", "Poder de Habilidad"),
-        (r"ability haste", "Aceleración de Habilidad"),
-        (r"attack speed", "Velocidad de Ataque"),
-        (r"critical strike chance", "Probabilidad de Crítico"),
-        (r"critical strike damage", "Daño Crítico"),
-        (r"life steal", "Robo de Vida"),
-        (r"physical vamp", "Vampirismo Físico"),
-        (r"omnivamp", "Omnivampirismo"),
-        (r"armor penetration", "Penetración de Armadura"),
-        (r"magic penetration", "Penetración Mágica"),
-        (r"magic resistance|magic resist", "Resistencia Mágica"),
-        (r"armor", "Armadura"),
-        (r"max health|health", "Vida Máxima"),
-        (r"max mana|mana", "Maná Máximo"),
-        (r"movement speed|move speed", "Velocidad de Movimiento"),
-        (r"heal and shield power", "Poder de Curación y Escudos"),
-        (r"tenacity", "Tenacidad"),
-        (r"base health regeneration", "Regeneración de Vida Base"),
-        (r"base mana regeneration", "Regeneración de Maná Base"),
-    ]
-    for pat, es in replacements:
-        s = re.sub(pat, es, s, flags=re.IGNORECASE)
-    return s
+def translate_to_spanish(text: str) -> str:
+    if not text.strip():
+        return ""
+    try:
+        time.sleep(0.25)
+        translated = translator.translate(text)
+        replacements = {
+            "Poder de habilidad": "Poder de Habilidad",
+            "Daño de ataque": "Daño de Ataque",
+            "Resistencia mágica": "Resistencia Mágica",
+            "Velocidad de ataque": "Velocidad de Ataque",
+            "Velocidad de movimiento": "Velocidad de Movimiento",
+            "Aceleración de habilidad": "Aceleración de Habilidad",
+            "Pasivo": "Pasiva",
+            "Activo": "Activa",
+            "Único": "ÚNICA",
+            "Única": "ÚNICA",
+        }
+        for k, v in replacements.items():
+            translated = translated.replace(k, v)
+        return translated
+    except Exception:
+        return text
 
 def extract_from_infobox(soup, infobox, fallback_text: str) -> tuple:
     stats_lines = []
