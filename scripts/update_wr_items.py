@@ -235,7 +235,6 @@ CATEGORY_MAP = {
 ........"black_mist_scythe", "bulwark_of_the_mountain"
 ....],
 }
-```python
 def normalize_id(name: str) -> str:
 ....return re.sub(r"[^a-z0-9_]", "", name.lower().replace(" ", "_").replace("-", "_"))
 
