@@ -88,17 +88,14 @@ def extract_masthead_video(html_text: str) -> str:
 
 def extract_animated_2d_from_wiki(html_text: str) -> str:
 ....soup = BeautifulSoup(html_text, "html.parser")
-....# 1. Buscar en el infobox principal del campeón
-....for img in soup.select(".portable-infobox img, .infobox img, figure img"):
-........src = img.get("data-src") or img.get("src") or ""
-........if any(ext in src.lower() for ext in (".webp", ".gif")):
-............if "animated" in src.lower() or ".gif" in src.lower():
-................return clean_mediawiki_full_res(src)
-....# 2. Respaldo: cualquier imagen con 'Animated' en toda la página
-....for img in soup.find_all("img"):
-........src = img.get("data-src") or img.get("src") or ""
-........if "animated" in src.lower() and any(ext in src.lower() for ext in (".webp", ".gif")):
-............return clean_mediawiki_full_res(src)
+....# 1. Buscar el video principal dentro de .infobox-image (ej. /en-us/images/Aatrox_Render_WR.mp4)
+....source_tag = soup.select_one(".infobox-image video source[src]")
+....if source_tag and source_tag.get("src"):
+........return clean_mediawiki_full_res(source_tag["src"])
+....# 2. Respaldo en la etiqueta meta og:image si apunta a .mp4
+....og_img = soup.find("meta", attrs={"property": "og:image"})
+....if og_img and og_img.get("content") and ".mp4" in og_img["content"].lower():
+........return clean_mediawiki_full_res(og_img["content"])
 ....return ""
 
 def load_champions_from_local() -> dict:
