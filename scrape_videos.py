@@ -183,7 +183,7 @@ def run_video_scraper():
 ....................if raw_wiki_2d:
 ........................ext = ".webm" if ".webm" in raw_wiki_2d.lower() else ".mp4"
 ........................local_file = f"renders_2d/{cid}{ext}"
-........................b64_data = page.evaluate("""async (url) => {
+........................b64_data = page.evaluate('''async (url) => {
 ............................const r = await fetch(url);
 ............................if (!r.ok) return null;
 ............................const buf = await r.arrayBuffer();
@@ -191,7 +191,7 @@ def run_video_scraper():
 ............................let bin = '';
 ............................for (let i = 0; i < bytes.byteLength; i++) bin += String.fromCharCode(bytes[i]);
 ............................return btoa(bin);
-........................}""", raw_wiki_2d)
+........................}''', raw_wiki_2d)
 ........................if b64_data:
 ............................import base64
 ............................body = base64.b64decode(b64_data)
