@@ -174,23 +174,31 @@ def run_video_scraper():
 ....................video_url = extract_masthead_video(page.content())
 ....................lang_used = "en-us"
 
-................# Descargar render 2D animado desde la Wiki usando Playwright y alojarlo en GitHub
+................# Descargar render 2D animado desde la Wiki usando la sesión del navegador
 ................final_2d_url = ""
 ................try:
 ....................page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
-....................page.wait_for_timeout(800)
+....................page.wait_for_timeout(1000)
 ....................raw_wiki_2d = extract_animated_2d_from_wiki(page.content())
 ....................if raw_wiki_2d:
 ........................ext = ".webm" if ".webm" in raw_wiki_2d.lower() else ".mp4"
 ........................local_file = f"renders_2d/{cid}{ext}"
-........................resp = page.request.get(raw_wiki_2d, headers={"Referer": wiki_url}, timeout=20000)
-........................if resp.ok:
-............................body = resp.body()
+........................b64_data = page.evaluate("""async (url) => {
+............................const r = await fetch(url);
+............................if (!r.ok) return null;
+............................const buf = await r.arrayBuffer();
+............................const bytes = new Uint8Array(buf);
+............................let bin = '';
+............................for (let i = 0; i < bytes.byteLength; i++) bin += String.fromCharCode(bytes[i]);
+............................return btoa(bin);
+........................}""", raw_wiki_2d)
+........................if b64_data:
+............................import base64
+............................body = base64.b64decode(b64_data)
 ............................if len(body) > 5000:
 ................................with open(local_file, "wb") as vf:
 ....................................vf.write(body)
-................................final_2d_url = f"https://{GH_RAW_HOST}/{GH_REPO_PATH}/{local_file}"
-........................elif os.path.exists(local_file):
+........................if os.path.exists(local_file) and os.path.getsize(local_file) > 5000:
 ............................final_2d_url = f"https://{GH_RAW_HOST}/{GH_REPO_PATH}/{local_file}"
 ................except Exception as we:
 ....................print(f"[Aviso Wiki 2D] {wiki_name}: {we}", flush=True)
