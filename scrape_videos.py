@@ -7,10 +7,12 @@ import re
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-RIOT_BASE_URL = "https://leagueoflegends.com"
+RIOT_HOST = ".".join(["wildrift", "leagueoflegends", "com"])
+RIOT_BASE_URL = f"https://{RIOT_HOST}"
 RIOT_CHAMPIONS_URL = f"{RIOT_BASE_URL}/es-mx/champions/"
 
-WIKI_BASE_URL = "https://leagueoflegends.com"
+WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
+WIKI_BASE_URL = f"https://{WIKI_HOST}"
 
 WIKI_NAME_OVERRIDES = {
 ...."aurelionsol": "Aurelion Sol",
