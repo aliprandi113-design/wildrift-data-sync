@@ -3,864 +3,1008 @@
     "id": "aatrox",
     "slug": "aatrox",
     "name": "AATROX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf554377cbbbf8cf0a2631f69d968ea36ed6133c.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cf554377cbbbf8cf0a2631f69d968ea36ed6133c.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ahri": {
     "id": "ahri",
     "slug": "ahri",
     "name": "AHRI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f636ebad2e689e67f1e228160153be35ce6c9d7.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f636ebad2e689e67f1e228160153be35ce6c9d7.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "akali": {
     "id": "akali",
     "slug": "akali",
     "name": "AKALI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0cdd4c3b2e4e3515620b42961074e8c5238d35ce.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0cdd4c3b2e4e3515620b42961074e8c5238d35ce.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "akshan": {
     "id": "akshan",
     "slug": "akshan",
     "name": "AKSHAN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb05ae0a36ac500fd8451969a388c878de9d570d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fb05ae0a36ac500fd8451969a388c878de9d570d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "alistar": {
     "id": "alistar",
     "slug": "alistar",
     "name": "ALISTAR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/75b514833fc03a8a7fd18dcdfcd75517e6111e32.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/75b514833fc03a8a7fd18dcdfcd75517e6111e32.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ambessa": {
     "id": "ambessa",
     "slug": "ambessa",
     "name": "AMBESSA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/beb74f23f3713c9191faca75b63a25cf8065c64d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/beb74f23f3713c9191faca75b63a25cf8065c64d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "amumu": {
     "id": "amumu",
     "slug": "amumu",
     "name": "AMUMU",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/88843e79505dfa6a6c843d5dfc48bafef3dc8021.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/88843e79505dfa6a6c843d5dfc48bafef3dc8021.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "annie": {
     "id": "annie",
     "slug": "annie",
     "name": "ANNIE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/85ccb99df06b506376129f39d88ddbbfa6e1fc1c.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/85ccb99df06b506376129f39d88ddbbfa6e1fc1c.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ashe": {
     "id": "ashe",
     "slug": "ashe",
     "name": "ASHE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f3e6f6db5dd0ff6c92723f12e3e2c81067ee9ce.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5f3e6f6db5dd0ff6c92723f12e3e2c81067ee9ce.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "aurelionsol": {
     "id": "aurelionsol",
     "slug": "aurelion-sol",
     "name": "AURELION SOL",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4b1e8921336742d0f1b6d905519d4784f0b46f4.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f4b1e8921336742d0f1b6d905519d4784f0b46f4.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "aurora": {
     "id": "aurora",
     "slug": "aurora",
     "name": "AURORA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4a3170918fbeaf0fc20031aa0abb15af86aa6c90.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4a3170918fbeaf0fc20031aa0abb15af86aa6c90.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "bard": {
     "id": "bard",
     "slug": "bard",
     "name": "BARDO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43a67345174ea4b4a86fe6a468370d70a91d7011.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43a67345174ea4b4a86fe6a468370d70a91d7011.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "blitzcrank": {
     "id": "blitzcrank",
     "slug": "blitzcrank",
     "name": "BLITZCRANK",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e2e360385d5827a07f0ec2cf727db51cad90eb52.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e2e360385d5827a07f0ec2cf727db51cad90eb52.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "brand": {
     "id": "brand",
     "slug": "brand",
     "name": "BRAND",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1998141f39bed2ad2f64ec70ba51a5e404299c72.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1998141f39bed2ad2f64ec70ba51a5e404299c72.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "braum": {
     "id": "braum",
     "slug": "braum",
     "name": "BRAUM",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dbdc080f4852d87442107bda03a24a03dfad021e.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dbdc080f4852d87442107bda03a24a03dfad021e.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "caitlyn": {
     "id": "caitlyn",
     "slug": "caitlyn",
     "name": "CAITLYN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7c9e7b12b5fdca1d74dd5e01e542e72ac70929a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c7c9e7b12b5fdca1d74dd5e01e542e72ac70929a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "camille": {
     "id": "camille",
     "slug": "camille",
     "name": "CAMILLE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41c0b66707eef22ab8ac307c3337afce92a7ccef.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/41c0b66707eef22ab8ac307c3337afce92a7ccef.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "chogath": {
     "id": "chogath",
     "slug": "chogath",
     "name": "CHO'GATH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c44855d195e7e0d95e3ba501bcbc629e8e192dc6.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c44855d195e7e0d95e3ba501bcbc629e8e192dc6.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "corki": {
     "id": "corki",
     "slug": "corki",
     "name": "CORKI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a349e39c12637a380e3afaa2dd78a281ba9b7da.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2a349e39c12637a380e3afaa2dd78a281ba9b7da.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "darius": {
     "id": "darius",
     "slug": "darius",
     "name": "DARIUS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/718dbc3e7a3469998dbfec707664aba54fa7b13b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/718dbc3e7a3469998dbfec707664aba54fa7b13b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "diana": {
     "id": "diana",
     "slug": "diana",
     "name": "DIANA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a0bee5ebafef29f1c3c50dee895c808fbc45bfea.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a0bee5ebafef29f1c3c50dee895c808fbc45bfea.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "drmundo": {
     "id": "drmundo",
     "slug": "dr-mundo",
     "name": "DR. MUNDO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/800440c0d31a20e456a347267cb8f72f2707e466.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/800440c0d31a20e456a347267cb8f72f2707e466.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "draven": {
     "id": "draven",
     "slug": "draven",
     "name": "DRAVEN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/47b5262c475a76d27198eae276d90236c370e31c.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/47b5262c475a76d27198eae276d90236c370e31c.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ekko": {
     "id": "ekko",
     "slug": "ekko",
     "name": "EKKO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f9d81d6d01d870b58597b6d971be75fa6e08773.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4f9d81d6d01d870b58597b6d971be75fa6e08773.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "evelynn": {
     "id": "evelynn",
     "slug": "evelynn",
     "name": "EVELYNN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6cf6ae8ab90e8dbfc6cf68809cccad53c226d7f6.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6cf6ae8ab90e8dbfc6cf68809cccad53c226d7f6.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ezreal": {
     "id": "ezreal",
     "slug": "ezreal",
     "name": "EZREAL",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/721de7837d0aaeb4b380ebc9f3b291d7167f4dad.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/721de7837d0aaeb4b380ebc9f3b291d7167f4dad.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "fiddlesticks": {
     "id": "fiddlesticks",
     "slug": "fiddlesticks",
     "name": "FIDDLESTICKS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0098e5bb16271d831afe861b2b5818e3a72bfca0.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0098e5bb16271d831afe861b2b5818e3a72bfca0.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "fiora": {
     "id": "fiora",
     "slug": "fiora",
     "name": "FIORA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c0c8e5445cc0ccd6f6d97fb620db67e5bb8f574.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/0c0c8e5445cc0ccd6f6d97fb620db67e5bb8f574.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "fizz": {
     "id": "fizz",
     "slug": "fizz",
     "name": "FIZZ",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3477146d1fbd65c66187474bd08f0d12aeb9b9af.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3477146d1fbd65c66187474bd08f0d12aeb9b9af.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "galio": {
     "id": "galio",
     "slug": "galio",
     "name": "GALIO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/64ba88d52b51d4204fd91e3038ddcf12827b1f70.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/64ba88d52b51d4204fd91e3038ddcf12827b1f70.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "garen": {
     "id": "garen",
     "slug": "garen",
     "name": "GAREN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cbebcbcc98bc0f42a964b5e4b0d2ffaf5f5cd6f.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3cbebcbcc98bc0f42a964b5e4b0d2ffaf5f5cd6f.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "gnar": {
     "id": "gnar",
     "slug": "gnar",
     "name": "GNAR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7d46ded85d86505b2c526dc36fb80f6dcfcfe6c7.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7d46ded85d86505b2c526dc36fb80f6dcfcfe6c7.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "gragas": {
     "id": "gragas",
     "slug": "gragas",
     "name": "GRAGAS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a475e264b267a87dd0f9cd0c8f4982fc410026ce.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a475e264b267a87dd0f9cd0c8f4982fc410026ce.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "graves": {
     "id": "graves",
     "slug": "graves",
     "name": "GRAVES",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27855544e1b84e83f89903653aeef57a5928fbbe.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27855544e1b84e83f89903653aeef57a5928fbbe.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "gwen": {
     "id": "gwen",
     "slug": "gwen",
     "name": "GWEN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/776862f949269bf8ea67cd0544605db312f7e094.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/776862f949269bf8ea67cd0544605db312f7e094.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "hecarim": {
     "id": "hecarim",
     "slug": "hecarim",
     "name": "HECARIM",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7137a0c7e183e7adbb7474abcb70c0db3d750052.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/7137a0c7e183e7adbb7474abcb70c0db3d750052.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "heimerdinger": {
     "id": "heimerdinger",
     "slug": "heimerdinger",
     "name": "HEIMERDINGER",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce18e40c92a43ea415aa77dc79aebfd9586a263d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce18e40c92a43ea415aa77dc79aebfd9586a263d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "hwei": {
     "id": "hwei",
     "slug": "hwei",
     "name": "HWEI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fe5e1e729cee83fa6ed09376b4fa35ebfd86c89d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/fe5e1e729cee83fa6ed09376b4fa35ebfd86c89d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "irelia": {
     "id": "irelia",
     "slug": "irelia",
     "name": "IRELIA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cbfc58b62168d43028b3322c75de316ad190691b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cbfc58b62168d43028b3322c75de316ad190691b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "janna": {
     "id": "janna",
     "slug": "janna",
     "name": "JANNA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5d7d61387cb3707b2cd7961c55a244798bf12465.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5d7d61387cb3707b2cd7961c55a244798bf12465.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "jarvaniv": {
     "id": "jarvaniv",
     "slug": "jarvan-iv",
     "name": "JARVAN IV",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f539d9801afff0ae1c45abcd6946646fc24f746.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8f539d9801afff0ae1c45abcd6946646fc24f746.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "jax": {
     "id": "jax",
     "slug": "jax",
     "name": "JAX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c59fba74c268c3f80a483083cb787ecfbc10abb.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4c59fba74c268c3f80a483083cb787ecfbc10abb.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "jayce": {
     "id": "jayce",
     "slug": "jayce",
     "name": "JAYCE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f24809aa7a87b615d397ae05bf430c99b5d80c58.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f24809aa7a87b615d397ae05bf430c99b5d80c58.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "jhin": {
     "id": "jhin",
     "slug": "jhin",
     "name": "JHIN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e6a4b0080c56b2417f458f5f9efa323877874c0.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e6a4b0080c56b2417f458f5f9efa323877874c0.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "jinx": {
     "id": "jinx",
     "slug": "jinx",
     "name": "JINX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/020928efce26ed846764475dce2cdd0c1fbbfab8.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/020928efce26ed846764475dce2cdd0c1fbbfab8.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kaisa": {
     "id": "kaisa",
     "slug": "kaisa",
     "name": "KAI'SA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f7a855343f6b16a1fe30fb240ea64976f023bdab.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f7a855343f6b16a1fe30fb240ea64976f023bdab.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kalista": {
     "id": "kalista",
     "slug": "kalista",
     "name": "KALISTA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e30ecd61270a32f0c815733e7662fa34fc1558d6.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e30ecd61270a32f0c815733e7662fa34fc1558d6.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "karma": {
     "id": "karma",
     "slug": "karma",
     "name": "Karma",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f779651c88fde9b80103afd892dd843a0e12227d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/f779651c88fde9b80103afd892dd843a0e12227d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kassadin": {
     "id": "kassadin",
     "slug": "kassadin",
     "name": "KASSADIN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e40dd72f59bc30c4dda8eb544fac59e3365be09b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e40dd72f59bc30c4dda8eb544fac59e3365be09b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "katarina": {
     "id": "katarina",
     "slug": "katarina",
     "name": "KATARINA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6109f90c2d5ba3047b88401b71eb0f42c2a3c1b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d6109f90c2d5ba3047b88401b71eb0f42c2a3c1b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kayle": {
     "id": "kayle",
     "slug": "kayle",
     "name": "KAYLE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/561d47b12261a6e5526b2c72b4ada9b7da3b0aa2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/561d47b12261a6e5526b2c72b4ada9b7da3b0aa2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kayn": {
     "id": "kayn",
     "slug": "kayn",
     "name": "KAYN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a148d772b6e2c69e5402d2fc0bc0bb8457327340.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a148d772b6e2c69e5402d2fc0bc0bb8457327340.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kennen": {
     "id": "kennen",
     "slug": "kennen",
     "name": "KENNEN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/087d6f86955a5b5067307b6ceed58b66f16b9090.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/087d6f86955a5b5067307b6ceed58b66f16b9090.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "khazix": {
     "id": "khazix",
     "slug": "khazix",
     "name": "KHA'ZIX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dfced93cd2cf0147b941a6eebd75d18ab2812971.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/dfced93cd2cf0147b941a6eebd75d18ab2812971.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kindred": {
     "id": "kindred",
     "slug": "kindred",
     "name": "KINDRED",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ff486e4683855b80efca1c051a155b9e7432d4ea.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ff486e4683855b80efca1c051a155b9e7432d4ea.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "kogmaw": {
     "id": "kogmaw",
     "slug": "kogmaw",
     "name": "KOG'MAW",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ae0927f50157921835af459a366f7370dffe713.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ae0927f50157921835af459a366f7370dffe713.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ksante": {
     "id": "ksante",
     "slug": "ksante",
     "name": "K'Sante",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c655ac09a2e07c13d7a7bfb0402b8c255d36ea7a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c655ac09a2e07c13d7a7bfb0402b8c255d36ea7a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "leesin": {
     "id": "leesin",
     "slug": "lee-sin",
     "name": "LEE SIN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fe2cf0e8ac9a0ef9206acd845e1346da359ad3e9.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fe2cf0e8ac9a0ef9206acd845e1346da359ad3e9.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "leona": {
     "id": "leona",
     "slug": "leona",
     "name": "LEONA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6688ce5003fa77ab7959b1c3d4048bb6f80deeb2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6688ce5003fa77ab7959b1c3d4048bb6f80deeb2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "lillia": {
     "id": "lillia",
     "slug": "lillia",
     "name": "LILLIA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cfd3e6c886289bfcb6db7ccab4f0ca689b327382.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cfd3e6c886289bfcb6db7ccab4f0ca689b327382.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "lissandra": {
     "id": "lissandra",
     "slug": "lissandra",
     "name": "LISSANDRA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e7291ab6589e83687f82493dc992ac54ab8b1df.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3e7291ab6589e83687f82493dc992ac54ab8b1df.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "lucian": {
     "id": "lucian",
     "slug": "lucian",
     "name": "LUCIAN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5cd7e5391f4d93ec10dd11cd5e7442373716c89.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c5cd7e5391f4d93ec10dd11cd5e7442373716c89.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "lulu": {
     "id": "lulu",
     "slug": "lulu",
     "name": "LULU",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d691f38484d4705ba81415c1dbc82007d47d8532.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d691f38484d4705ba81415c1dbc82007d47d8532.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "lux": {
     "id": "lux",
     "slug": "lux",
     "name": "LUX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d7c63924dcdc7668dd484ef6cd8b035e86864257.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d7c63924dcdc7668dd484ef6cd8b035e86864257.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "malphite": {
     "id": "malphite",
     "slug": "malphite",
     "name": "MALPHITE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c53aa61c66a0afee5ff012bace6adeed3dc0efa0.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c53aa61c66a0afee5ff012bace6adeed3dc0efa0.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "maokai": {
     "id": "maokai",
     "slug": "maokai",
     "name": "MAOKAI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0fbd66e6f0f75e1725b84cefff33678bc5974470.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0fbd66e6f0f75e1725b84cefff33678bc5974470.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "masteryi": {
     "id": "masteryi",
     "slug": "master-yi",
     "name": "MAESTRO YI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6adf1aa5828b911302b34ea4ef68c371ff401148.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6adf1aa5828b911302b34ea4ef68c371ff401148.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "mel": {
     "id": "mel",
     "slug": "mel",
     "name": "MEL",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/41881d40fb7fe0ba36d72659a227b03dd352e252.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/41881d40fb7fe0ba36d72659a227b03dd352e252.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "milio": {
     "id": "milio",
     "slug": "milio",
     "name": "MILIO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/65939f689279f10c1e980a5070bf688fe277e738.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/65939f689279f10c1e980a5070bf688fe277e738.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "missfortune": {
     "id": "missfortune",
     "slug": "miss-fortune",
     "name": "MISS FORTUNE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8820d38ffb8b4270d545f0a6c1867f59d7b84a07.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8820d38ffb8b4270d545f0a6c1867f59d7b84a07.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "mordekaiser": {
     "id": "mordekaiser",
     "slug": "mordekaiser",
     "name": "MORDEKAISER",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba6a541a9ac6f09df2c156d08e97fb32e6545d1c.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ba6a541a9ac6f09df2c156d08e97fb32e6545d1c.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "morgana": {
     "id": "morgana",
     "slug": "morgana",
     "name": "MORGANA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/24a7728ef32afaa45f51f0f6698b70d0fe8094f1.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/24a7728ef32afaa45f51f0f6698b70d0fe8094f1.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nami": {
     "id": "nami",
     "slug": "nami",
     "name": "NAMI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ece0aff1cd030d9f0bf26f5a5f9ca07ad7e4ffc7.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ece0aff1cd030d9f0bf26f5a5f9ca07ad7e4ffc7.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nasus": {
     "id": "nasus",
     "slug": "nasus",
     "name": "NASUS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1a90116aa45649b9028cb97186f187f28f1e79fe.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1a90116aa45649b9028cb97186f187f28f1e79fe.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nautilus": {
     "id": "nautilus",
     "slug": "nautilus",
     "name": "NAUTILUS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a25913239c0fd7ddf95c951d5995999807f833d4.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a25913239c0fd7ddf95c951d5995999807f833d4.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nidalee": {
     "id": "nidalee",
     "slug": "nidalee",
     "name": "NIDALEE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1ccff21e4ec9ec99f8d557b1e63b6cdc4bfc8e2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1ccff21e4ec9ec99f8d557b1e63b6cdc4bfc8e2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nilah": {
     "id": "nilah",
     "slug": "nilah",
     "name": "NILAH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c592fa2b3b6c60b869d48b02e945939b5a9e0ff.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c592fa2b3b6c60b869d48b02e945939b5a9e0ff.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nocturne": {
     "id": "nocturne",
     "slug": "nocturne",
     "name": "NOCTURNE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ab12f4af4383831b190ed1b52a537476c90174b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0ab12f4af4383831b190ed1b52a537476c90174b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "norra": {
     "id": "norra",
     "slug": "norra",
     "name": "NORRA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/acaaf4ca851070d496137ec0bd21d66cab905412.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/acaaf4ca851070d496137ec0bd21d66cab905412.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "nunuandwillump": {
     "id": "nunuandwillump",
     "slug": "nunu-and-willump",
     "name": "NUNU Y WILLUMP",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5f372850e9278adb82138ad798e487b84061a3c2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5f372850e9278adb82138ad798e487b84061a3c2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "olaf": {
     "id": "olaf",
     "slug": "olaf",
     "name": "OLAF",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f5e64b6508662b3303ac852636b69dd31d695353.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f5e64b6508662b3303ac852636b69dd31d695353.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "orianna": {
     "id": "orianna",
     "slug": "orianna",
     "name": "ORIANNA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c03c70ef5b3faddea58b09126c5207024bb61b35.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c03c70ef5b3faddea58b09126c5207024bb61b35.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ornn": {
     "id": "ornn",
     "slug": "ornn",
     "name": "ORNN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3f267505bd8abf2afc98c487c5b594cece73131.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/c3f267505bd8abf2afc98c487c5b594cece73131.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "pantheon": {
     "id": "pantheon",
     "slug": "pantheon",
     "name": "PANTHEON",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f21107b8cde46059231cd16abba07b11b0812c34.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f21107b8cde46059231cd16abba07b11b0812c34.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "poppy": {
     "id": "poppy",
     "slug": "poppy",
     "name": "POPPY",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2736606b8b581915a5fb6a1288aa3718fb71c3d6.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2736606b8b581915a5fb6a1288aa3718fb71c3d6.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "pyke": {
     "id": "pyke",
     "slug": "pyke",
     "name": "PYKE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1f8daaff5cce6c3c360f65bb2d8918ea1d153635.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1f8daaff5cce6c3c360f65bb2d8918ea1d153635.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "rakan": {
     "id": "rakan",
     "slug": "rakan",
     "name": "RAKAN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1d09c1306e2812eb68e603019d53987dde9fc20e.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1d09c1306e2812eb68e603019d53987dde9fc20e.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "rammus": {
     "id": "rammus",
     "slug": "rammus",
     "name": "RAMMUS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/94079d329c1dbd95c7441a1b568dff54c641e111.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/94079d329c1dbd95c7441a1b568dff54c641e111.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "reksai": {
     "id": "reksai",
     "slug": "reksai",
     "name": "REK'SAI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2033981b1c6b23ce8b6efd652f752ac5e206e172.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2033981b1c6b23ce8b6efd652f752ac5e206e172.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "rell": {
     "id": "rell",
     "slug": "rell",
     "name": "RELL",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "renekton": {
     "id": "renekton",
     "slug": "renekton",
     "name": "RENEKTON",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/22fc22571ec815aca3217db888ce109eb762ee7a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/22fc22571ec815aca3217db888ce109eb762ee7a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "rengar": {
     "id": "rengar",
     "slug": "rengar",
     "name": "RENGAR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1fe2b06656801e4b61b7c36ed0d90fd9afbccc7a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/1fe2b06656801e4b61b7c36ed0d90fd9afbccc7a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "riven": {
     "id": "riven",
     "slug": "riven",
     "name": "RIVEN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9aec049887724602218fe639a0753d48d5e788cd.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/9aec049887724602218fe639a0753d48d5e788cd.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "rumble": {
     "id": "rumble",
     "slug": "rumble",
     "name": "RUMBLE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fac99329a8f739c6c35f44fbca90796329138877.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fac99329a8f739c6c35f44fbca90796329138877.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ryze": {
     "id": "ryze",
     "slug": "ryze",
     "name": "RYZE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/68096b2a2810797f7b646eaaa7250bebd598a99b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/68096b2a2810797f7b646eaaa7250bebd598a99b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "samira": {
     "id": "samira",
     "slug": "samira",
     "name": "SAMIRA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a73cbe97f43850304678df6695c3a6cbd5bef8f2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a73cbe97f43850304678df6695c3a6cbd5bef8f2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "senna": {
     "id": "senna",
     "slug": "senna",
     "name": "SENNA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd081373dfce183f7b87c8ef9a2ecd13cfb80a3f.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd081373dfce183f7b87c8ef9a2ecd13cfb80a3f.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "seraphine": {
     "id": "seraphine",
     "slug": "seraphine",
     "name": "SERAPHINE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87c3b1ff37f87d1927ed38e8c9091d040c1b35b6.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/87c3b1ff37f87d1927ed38e8c9091d040c1b35b6.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "sett": {
     "id": "sett",
     "slug": "sett",
     "name": "SETT",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43cc8935f67717388499317e7ee27d5d449d16c8.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/43cc8935f67717388499317e7ee27d5d449d16c8.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "shen": {
     "id": "shen",
     "slug": "shen",
     "name": "SHEN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e25d4740a04bd9f594923f67a6d0818f48ab1383.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/e25d4740a04bd9f594923f67a6d0818f48ab1383.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "shyvana": {
     "id": "shyvana",
     "slug": "shyvana",
     "name": "SHYVANA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5d7f25cecf6fb60fad38f939946af2ac7b2d403.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b5d7f25cecf6fb60fad38f939946af2ac7b2d403.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "singed": {
     "id": "singed",
     "slug": "singed",
     "name": "SINGED",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5525a2a990e7689bf22a9cf3c778ff19b734ef01.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/5525a2a990e7689bf22a9cf3c778ff19b734ef01.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "sion": {
     "id": "sion",
     "slug": "sion",
     "name": "SION",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/384061eb2ac072ce004646a8c74563372275f4d3.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/384061eb2ac072ce004646a8c74563372275f4d3.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "sivir": {
     "id": "sivir",
     "slug": "sivir",
     "name": "SIVIR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b77ef8d644f2e3fef04793c9aa34072e56304ddb.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/b77ef8d644f2e3fef04793c9aa34072e56304ddb.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "skarner": {
     "id": "skarner",
     "slug": "skarner",
     "name": "SKARNER",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0c6f3447e2118b977a1b8e85af63017bbde119c2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0c6f3447e2118b977a1b8e85af63017bbde119c2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "smolder": {
     "id": "smolder",
     "slug": "smolder",
     "name": "SMOLDER",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/937095edeaa81ee72125de2210982a1cf96325d5.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/937095edeaa81ee72125de2210982a1cf96325d5.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "sona": {
     "id": "sona",
     "slug": "sona",
     "name": "SONA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06d3ab8900153612cceb4f7f8eed978683d22c5a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/06d3ab8900153612cceb4f7f8eed978683d22c5a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "soraka": {
     "id": "soraka",
     "slug": "soraka",
     "name": "SORAKA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a277dfe7182f5f5f751c1076aab2c70ba0b44f26.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a277dfe7182f5f5f751c1076aab2c70ba0b44f26.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "swain": {
     "id": "swain",
     "slug": "swain",
     "name": "SWAIN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3279b1ba388c901b5d4c79b6757b325df3304053.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3279b1ba388c901b5d4c79b6757b325df3304053.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "sylas": {
     "id": "sylas",
     "slug": "sylas",
     "name": "SYLAS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d224822f886ba6b804239197af0c82ef9ff281a0.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d224822f886ba6b804239197af0c82ef9ff281a0.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "syndra": {
     "id": "syndra",
     "slug": "syndra",
     "name": "SYNDRA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd2e66661e1e7e025c5124128376c2a37160cf58.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/cd2e66661e1e7e025c5124128376c2a37160cf58.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "taliyah": {
     "id": "taliyah",
     "slug": "taliyah",
     "name": "TALIYAH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f6a7d614032c44671d51b2364edf46de7f268edf.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/f6a7d614032c44671d51b2364edf46de7f268edf.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "talon": {
     "id": "talon",
     "slug": "talon",
     "name": "TALON",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/407aa2fbe687679dfe949e8d019e8baa54126893.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/407aa2fbe687679dfe949e8d019e8baa54126893.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "teemo": {
     "id": "teemo",
     "slug": "teemo",
     "name": "TEEMO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32657259d6a712ccd53a54208346f4eb105d1b2.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/d32657259d6a712ccd53a54208346f4eb105d1b2.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "thresh": {
     "id": "thresh",
     "slug": "thresh",
     "name": "THRESH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/16deb21c4eb85fbac9a9112a86424c9373945c95.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/16deb21c4eb85fbac9a9112a86424c9373945c95.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "tristana": {
     "id": "tristana",
     "slug": "tristana",
     "name": "TRISTANA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ccfafe31bed15b4fe60573c2e8eae5bd875aab7f.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ccfafe31bed15b4fe60573c2e8eae5bd875aab7f.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "tryndamere": {
     "id": "tryndamere",
     "slug": "tryndamere",
     "name": "TRYNDAMERE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0710f5f7341e32703c5f0b51170d49d5257c1c35.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0710f5f7341e32703c5f0b51170d49d5257c1c35.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "twistedfate": {
     "id": "twistedfate",
     "slug": "twisted-fate",
     "name": "TWISTED FATE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/176f6f3ba49361fb7194b5aa58325cd91f0a41ab.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/176f6f3ba49361fb7194b5aa58325cd91f0a41ab.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "twitch": {
     "id": "twitch",
     "slug": "twitch",
     "name": "TWITCH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/50d41f7caa4656c00dfbbfaef650b751f089b2e0.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/50d41f7caa4656c00dfbbfaef650b751f089b2e0.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "urgot": {
     "id": "urgot",
     "slug": "urgot",
     "name": "URGOT",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/26c11f21d932a454bac075fe508142149b45ac2d.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/26c11f21d932a454bac075fe508142149b45ac2d.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "varus": {
     "id": "varus",
     "slug": "varus",
     "name": "VARUS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/69026105f9c63d8d1a65506cc0ca06c5a990ae92.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/69026105f9c63d8d1a65506cc0ca06c5a990ae92.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "vayne": {
     "id": "vayne",
     "slug": "vayne",
     "name": "VAYNE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ac4fdc01a0470c392b99da0f0f2ca194afb2213e.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ac4fdc01a0470c392b99da0f0f2ca194afb2213e.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "veigar": {
     "id": "veigar",
     "slug": "veigar",
     "name": "VEIGAR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b7027f307d082d5532d9a2632a1f5c3038030733.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/b7027f307d082d5532d9a2632a1f5c3038030733.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "velkoz": {
     "id": "velkoz",
     "slug": "velkoz",
     "name": "VEL'KOZ",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9bc102a945b1d8cfba825d982cabd16a5f521abe.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/9bc102a945b1d8cfba825d982cabd16a5f521abe.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "vex": {
     "id": "vex",
     "slug": "vex",
     "name": "VEX",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1c15fb81733a9f240d9dc348b31d673b82273747.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/1c15fb81733a9f240d9dc348b31d673b82273747.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "vi": {
     "id": "vi",
     "slug": "vi",
     "name": "VI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/485b7b2c4d0979dc4885a061e24d061090972406.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/485b7b2c4d0979dc4885a061e24d061090972406.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "viego": {
     "id": "viego",
     "slug": "viego",
     "name": "VIEGO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c499c80da7a1d9dddf687c683938a50b780806f.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/2c499c80da7a1d9dddf687c683938a50b780806f.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "viktor": {
     "id": "viktor",
     "slug": "viktor",
     "name": "VIKTOR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0e738606c82d5c65912b83f2698ba5741e37287.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a0e738606c82d5c65912b83f2698ba5741e37287.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "vladimir": {
     "id": "vladimir",
     "slug": "vladimir",
     "name": "VLADIMIR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8a4502eef098c90a0a45bb5104619fdce2efa13b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8a4502eef098c90a0a45bb5104619fdce2efa13b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "volibear": {
     "id": "volibear",
     "slug": "volibear",
     "name": "VOLIBEAR",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1dc0685f7e88adf369968860c0a588f60118038.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/d1dc0685f7e88adf369968860c0a588f60118038.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "warwick": {
     "id": "warwick",
     "slug": "warwick",
     "name": "WARWICK",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/be7ba4599e86ddbff839c6acf89d1661cd9f3e59.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/be7ba4599e86ddbff839c6acf89d1661cd9f3e59.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "monkeyking": {
     "id": "monkeyking",
     "slug": "wukong",
     "name": "Wukong",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/df2c5ce262cfbc46b58ce5d5a90cce0b1c1f560b.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/df2c5ce262cfbc46b58ce5d5a90cce0b1c1f560b.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "xayah": {
     "id": "xayah",
     "slug": "xayah",
     "name": "XAYAH",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3423ea967b2151443121d4d95d218c7088e61666.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3423ea967b2151443121d4d95d218c7088e61666.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "xinzhao": {
     "id": "xinzhao",
     "slug": "xin-zhao",
     "name": "XIN ZHAO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f1aef40b3119849099cadbb9e6db22e973f9007.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/7f1aef40b3119849099cadbb9e6db22e973f9007.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "yasuo": {
     "id": "yasuo",
     "slug": "yasuo",
     "name": "YASUO",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ccea463778b4fc15e9c3c0edb906cf4bb6a5700.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6ccea463778b4fc15e9c3c0edb906cf4bb6a5700.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "yone": {
     "id": "yone",
     "slug": "yone",
     "name": "YONE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8fcad7c9f795d652f950723673ca8923c130dada.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/8fcad7c9f795d652f950723673ca8923c130dada.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "yunara": {
     "id": "yunara",
     "slug": "yunara",
     "name": "YUNARA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/562a3dea0ca992e694182ba117fd4695c4c3b6f8.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/562a3dea0ca992e694182ba117fd4695c4c3b6f8.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "yuumi": {
     "id": "yuumi",
     "slug": "yuumi",
     "name": "YUUMI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bba45f42887990463bfd86b6303063ec4f568f5.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/6bba45f42887990463bfd86b6303063ec4f568f5.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "zed": {
     "id": "zed",
     "slug": "zed",
     "name": "ZED",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb19cbfec6715dc7f90bc8b7d41ae4c86f736b76.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/fb19cbfec6715dc7f90bc8b7d41ae4c86f736b76.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "zeri": {
     "id": "zeri",
     "slug": "zeri",
     "name": "ZERI",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bfbeef0ecfabd557206f659790a64c10962fda37.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/bfbeef0ecfabd557206f659790a64c10962fda37.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "ziggs": {
     "id": "ziggs",
     "slug": "ziggs",
     "name": "ZIGGS",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/735b758cc5d0719870d2875edd79da680b8fc83a.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/735b758cc5d0719870d2875edd79da680b8fc83a.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "zilean": {
     "id": "zilean",
     "slug": "zilean",
     "name": "ZILEAN",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a998d6446386d46509b53aeee0395ccb2d7ddece.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/a998d6446386d46509b53aeee0395ccb2d7ddece.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "zoe": {
     "id": "zoe",
     "slug": "zoe",
     "name": "ZOE",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27c2fc122622992d8b0a26ac9a7df728211688f7.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/27c2fc122622992d8b0a26ac9a7df728211688f7.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   },
   "zyra": {
     "id": "zyra",
     "slug": "zyra",
     "name": "ZYRA",
-    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ea4fee3c181e0f06e0cc9b718bce30eb213c6498.mp4?accountingTag=WR"
+    "video3dUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/ea4fee3c181e0f06e0cc9b718bce30eb213c6498.mp4?accountingTag=WR",
+    "animated2dUrl": ""
   }
 }
