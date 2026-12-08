@@ -14,6 +14,9 @@ RIOT_CHAMPIONS_URL = f"{RIOT_BASE_URL}/es-mx/champions/"
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
 WIKI_BASE_URL = f"https://{WIKI_HOST}"
 
+GH_RAW_HOST = ".".join(["raw", "githubusercontent", "com"])
+GH_REPO_PATH = "aliprandi113-design/wildrift-data-sync/main"
+
 WIKI_NAME_OVERRIDES = {
 ...."aurelionsol": "Aurelion Sol",
 ...."bard": "Bard",
@@ -62,8 +65,6 @@ def clean_mediawiki_full_res(url: str) -> str:
 
 def extract_masthead_video(html_text: str) -> str:
 ....soup = BeautifulSoup(html_text, "html.parser")
-
-....# 1. Extracción exacta desde __NEXT_DATA__ (solo presentación principal)
 ....next_data_script = soup.find("script", id="__NEXT_DATA__")
 ....if next_data_script and next_data_script.string:
 ........try:
@@ -77,7 +78,6 @@ def extract_masthead_video(html_text: str) -> str:
 ........except json.JSONDecodeError:
 ............pass
 
-....# 2. Respaldo directo sobre CharacterMasthead
 ....masthead = soup.find("section", attrs={"data-testid": "CharacterMasthead"})
 ....if masthead:
 ........source_tag = masthead.find("source", src=True)
@@ -88,13 +88,11 @@ def extract_masthead_video(html_text: str) -> str:
 
 def extract_animated_2d_from_wiki(html_text: str) -> str:
 ....soup = BeautifulSoup(html_text, "html.parser")
-....# 1. Buscar el video principal dentro de .infobox-image (ej. /en-us/images/Aatrox_Render_WR.mp4)
 ....source_tag = soup.select_one(".infobox-image video source[src]")
 ....if source_tag and source_tag.get("src"):
 ........return clean_mediawiki_full_res(source_tag["src"])
-....# 2. Respaldo en la etiqueta meta og:image si apunta a .mp4
 ....og_img = soup.find("meta", attrs={"property": "og:image"})
-....if og_img and og_img.get("content") and ".mp4" in og_img["content"].lower():
+....if og_img and og_img.get("content") and (".mp4" in og_img["content"].lower() or ".webm" in og_img["content"].lower()):
 ........return clean_mediawiki_full_res(og_img["content"])
 ....return ""
 
@@ -122,6 +120,7 @@ def load_champions_from_local() -> dict:
 
 def run_video_scraper():
 ....videos_db = {}
+....os.makedirs("renders_2d", exist_ok=True)
 
 ....with sync_playwright() as p:
 ........browser = p.chromium.launch(headless=True)
@@ -164,39 +163,49 @@ def run_video_scraper():
 ............wiki_url = f"{WIKI_BASE_URL}/en-us/WR:{wiki_name.replace(' ', '_')}"
 
 ............try:
-................# 1. Intentar primero en español (es-mx)
 ................page.goto(url_es, wait_until="domcontentloaded", timeout=25000)
-................page.wait_for_timeout(1200)
+................page.wait_for_timeout(1000)
 ................video_url = extract_masthead_video(page.content())
 ................lang_used = "es-mx"
 
-................# 2. Respaldo automático en inglés (en-us) si es-mx no tiene video
 ................if not video_url:
 ....................page.goto(url_en, wait_until="domcontentloaded", timeout=25000)
-....................page.wait_for_timeout(1200)
+....................page.wait_for_timeout(1000)
 ....................video_url = extract_masthead_video(page.content())
 ....................lang_used = "en-us"
 
-................# 3. Extraer Splash Art 2D animado en calidad original desde la Wiki
-................anim_2d_url = ""
+................# Descargar render 2D animado desde la Wiki usando Playwright y alojarlo en GitHub
+................final_2d_url = ""
 ................try:
 ....................page.goto(wiki_url, wait_until="domcontentloaded", timeout=25000)
 ....................page.wait_for_timeout(800)
-....................anim_2d_url = extract_animated_2d_from_wiki(page.content())
+....................raw_wiki_2d = extract_animated_2d_from_wiki(page.content())
+....................if raw_wiki_2d:
+........................ext = ".webm" if ".webm" in raw_wiki_2d.lower() else ".mp4"
+........................local_file = f"renders_2d/{cid}{ext}"
+........................resp = page.request.get(raw_wiki_2d, headers={"Referer": wiki_url}, timeout=20000)
+........................if resp.ok:
+............................body = resp.body()
+............................if len(body) > 5000:
+................................with open(local_file, "wb") as vf:
+....................................vf.write(body)
+................................final_2d_url = f"https://{GH_RAW_HOST}/{GH_REPO_PATH}/{local_file}"
+........................elif os.path.exists(local_file):
+............................final_2d_url = f"https://{GH_RAW_HOST}/{GH_REPO_PATH}/{local_file}"
 ................except Exception as we:
 ....................print(f"[Aviso Wiki 2D] {wiki_name}: {we}", flush=True)
 
-................if video_url or anim_2d_url:
+................if video_url or final_2d_url:
 ....................videos_db[cid] = {
 ........................"id": cid,
 ........................"slug": slug,
 ........................"name": name,
 ........................"video3dUrl": video_url,
-........................"animated2dUrl": anim_2d_url
+........................"animated2dUrl": final_2d_url
 ....................}
-....................print(f"[OK - {lang_used}] {name} ({cid}) -> 3D: {'Sí' if video_url else 'No'} | 2D Animado: {'Sí' if anim_2d_url else 'No'}", flush=True)
+....................print(f"[OK - {lang_used}] {name} ({cid}) -> 3D: {'Sí' if video_url else 'No'} | 2D GitHub: {'Sí' if final_2d_url else 'No'}", flush=True)
 ................else:
-....................print(f"[!] Sin video ni splash animado para {name} ({cid})", flush=True)
+....................print(f"[!] Sin video ni render 2D para {name} ({cid})", flush=True)
 ............except Exception as e:
 ................print(f"[Error] {cid}: {e}", flush=True)
 
