@@ -3033,7 +3033,7 @@
         "iconFile": "4ac81c154694c81a7df934e9a53956ad7ebaf683-800x800.png",
         "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/391c55e8aca3963179d21e77b1282c0b8cc53ff7.mp4?accountingTag=WR",
         "scaling": "",
-        "description": "Innata: Upon taking fatal damage, Kog'Maw enters a zombie state for 4 seconds, becoming ghosted and gaining 10% bonus movement speed that increases up to 50% over the duration. At the end of the duration, he explodes to deal 140 – 710 (según el nivel) true damage to nearby enemies.\nWhile under this state, Kog'Maw becomes invulnerable, untargetable, and immune to crowd control, but is also rendered unable to declare basic attacks, cast abilities, use summoner spells, and activate items."
+        "description": "Innata: Upon taking fatal damage, Kog'Maw enters a zombie state for 4 seconds, becoming ghosted and gaining 10% bonus movement speed that increases up to 50% over the duration. At the end of the duration, he explodes to deal 140 – 650 (según el nivel) true damage to nearby enemies.\nWhile under this state, Kog'Maw becomes invulnerable, untargetable, and immune to crowd control, but is also rendered unable to declare basic attacks, cast abilities, use summoner spells, and activate items."
       },
       {
         "slot": "Q",
@@ -3090,7 +3090,7 @@
         "iconFile": "89738e4f1a418a2abe780849077b92e661315aa4-256x256.png",
         "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/262e399d3ff6f73e0038e848fb6501bae804d825.mp4?accountingTag=WR",
         "scaling": "",
-        "description": "Innata: K'Sante's abilities mark enemies hit for 4 seconds. His basic attacks against marked enemies are empowered to consume the mark, dealing 12 (+ 1% – 2. 12 % (según el nivel) of target's maximum health) bonus physical damage. The damage based on the target's health ratio deals a minimum of 15 – 110 (según el nivel) against minions and is capped at 20 – 115 (según el nivel) against monsters.\nAll Out Bonus: K'Sante's basic attacks and ability damage, as well as Dauntless Instinct's mark consumption, are empowered to deal bonus physical damage equal to 1% (+ 1% per 100 bonus armor) (+ 1% per 100 bonus magic resistance) of the target's maximum health."
+        "description": "Innata: K'Sante's abilities mark enemies hit for 4 seconds. His basic attacks against marked enemies are empowered to consume the mark, dealing 12 (+ 1% – 2% (según el nivel) of target's maximum health) bonus physical damage. The damage based on the target's health ratio deals a minimum of 15 – 100 (según el nivel) against minions and is capped at 20 – 105 (según el nivel) against monsters.\nAll Out Bonus: K'Sante's basic attacks and ability damage, as well as Dauntless Instinct's mark consumption, are empowered to deal bonus physical damage equal to 1% (+ 1% per 100 bonus armor) (+ 1% per 100 bonus magic resistance) of the target's maximum health."
       },
       {
         "slot": "Q",
@@ -4971,7 +4971,7 @@
         "iconFile": "8aaa806a008b0509f0bbe829e0061e06d19decce-512x512.jpg",
         "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bf7815cddb80356f49394062fb34e5c03bf257d1.mp4?accountingTag=WR",
         "scaling": "",
-        "description": "Innata: Rell's basic attacks deal bonus magic damage on-hit equal to the sum of 5% of her total armor and 5% of her total magic resistance.\nInnata: Rell's basic attacks on-hit and abilities against non- minions apply a stack of Break The Mold for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. Each stack reduces the target's armor and magic resistance by 3% for a maximum of 15% reduction.\nRell gains bonus armor and bonus magic resistance equal to the sum resistances reduced from all afflicted enemies.\nBreak the Mold will reduce the target's armor and magic resistance by a minimum of 1. 5 – 3. 18 (según el nivel)."
+        "description": "Innata: Rell's basic attacks deal bonus magic damage on-hit equal to the sum of 5% of her total armor and 5% of her total magic resistance.\nInnata: Rell's basic attacks on-hit and abilities against non- minions apply a stack of Break The Mold for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. Each stack reduces the target's armor and magic resistance by 3% for a maximum of 15% reduction.\nRell gains bonus armor and bonus magic resistance equal to the sum resistances reduced from all afflicted enemies.\nBreak the Mold will reduce the target's armor and magic resistance by a minimum of 1. 5 – 3 (según el nivel)."
       },
       {
         "slot": "Q",
@@ -5001,7 +5001,7 @@
         "iconFile": "cdeab99b74c5bca3cfe61b220fe2228212714cb9-512x512.png",
         "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6077b3eed2c69268d97ea2036c504afc9c743ca3.mp4?accountingTag=WR",
         "scaling": "",
-        "description": "COSTO: 40 maná • ENFRIAMIENTO: 14 / 13 / 12 / 11 / 10\nActiva: Rell powers up herself and the target allied champion for 3 seconds, both gaining 15% bonus movement speed, increased to 30% while facing the empowered ally or a visible enemy champion.\nAdditionally, Rell's next basic attack or Shattering Strike within 5 seconds creates an explosion around the target that deals bonus magic damage, capped at 150 – 317. 65 (según el nivel) against monsters and structures.\n• Bonus Daño mágico: 5 / 5. 5 / 6 / 6. 5 / 7% (+ 3% per 100 AP) of target's maximum health\nIf cast without a valid target, or self-cast, Full Tilt will automatically target the closest allied champion in range."
+        "description": "COSTO: 40 maná • ENFRIAMIENTO: 14 / 13 / 12 / 11 / 10\nActiva: Rell powers up herself and the target allied champion for 3 seconds, both gaining 15% bonus movement speed, increased to 30% while facing the empowered ally or a visible enemy champion.\nAdditionally, Rell's next basic attack or Shattering Strike within 5 seconds creates an explosion around the target that deals bonus magic damage, capped at 150 – 300 (según el nivel) against monsters and structures.\n• Bonus Daño mágico: 5 / 5. 5 / 6 / 6. 5 / 7% (+ 3% per 100 AP) of target's maximum health\nIf cast without a valid target, or self-cast, Full Tilt will automatically target the closest allied champion in range."
       },
       {
         "slot": "R",
