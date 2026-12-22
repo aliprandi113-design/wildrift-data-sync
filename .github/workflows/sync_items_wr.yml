@@ -31,9 +31,12 @@ jobs:
       - name: Run items scraper
         run: python scripts/update_wr_items.py
 
-      - name: Commit and push updated items_wr.json
+      - name: Sync official stat icons
+        run: python scripts/download_stat_icons.py
+
+      - name: Commit and push updated items and icons
         run: |
-          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add items_wr.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-sync Wild Rift items (ES)" && git push)
+          git add items_wr.json assets/stat_icons/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-sync Wild Rift items & stat icons (ES)" && git push)
