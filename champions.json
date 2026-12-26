@@ -1410,16 +1410,7 @@
     "slug": "rell",
     "name": "RELL",
     "officialUrl": "https://wildrift.leagueoflegends.com/es-mx/champions/rell/",
-    "video3dUrl": [
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bf7815cddb80356f49394062fb34e5c03bf257d1.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/714376c633bcbef0a6388554dcf52d740d03e9d2.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/bf7815cddb80356f49394062fb34e5c03bf257d1.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/52f384df6ec5be4c21f91d00e47774ce98322e6a.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/0e677fd8b3172dfe2f59fd1443dff438b3fd472e.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6077b3eed2c69268d97ea2036c504afc9c743ca3.mp4",
-      "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/8935b271ce46c8714d82dd3485af33f41f4724ac.mp4"
-    ]
+    "video3dUrl": ""
   },
   {
     "id": "renekton",
