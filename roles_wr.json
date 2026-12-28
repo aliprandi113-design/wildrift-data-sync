@@ -768,10 +768,7 @@
     "id": "rell",
     "slug": "rell",
     "name": "RELL",
-    "roles": [
-      "Tanque",
-      "Soporte"
-    ]
+    "roles": []
   },
   "renekton": {
     "id": "renekton",
