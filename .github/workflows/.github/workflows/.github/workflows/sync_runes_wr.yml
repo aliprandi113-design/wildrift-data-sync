@@ -2,8 +2,8 @@ name: Sync Wild Rift Runes
 
 on:
   schedule:
-    - cron: '0 6 * * 1' # Todos los lunes a las 06:00 UTC
-  workflow_dispatch:    # Permite ejecutarlo manualmente desde GitHub Actions
+    - cron: '15 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -24,19 +24,16 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install beautifulsoup4 requests
+          pip install playwright beautifulsoup4 requests deep-translator
+          playwright install chromium
+          playwright install-deps chromium
 
       - name: Run runes scraper
-        run: python scripts/scrape_runes.py
+        run: python scripts/update_wr_runes.py
 
-      - name: Commit and push updated runes_wr.json
+      - name: Commit and push updated runes
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add runes_wr.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore(sync): update runes_wr.json"
-            git push
-          else
-            echo "No changes in runes_wr.json"
-          fi
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-sync Wild Rift runes (ES)" && git push)
