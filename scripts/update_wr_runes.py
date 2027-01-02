@@ -48,82 +48,59 @@ def clean_icon_url(src: str) -> str:
 
 
 def extract_index_roster(soup: BeautifulSoup) -> list:
-    """Extrae el roster exacto (Keystones + Paths Slot 1/2/3) desde WR:Rune."""
     roster = []
     seen = set()
-
-    # 1. Extraer Keystones (aparecen antes de la tabla Paths)
     content = soup.select_one(".mw-parser-output")
     if not content:
         return roster
 
-    # Buscar bloques/tablas de Keystones
+    # 1. Extraer Keystones (aparecen antes de la tabla que contiene "Domination")
     for a in content.select("a[href^='/en-us/WR:']"):
         href = a.get("href", "")
         title = a.get("title", "") or a.get_text(" ", strip=True)
         if not title or any(skip in href for skip in ["WR:Rune", "WR:Patch", "WR:Item", "WR:Champion", "#"]):
             continue
 
-        # Verificar si está dentro de una tabla de Paths (tiene fila <tr> con 4 celdas: Path, Slot1, Slot2, Slot3)
         parent_tr = a.find_parent("tr")
         if parent_tr:
             cells = parent_tr.find_all(["td", "th"], recursive=False)
+            # Fila de Path (4 columnas: Path, Slot 1, Slot 2, Slot 3)
             if len(cells) >= 4:
                 path_text = cells[0].get_text(" ", strip=True)
-                matched_branch = None
-                for en_b in BRANCH_MAP:
-                    if en_b.lower() in path_text.lower():
-                        matched_branch = en_b
-                        break
+                matched_branch = next((b for b in BRANCH_MAP if b.lower() in path_text.lower()), None)
                 if matched_branch:
-                    cell_idx = None
-                    for idx_c, cell in enumerate(cells[1:4], start=1):
-                        if a in cell.find_all("a"):
-                            cell_idx = idx_c
-                            break
-                    if cell_idx is not None:
+                    cell_idx = next((i for i, c in enumerate(cells[1:4], start=1) if a in c.find_all("a")), None)
+                    if cell_idx:
                         en_clean = re.sub(r"^WR:", "", title).replace("(Rune)", "").strip()
                         r_id = slugify(en_clean)
                         if r_id not in seen:
                             seen.add(r_id)
-                            img = a.find("img") or (a.find_previous("img") if a.find_previous("a") == a else None)
+                            img = a.find("img")
                             icon = clean_icon_url(img.get("src") or img.get("data-src") or "") if img else ""
                             roster.append({
-                                "id": r_id,
-                                "enName": en_clean,
-                                "href": WIKI_BASE + href,
-                                "enBranch": matched_branch,
-                                "slotType": "Primaria",
-                                "tier": cell_idx,
-                                "iconUrl": icon,
+                                "id": r_id, "enName": en_clean, "href": WIKI_BASE + href,
+                                "enBranch": matched_branch, "slotType": "Primaria", "tier": cell_idx, "iconUrl": icon
                             })
                         continue
 
-        # Si no está en la tabla de 4 columnas, verificar si pertenece al bloque Keystones
-        prev_heading = a.find_previous(["h2", "h3", "b", "strong"])
-        heading_txt = prev_heading.get_text(" ", strip=True) if prev_heading else ""
-        if "Keystone" in heading_txt:
-            en_clean = re.sub(r"^WR:", "", title).replace("(Rune)", "").strip()
-            r_id = slugify(en_clean)
-            if r_id not in seen:
-                seen.add(r_id)
-                img = a.find("img")
-                icon = clean_icon_url(img.get("src") or img.get("data-src") or "") if img else ""
-                roster.append({
-                    "id": r_id,
-                    "enName": en_clean,
-                    "href": WIKI_BASE + href,
-                    "enBranch": "Keystone",
-                    "slotType": "Clave",
-                    "tier": 0,
-                    "iconUrl": icon,
-                })
+            # Fila de Keystones (está antes de Domination y tiene íconos *_WR_rune.png)
+            row_imgs = [im.get("src", "") + im.get("data-src", "") for im in parent_tr.select("img")]
+            if any("_WR_rune.png" in s for s in row_imgs):
+                en_clean = re.sub(r"^WR:", "", title).replace("(Rune)", "").strip()
+                r_id = slugify(en_clean)
+                if r_id not in seen:
+                    seen.add(r_id)
+                    img = a.find("img")
+                    icon = clean_icon_url(img.get("src") or img.get("data-src") or "") if img else ""
+                    roster.append({
+                        "id": r_id, "enName": en_clean, "href": WIKI_BASE + href,
+                        "enBranch": "Keystone", "slotType": "Clave", "tier": 0, "iconUrl": icon
+                    })
 
     return roster
 
 
 def fetch_rune_details(page, item: dict) -> dict:
-    """Visita la página individual WR:<Runa> para obtener descripción y confirmar rama/ícono."""
     es_branch, default_sub = BRANCH_MAP.get(item["enBranch"], ("Dominación", "Runa de Wild Rift"))
     en_desc = ""
     icon_url = item["iconUrl"]
@@ -134,7 +111,6 @@ def fetch_rune_details(page, item: dict) -> dict:
         soup = BeautifulSoup(page.content(), "html.parser")
         page_text = soup.get_text(" ", strip=True)
 
-        # Si es Keystone, detectar a qué rama pertenece por el texto de su ficha
         if item["slotType"] == "Clave":
             for en_b, (es_b, sub_b) in BRANCH_MAP.items():
                 if re.search(rf"\b{en_b}\b", page_text, re.IGNORECASE):
@@ -142,23 +118,26 @@ def fetch_rune_details(page, item: dict) -> dict:
                     default_sub = sub_b
                     break
 
-        # Confirmar ícono *_WR_rune.png en alta calidad
         for img in soup.select("img"):
             src = img.get("src") or img.get("data-src") or ""
             if "_WR_rune.png" in src:
                 icon_url = clean_icon_url(src)
                 break
 
-        # Extraer descripción desde la tabla de datos o párrafos principales
-        for td in soup.select(".mw-parser-output table td, .mw-parser-output > p"):
-            txt = re.sub(r"\s+", " ", td.get_text(" ", strip=True))
-            if len(txt) > 35 and not txt.startswith("Patch") and "Navigation" not in txt:
-                # Limpiar referencias tipo [1]
-                txt = re.sub(r"\[\d+\]", "", txt).strip()
+        # Buscar la descripción real dentro de la infobox o tabla de efecto (ignorando navbars con '•')
+        for el in soup.select(".portable-infobox [data-source='description'], .portable-infobox .pi-data-value, .mw-parser-output table td"):
+            txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True))
+            txt = re.sub(r"\[\d+\]", "", txt).strip()
+            if (
+                len(txt) > 35
+                and "•" not in txt
+                and "is a rune in Wild Rift" not in txt
+                and not txt.startswith("Patch")
+            ):
                 en_desc = txt
                 break
     except Exception as e:
-        print(f"  [WARN] No se pudo leer detalle de {item['enName']}: {e}")
+        print(f"  [WARN] Error en {item['enName']}: {e}")
 
     es_name = translate_es(item["enName"])
     es_desc = translate_es(en_desc) if en_desc else f"Runa {es_name} ({es_branch})"
@@ -174,7 +153,6 @@ def fetch_rune_details(page, item: dict) -> dict:
         "slotType": item["slotType"],
         "tier": item["tier"],
     }
-
 
 def main():
     results = []
