@@ -3,7 +3,6 @@ import os
 import re
 import time
 from bs4 import BeautifulSoup
-from deep_translator import GoogleTranslator
 from playwright.sync_api import sync_playwright
 
 WIKI_HOST = ".".join(["wiki", "leagueoflegends", "com"])
@@ -18,22 +17,8 @@ BRANCH_MAP = {
     "Inspiration": ("Brujería", "Habilidades potenciadas y manipulación de recursos"),
 }
 
-translator = GoogleTranslator(source="en", target="es")
-
-
-def translate_es(text: str) -> str:
-    clean = re.sub(r"\s+", " ", text or "").strip()
-    if not clean:
-        return ""
-    try:
-        return translator.translate(clean)
-    except Exception:
-        return clean
-
-
 def slugify(name: str) -> str:
     return re.sub(r"[^a-zA-Z0-9]+", "_", name.strip().lower()).strip("_")
-
 
 def clean_icon_url(src: str) -> str:
     if not src:
@@ -42,10 +27,8 @@ def clean_icon_url(src: str) -> str:
         src = "https:" + src
     elif src.startswith("/"):
         src = WIKI_BASE + src
-    # Convertir miniatura /thumb/.../52px-Name_WR_rune.png a imagen limpia 120px
     src = re.sub(r"/\d+px-([^/?]+)", r"/120px-\1", src)
     return src
-
 
 def extract_index_roster(soup: BeautifulSoup) -> list:
     roster = []
@@ -54,7 +37,6 @@ def extract_index_roster(soup: BeautifulSoup) -> list:
     if not content:
         return roster
 
-    # 1. Extraer Keystones (aparecen antes de la tabla que contiene "Domination")
     for a in content.select("a[href^='/en-us/WR:']"):
         href = a.get("href", "")
         title = a.get("title", "") or a.get_text(" ", strip=True)
@@ -64,7 +46,7 @@ def extract_index_roster(soup: BeautifulSoup) -> list:
         parent_tr = a.find_parent("tr")
         if parent_tr:
             cells = parent_tr.find_all(["td", "th"], recursive=False)
-            # Fila de Path (4 columnas: Path, Slot 1, Slot 2, Slot 3)
+            # 1. Fila de Path (4 columnas: Path | Slot 1 | Slot 2 | Slot 3)
             if len(cells) >= 4:
                 path_text = cells[0].get_text(" ", strip=True)
                 matched_branch = next((b for b in BRANCH_MAP if b.lower() in path_text.lower()), None)
@@ -78,12 +60,17 @@ def extract_index_roster(soup: BeautifulSoup) -> list:
                             img = a.find("img")
                             icon = clean_icon_url(img.get("src") or img.get("data-src") or "") if img else ""
                             roster.append({
-                                "id": r_id, "enName": en_clean, "href": WIKI_BASE + href,
-                                "enBranch": matched_branch, "slotType": "Primaria", "tier": cell_idx, "iconUrl": icon
+                                "id": r_id,
+                                "enName": en_clean,
+                                "href": WIKI_BASE + href,
+                                "enBranch": matched_branch,
+                                "slotType": "Primaria",
+                                "tier": cell_idx,
+                                "iconUrl": icon,
                             })
                         continue
 
-            # Fila de Keystones (está antes de Domination y tiene íconos *_WR_rune.png)
+            # 2. Fila de Keystones (tiene imágenes *_WR_rune.png y está antes de la tabla Paths)
             row_imgs = [im.get("src", "") + im.get("data-src", "") for im in parent_tr.select("img")]
             if any("_WR_rune.png" in s for s in row_imgs):
                 en_clean = re.sub(r"^WR:", "", title).replace("(Rune)", "").strip()
@@ -93,12 +80,16 @@ def extract_index_roster(soup: BeautifulSoup) -> list:
                     img = a.find("img")
                     icon = clean_icon_url(img.get("src") or img.get("data-src") or "") if img else ""
                     roster.append({
-                        "id": r_id, "enName": en_clean, "href": WIKI_BASE + href,
-                        "enBranch": "Keystone", "slotType": "Clave", "tier": 0, "iconUrl": icon
+                        "id": r_id,
+                        "enName": en_clean,
+                        "href": WIKI_BASE + href,
+                        "enBranch": "Keystone",
+                        "slotType": "Clave",
+                        "tier": 0,
+                        "iconUrl": icon,
                     })
 
     return roster
-
 
 def fetch_rune_details(page, item: dict) -> dict:
     es_branch, default_sub = BRANCH_MAP.get(item["enBranch"], ("Dominación", "Runa de Wild Rift"))
@@ -124,7 +115,7 @@ def fetch_rune_details(page, item: dict) -> dict:
                 icon_url = clean_icon_url(src)
                 break
 
-        # Buscar la descripción real dentro de la infobox o tabla de efecto (ignorando navbars con '•')
+        # Extraer el texto real del efecto (ignorando navbars con '•' e intros genéricas)
         for el in soup.select(".portable-infobox [data-source='description'], .portable-infobox .pi-data-value, .mw-parser-output table td"):
             txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True))
             txt = re.sub(r"\[\d+\]", "", txt).strip()
@@ -133,21 +124,19 @@ def fetch_rune_details(page, item: dict) -> dict:
                 and "•" not in txt
                 and "is a rune in Wild Rift" not in txt
                 and not txt.startswith("Patch")
+                and not txt.startswith("Notes")
             ):
                 en_desc = txt
                 break
     except Exception as e:
         print(f"  [WARN] Error en {item['enName']}: {e}")
 
-    es_name = translate_es(item["enName"])
-    es_desc = translate_es(en_desc) if en_desc else f"Runa {es_name} ({es_branch})"
-
     return {
         "id": item["id"],
-        "name": es_name,
+        "name": item["enName"],
         "enName": item["enName"],
         "subtitle": default_sub,
-        "description": es_desc,
+        "description": en_desc,
         "iconUrl": icon_url,
         "branch": es_branch,
         "slotType": item["slotType"],
@@ -169,12 +158,12 @@ def main():
 
         soup = BeautifulSoup(page.content(), "html.parser")
         roster = extract_index_roster(soup)
-        print(f"[INFO] Runas vigentes detectadas en la tabla oficial: {len(roster)}")
+        print(f"[INFO] Runas vigentes detectadas: {len(roster)}")
 
         for idx, item in enumerate(roster, start=1):
             rune_obj = fetch_rune_details(page, item)
             results.append(rune_obj)
-            print(f"  [{idx}/{len(roster)}] {rune_obj['name']} -> {rune_obj['branch']} | {rune_obj['slotType']} T{rune_obj['tier']}")
+            print(f"  [{idx}/{len(roster)}] {rune_obj['enName']} -> {rune_obj['branch']} | {rune_obj['slotType']} T{rune_obj['tier']}")
             time.sleep(0.25)
 
         browser.close()
@@ -184,7 +173,6 @@ def main():
         json.dump(results, f, ensure_ascii=False, indent=2)
 
     print(f"[OK] runes_wr.json guardado con {len(results)} runas activas.")
-
 
 if __name__ == "__main__":
     main()
